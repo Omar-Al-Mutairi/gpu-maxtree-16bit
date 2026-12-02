@@ -1,0 +1,4 @@
+label: JRCAI-RTX3090
+date: 2026-11-30T11:45:34Z
+bench: cuda/build/maxtree_bench, reps 10
+rows: 231, rows with mismatches: 0

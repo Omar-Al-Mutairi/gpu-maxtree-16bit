@@ -1,0 +1,4 @@
+name, compute_cap, driver_version, memory.total [MiB], clocks.max.sm [MHz], clocks.max.memory [MHz], clocks.current.sm [MHz], pstate, temperature.gpu
+NVIDIA A100-SXM4-80GB, 8.0, 570.148.08, 81920 MiB, 1410 MHz, 1593 MHz, 210 MHz, P0, 33
+NVIDIA A100-SXM4-80GB, 8.0, 570.148.08, 81920 MiB, 1410 MHz, 1593 MHz, 210 MHz, P0, 24
+NVIDIA A100-SXM4-80GB, 8.0, 570.148.08, 81920 MiB, 1410 MHz, 1593 MHz, 210 MHz, P0, 22

@@ -1,0 +1,59 @@
+photo16_cathedral.pgm: 2000x3008, 63 x 94 tiles of 32
+
+organisation of the border merge                                       zips  attempts     links l/need  finds st/find ops/need longest |    1x    2x   3x+ | exact
+sweep: vertical borders, then horizontal (GPU, before 2026-11-10)    372496   5939022   5939022   1.69   2.12  12.06     48.7    7757 |   50%   35%   15% | yes
+tile by tile, no skeleton                                            372496   4459744   4459744   1.27   2.16  28.06     81.3    4741 |   81%   13%    6% | yes
+tile by tile + skeleton (GPU now)                                    384183   4461933   4461933   1.27   2.17  30.41     88.1    4741 |   81%   13%    6% | yes
+  + sub-block pairs 16, 8, 4 (N10)                                   547150   4456696   4456696   1.27   2.24  54.48    159.5    5036 |   81%   13%    6% | yes
+  + edges of a border darkest first                                  384183   4544123   4544123   1.30   2.17  25.92     76.9    4741 |   80%   14%    6% | yes
+  + edges of a border brightest first                                384183   4418561   4418561   1.26   2.17  32.60     93.2    8113 |   82%   12%    6% | yes
+tile by tile + skeleton, 16 tiles interleaved                        384183   4448717   4448717   1.27   2.17  30.29     87.5    4740 |   82%   12%    6% | yes
+tile by tile + skeleton, 256 tiles interleaved                       384183   5739891   5739891   1.64   2.13  17.38     65.8    5995 |   55%   30%   14% | yes
+tile by tile + skeleton, 1024 tiles interleaved                      384183   6190084   6190084   1.77   2.12  15.45     63.4    7230 |   48%   34%   18% | yes
+tile by tile + skeleton, all tiles interleaved                       384183   6336549   6336549   1.81   2.12  14.63     61.7    7892 |   46%   35%   20% | yes
+patches of 4x4 tiles, then patch borders one by one                  384183   6236658   6236658   1.78   2.12  10.73     46.1    7905 |   48%   33%   19% | yes
+patches of 4x4 tiles, then patch borders interleaved                 384183   6374077   6374077   1.82   2.12  11.22     48.9    9456 |   48%   31%   21% | yes
+patches of 8x8 tiles, then patch borders one by one                  384183   5805167   5805167   1.66   2.13  13.37     52.4   13950 |   58%   25%   16% | yes
+patches of 8x8 tiles, then patch borders interleaved                 384183   5820030   5820030   1.66   2.13  13.62     53.4   13237 |   59%   25%   16% | yes
+patches of 16x16 tiles, then patch borders interleaved               384183   5148559   5148559   1.47   2.15  19.09     64.8   16862 |   70%   19%   11% | yes
+quadtree levels, fine first                                          372496   7094484   7094484   2.02   2.10   7.07     36.4   21406 |   40%   32%   29% | yes
+all border edges, brightest first (Kruskal order)                    372496   5498110   5498110   1.57   2.13  35.27    123.0    9347 |   61%   26%   13% | yes
+all border edges, darkest first                                      372496   6916801   6916801   1.97   2.11   3.88     22.3    6005 |   41%   33%   26% | yes
+pixels: 6016000; parents that differ after the border merge (needed changes): 3504062 (58.2%)
+columns: l/need = links per needed change; finds = finds per link attempt; ops/need = (attempts + finds
++ steps) per needed change; 1x 2x 3x+ = share of the relinked pixels that were linked once, twice, more.
+
+needed changes by kind: 2531398 (72.2%) join a pixel to another tile's part of its own node (same level),
+972664 (27.8%) give a node a new, darker parent. Tile-tree nodes: 5552402.
+
+bottom chain of the tile trees (below the first branching): 5.1% of the tile nodes, 7.2% of the pixels
+
+jump pointers, organisation 'tile by tile + skeleton', run one zip after the other:
+strides (tile-tree nodes)           finds plain steps       jumps moves/find  ops/need
+no jumps                          9680390   294424467           0      30.41      88.1 
+stride 4 (GPU now)                9680390    39321141     5922645       4.67      16.9 
+stride 1                          9680390    22302221    25393500       4.93      17.6 
+strides 4, 1                      9680390    22372090    10411413       3.39      13.4 
+strides 16, 4                     9680390    39262582     3060798       4.37      16.1 
+strides 32, 4                     9680390    39301857     3327880       4.40      16.2 
+strides 64, 8                     9680390    54698143     1896235       5.85      20.2 
+strides 16, 4, 1                  9680390    22358424     7645900       3.10      12.6 
+strides 64, 16, 4, 1              9680390    22352122     7248618       3.06      12.5 
+strides 128, 32, 8, 2             9680390    28525378     4514320       3.41      13.5 
+one jump: 1 or 4 (half each)      9680390    27882532    12217610       4.14      15.5 
+one jump: 1 / 4 / 16 (8:5:3)      9680390    28817089     9855633       3.99      15.1 
+one jump: 2 / 8 / 32 (8:5:3)      9680390    34690012     5641038       4.17      15.5 
+one jump: 4 or 16 (half each)     9680390    44266157     3402275       4.92      17.6 
+
+find length (steps) in 'tile by tile + skeleton': share of finds / share of all steps
+  0-0: 57.4% / 0.0%; 1-2: 14.1% / 0.6%; 3-6: 8.0% / 1.1%; 7-14: 6.6% / 2.2%; 15-30: 5.1% / 3.6%; 31-62: 3.5% / 5.0%; 63-126: 2.1% / 6.0%; 127-254: 1.2% / 7.1%; 255-510: 0.8% / 9.2%; 511-1022: 0.6% / 13.4%; 1023-2046: 0.4% / 18.4%; 2047-4094: 0.2% / 18.2%; 4095-8190: 0.1% / 10.6%; 8191-16382: 0.0% / 3.6%; 16383-32766: 0.0% / 1.0%; 32767-65534: 0.0% / 0.1%;
+
+heavy paths by pixels: top 1: 37.1% of the pixels (59764 nodes in the first); top 4: 42.4% of the pixels (59764 nodes in the first); top 16: 48.2% of the pixels (59764 nodes in the first); top 64: 53.0% of the pixels (59764 nodes in the first); top 256: 58.5% of the pixels (59764 nodes in the first); top 1024: 64.5% of the pixels (59764 nodes in the first); top 4096: 70.9% of the pixels (59764 nodes in the first);
+search steps (no jumps) that land on a pixel of the path with the most pixels: 76.7% of 294424467
+with stride-4 jumps: 69.6% of the 45243786 moves land on that path; they are 53.0% of all operations
+(attempts + finds + moves = 59386109); 51.9% of the finds start on it
+
+final tree: 3021004 nodes (50.2% of the pixels), 508748 leaves, 508748 heavy paths, longest 59764 nodes
+nodes on heavy paths of length >= 16: 60.8%, >= 256: 30.8%, >= 4096: 8.5%, >= 16384: 4.3%
+nodes whose final parent node is not their tile-local parent: 972664 (32.2% of the nodes); of these 96.8% are
+the heavy child of their final parent (a step along a heavy path), 70.4% on a path of >= 256 nodes

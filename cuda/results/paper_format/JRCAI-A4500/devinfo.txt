@@ -1,0 +1,10 @@
+device            NVIDIA RTX A4500 (CC 8.6), 56 SMs
+driver / runtime  12040 / 12080
+global memory     21.15 GB, bus 320 bit, L2 5120 KB
+clocks            SM 1650 MHz, memory 8001 MHz
+shared memory     100 KB/SM, 48 KB/block default, 99 KB/block opt-in
+threads           1536/SM, 1024/block, 16 blocks/SM, regs 65536/SM
+unified addressing 1, can map host memory 1, pageable access 0
+host pointer usable for registered memory 1 (0: the halo variant needs a pinned copy)
+cudaMallocPitch   1000 B row -> 1024 B pitch
+cluster launch    NOT supported

@@ -1,0 +1,11 @@
+device            NVIDIA GeForce RTX 5060 (CC 12.0), 30 SMs
+driver / runtime  13030 / 13030
+global memory     8.55 GB, bus 128 bit, L2 24576 KB
+clocks            SM 2512 MHz, memory 14001 MHz
+shared memory     100 KB/SM, 48 KB/block default, 99 KB/block opt-in
+threads           1536/SM, 1024/block, 24 blocks/SM, regs 65536/SM
+unified addressing 1, can map host memory 1, pageable access 0
+host pointer usable for registered memory 0 (0: the halo variant needs a pinned copy)
+cudaMallocPitch   1000 B row -> 1024 B pitch
+cluster launch    supported
+max cluster size  8 (portable), 10 (non-portable allowed), 128 threads/block

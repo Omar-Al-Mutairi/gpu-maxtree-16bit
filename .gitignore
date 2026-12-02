@@ -1,0 +1,15 @@
+# build outputs
+cuda/build/
+*.o
+*.exe
+*.nsys-rep
+*.ncu-rep
+# benchmark images: rebuild with cuda/tools/download_real_images.sh (size and licences keep them out of git)
+cuda/data/
+# LaTeX outputs
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/main.pdf
+__pycache__/
+.DS_Store

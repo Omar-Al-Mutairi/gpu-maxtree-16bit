@@ -1,0 +1,10 @@
+device            NVIDIA A100-SXM4-80GB (CC 8.0), 108 SMs
+driver / runtime  12080 / 12080
+global memory     85.10 GB, bus 5120 bit, L2 40960 KB
+clocks            SM 1410 MHz, memory 1593 MHz
+shared memory     164 KB/SM, 48 KB/block default, 163 KB/block opt-in
+threads           2048/SM, 1024/block, 32 blocks/SM, regs 65536/SM
+unified addressing 1, can map host memory 1, pageable access 0
+host pointer usable for registered memory 1 (0: the halo variant needs a pinned copy)
+cudaMallocPitch   1000 B row -> 1024 B pitch
+cluster launch    NOT supported

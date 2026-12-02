@@ -1,0 +1,2242 @@
+[selftest] CUDA_BASE            c4 1x1 mode 0
+reference vs brute force: 400 checks
+[selftest] CUDA_BASE+grid       c4 1x1 mode 0
+[selftest] CUDA_OPTIM_1D        c4 1x1 mode 0
+[selftest] CUDA_OPTIM_1D+grid   c4 1x1 mode 0
+[selftest] CUDA_BASE_HDR        c4 1x1 mode 0
+[selftest] CUDA_HALO_HDR        c4 1x1 mode 0
+[selftest] CUDA_BASE_HDR+grid   c4 1x1 mode 0
+[selftest] C2F naive (8+8)      c4 1x1 mode 0
+[selftest] C2F (8+8)            c4 1x1 mode 0
+[selftest] C2F (6+10)           c4 1x1 mode 0
+[selftest] C2F (4+12)           c4 1x1 mode 0
+[selftest] AUTO                 c4 1x1 mode 0
+[selftest] C2F sq               c4 1x1 mode 0
+[selftest] QT                   c4 1x1 mode 0
+[selftest] QT tiles             c4 1x1 mode 0
+[selftest] QT borders           c4 1x1 mode 0
+[selftest] TILE32               c4 1x1 mode 0
+[selftest] TILE32 pk            c4 1x1 mode 0
+[selftest] TILE32 pk f          c4 1x1 mode 0
+[selftest] TILE32 pk 1d         c4 1x1 mode 0
+[selftest] TILE32 pk 1df        c4 1x1 mode 0
+[selftest] TILE32 pk 1df j      c4 1x1 mode 0
+[selftest] TILE32 pk 1df j sk   c4 1x1 mode 0
+[selftest] TILE32 pk 1df j sk ov c4 1x1 mode 0
+[selftest] TILE32 pk 1df so     c4 1x1 mode 0
+[selftest] C2F sq ls            c4 1x1 mode 0
+[selftest] TILE32 ls            c4 1x1 mode 0
+[selftest] AUTO ls              c4 1x1 mode 0
+[selftest] AUTO pk              c4 1x1 mode 0
+[selftest] C2F sq pk            c4 1x1 mode 0
+[selftest] AUTO pk 1df          c4 1x1 mode 0
+[selftest] C2F tiles<=256       c4 1x1 mode 0
+[selftest] C2F tiles<=512       c4 1x1 mode 0
+[selftest] C2F tiles<=768       c4 1x1 mode 0
+[selftest] C2F tiles<=1024      c4 1x1 mode 0
+[selftest] CUDA_BASE            c8 1x1 mode 0
+[selftest] CUDA_BASE+grid       c8 1x1 mode 0
+[selftest] CUDA_OPTIM_1D        c8 1x1 mode 0
+[selftest] CUDA_OPTIM_1D+grid   c8 1x1 mode 0
+[selftest] CUDA_BASE_HDR        c8 1x1 mode 0
+[selftest] CUDA_HALO_HDR        c8 1x1 mode 0
+[selftest] CUDA_BASE_HDR+grid   c8 1x1 mode 0
+[selftest] C2F naive (8+8)      c8 1x1 mode 0
+[selftest] C2F (8+8)            c8 1x1 mode 0
+[selftest] C2F (6+10)           c8 1x1 mode 0
+[selftest] C2F (4+12)           c8 1x1 mode 0
+[selftest] AUTO                 c8 1x1 mode 0
+[selftest] C2F sq               c8 1x1 mode 0
+[selftest] QT                   c8 1x1 mode 0
+[selftest] QT tiles             c8 1x1 mode 0
+[selftest] QT borders           c8 1x1 mode 0
+[selftest] TILE32               c8 1x1 mode 0
+[selftest] TILE32 pk            c8 1x1 mode 0
+[selftest] TILE32 pk f          c8 1x1 mode 0
+[selftest] TILE32 pk 1d         c8 1x1 mode 0
+[selftest] TILE32 pk 1df        c8 1x1 mode 0
+[selftest] TILE32 pk 1df j      c8 1x1 mode 0
+[selftest] TILE32 pk 1df j sk   c8 1x1 mode 0
+[selftest] TILE32 pk 1df j sk ov c8 1x1 mode 0
+[selftest] TILE32 pk 1df so     c8 1x1 mode 0
+[selftest] C2F sq ls            c8 1x1 mode 0
+[selftest] TILE32 ls            c8 1x1 mode 0
+[selftest] AUTO ls              c8 1x1 mode 0
+[selftest] AUTO pk              c8 1x1 mode 0
+[selftest] C2F sq pk            c8 1x1 mode 0
+[selftest] AUTO pk 1df          c8 1x1 mode 0
+[selftest] C2F tiles<=256       c8 1x1 mode 0
+[selftest] C2F tiles<=512       c8 1x1 mode 0
+[selftest] C2F tiles<=768       c8 1x1 mode 0
+[selftest] C2F tiles<=1024      c8 1x1 mode 0
+[selftest] CUDA_BASE            c4 1x1 mode 1
+[selftest] CUDA_BASE+grid       c4 1x1 mode 1
+[selftest] CUDA_OPTIM_1D        c4 1x1 mode 1
+[selftest] CUDA_OPTIM_1D+grid   c4 1x1 mode 1
+[selftest] CUDA_BASE_HDR        c4 1x1 mode 1
+[selftest] CUDA_HALO_HDR        c4 1x1 mode 1
+[selftest] CUDA_BASE_HDR+grid   c4 1x1 mode 1
+[selftest] C2F naive (8+8)      c4 1x1 mode 1
+[selftest] C2F (8+8)            c4 1x1 mode 1
+[selftest] C2F (6+10)           c4 1x1 mode 1
+[selftest] C2F (4+12)           c4 1x1 mode 1
+[selftest] AUTO                 c4 1x1 mode 1
+[selftest] C2F sq               c4 1x1 mode 1
+[selftest] QT                   c4 1x1 mode 1
+[selftest] QT tiles             c4 1x1 mode 1
+[selftest] QT borders           c4 1x1 mode 1
+[selftest] TILE32               c4 1x1 mode 1
+[selftest] TILE32 pk            c4 1x1 mode 1
+[selftest] TILE32 pk f          c4 1x1 mode 1
+[selftest] TILE32 pk 1d         c4 1x1 mode 1
+[selftest] TILE32 pk 1df        c4 1x1 mode 1
+[selftest] TILE32 pk 1df j      c4 1x1 mode 1
+[selftest] TILE32 pk 1df j sk   c4 1x1 mode 1
+[selftest] TILE32 pk 1df j sk ov c4 1x1 mode 1
+[selftest] TILE32 pk 1df so     c4 1x1 mode 1
+[selftest] C2F sq ls            c4 1x1 mode 1
+[selftest] TILE32 ls            c4 1x1 mode 1
+[selftest] AUTO ls              c4 1x1 mode 1
+[selftest] AUTO pk              c4 1x1 mode 1
+[selftest] C2F sq pk            c4 1x1 mode 1
+[selftest] AUTO pk 1df          c4 1x1 mode 1
+[selftest] C2F tiles<=256       c4 1x1 mode 1
+[selftest] C2F tiles<=512       c4 1x1 mode 1
+[selftest] C2F tiles<=768       c4 1x1 mode 1
+[selftest] C2F tiles<=1024      c4 1x1 mode 1
+[selftest] CUDA_BASE            c8 1x1 mode 1
+[selftest] CUDA_BASE+grid       c8 1x1 mode 1
+[selftest] CUDA_OPTIM_1D        c8 1x1 mode 1
+[selftest] CUDA_OPTIM_1D+grid   c8 1x1 mode 1
+[selftest] CUDA_BASE_HDR        c8 1x1 mode 1
+[selftest] CUDA_HALO_HDR        c8 1x1 mode 1
+[selftest] CUDA_BASE_HDR+grid   c8 1x1 mode 1
+[selftest] C2F naive (8+8)      c8 1x1 mode 1
+[selftest] C2F (8+8)            c8 1x1 mode 1
+[selftest] C2F (6+10)           c8 1x1 mode 1
+[selftest] C2F (4+12)           c8 1x1 mode 1
+[selftest] AUTO                 c8 1x1 mode 1
+[selftest] C2F sq               c8 1x1 mode 1
+[selftest] QT                   c8 1x1 mode 1
+[selftest] QT tiles             c8 1x1 mode 1
+[selftest] QT borders           c8 1x1 mode 1
+[selftest] TILE32               c8 1x1 mode 1
+[selftest] TILE32 pk            c8 1x1 mode 1
+[selftest] TILE32 pk f          c8 1x1 mode 1
+[selftest] TILE32 pk 1d         c8 1x1 mode 1
+[selftest] TILE32 pk 1df        c8 1x1 mode 1
+[selftest] TILE32 pk 1df j      c8 1x1 mode 1
+[selftest] TILE32 pk 1df j sk   c8 1x1 mode 1
+[selftest] TILE32 pk 1df j sk ov c8 1x1 mode 1
+[selftest] TILE32 pk 1df so     c8 1x1 mode 1
+[selftest] C2F sq ls            c8 1x1 mode 1
+[selftest] TILE32 ls            c8 1x1 mode 1
+[selftest] AUTO ls              c8 1x1 mode 1
+[selftest] AUTO pk              c8 1x1 mode 1
+[selftest] C2F sq pk            c8 1x1 mode 1
+[selftest] AUTO pk 1df          c8 1x1 mode 1
+[selftest] C2F tiles<=256       c8 1x1 mode 1
+[selftest] C2F tiles<=512       c8 1x1 mode 1
+[selftest] C2F tiles<=768       c8 1x1 mode 1
+[selftest] C2F tiles<=1024      c8 1x1 mode 1
+[selftest] CUDA_BASE            c4 1x1 mode 2
+[selftest] CUDA_BASE+grid       c4 1x1 mode 2
+[selftest] CUDA_OPTIM_1D        c4 1x1 mode 2
+[selftest] CUDA_OPTIM_1D+grid   c4 1x1 mode 2
+[selftest] CUDA_BASE_HDR        c4 1x1 mode 2
+[selftest] CUDA_HALO_HDR        c4 1x1 mode 2
+[selftest] CUDA_BASE_HDR+grid   c4 1x1 mode 2
+[selftest] C2F naive (8+8)      c4 1x1 mode 2
+[selftest] C2F (8+8)            c4 1x1 mode 2
+[selftest] C2F (6+10)           c4 1x1 mode 2
+[selftest] C2F (4+12)           c4 1x1 mode 2
+[selftest] AUTO                 c4 1x1 mode 2
+[selftest] C2F sq               c4 1x1 mode 2
+[selftest] QT                   c4 1x1 mode 2
+[selftest] QT tiles             c4 1x1 mode 2
+[selftest] QT borders           c4 1x1 mode 2
+[selftest] TILE32               c4 1x1 mode 2
+[selftest] TILE32 pk            c4 1x1 mode 2
+[selftest] TILE32 pk f          c4 1x1 mode 2
+[selftest] TILE32 pk 1d         c4 1x1 mode 2
+[selftest] TILE32 pk 1df        c4 1x1 mode 2
+[selftest] TILE32 pk 1df j      c4 1x1 mode 2
+[selftest] TILE32 pk 1df j sk   c4 1x1 mode 2
+[selftest] TILE32 pk 1df j sk ov c4 1x1 mode 2
+[selftest] TILE32 pk 1df so     c4 1x1 mode 2
+[selftest] C2F sq ls            c4 1x1 mode 2
+[selftest] TILE32 ls            c4 1x1 mode 2
+[selftest] AUTO ls              c4 1x1 mode 2
+[selftest] AUTO pk              c4 1x1 mode 2
+[selftest] C2F sq pk            c4 1x1 mode 2
+[selftest] AUTO pk 1df          c4 1x1 mode 2
+[selftest] C2F tiles<=256       c4 1x1 mode 2
+[selftest] C2F tiles<=512       c4 1x1 mode 2
+[selftest] C2F tiles<=768       c4 1x1 mode 2
+[selftest] C2F tiles<=1024      c4 1x1 mode 2
+[selftest] CUDA_BASE            c8 1x1 mode 2
+[selftest] CUDA_BASE+grid       c8 1x1 mode 2
+[selftest] CUDA_OPTIM_1D        c8 1x1 mode 2
+[selftest] CUDA_OPTIM_1D+grid   c8 1x1 mode 2
+[selftest] CUDA_BASE_HDR        c8 1x1 mode 2
+[selftest] CUDA_HALO_HDR        c8 1x1 mode 2
+[selftest] CUDA_BASE_HDR+grid   c8 1x1 mode 2
+[selftest] C2F naive (8+8)      c8 1x1 mode 2
+[selftest] C2F (8+8)            c8 1x1 mode 2
+[selftest] C2F (6+10)           c8 1x1 mode 2
+[selftest] C2F (4+12)           c8 1x1 mode 2
+[selftest] AUTO                 c8 1x1 mode 2
+[selftest] C2F sq               c8 1x1 mode 2
+[selftest] QT                   c8 1x1 mode 2
+[selftest] QT tiles             c8 1x1 mode 2
+[selftest] QT borders           c8 1x1 mode 2
+[selftest] TILE32               c8 1x1 mode 2
+[selftest] TILE32 pk            c8 1x1 mode 2
+[selftest] TILE32 pk f          c8 1x1 mode 2
+[selftest] TILE32 pk 1d         c8 1x1 mode 2
+[selftest] TILE32 pk 1df        c8 1x1 mode 2
+[selftest] TILE32 pk 1df j      c8 1x1 mode 2
+[selftest] TILE32 pk 1df j sk   c8 1x1 mode 2
+[selftest] TILE32 pk 1df j sk ov c8 1x1 mode 2
+[selftest] TILE32 pk 1df so     c8 1x1 mode 2
+[selftest] C2F sq ls            c8 1x1 mode 2
+[selftest] TILE32 ls            c8 1x1 mode 2
+[selftest] AUTO ls              c8 1x1 mode 2
+[selftest] AUTO pk              c8 1x1 mode 2
+[selftest] C2F sq pk            c8 1x1 mode 2
+[selftest] AUTO pk 1df          c8 1x1 mode 2
+[selftest] C2F tiles<=256       c8 1x1 mode 2
+[selftest] C2F tiles<=512       c8 1x1 mode 2
+[selftest] C2F tiles<=768       c8 1x1 mode 2
+[selftest] C2F tiles<=1024      c8 1x1 mode 2
+[selftest] CUDA_BASE            c4 1x1 mode 3
+[selftest] CUDA_BASE+grid       c4 1x1 mode 3
+[selftest] CUDA_OPTIM_1D        c4 1x1 mode 3
+[selftest] CUDA_OPTIM_1D+grid   c4 1x1 mode 3
+[selftest] CUDA_BASE_HDR        c4 1x1 mode 3
+[selftest] CUDA_HALO_HDR        c4 1x1 mode 3
+[selftest] CUDA_BASE_HDR+grid   c4 1x1 mode 3
+[selftest] C2F naive (8+8)      c4 1x1 mode 3
+[selftest] C2F (8+8)            c4 1x1 mode 3
+[selftest] C2F (6+10)           c4 1x1 mode 3
+[selftest] C2F (4+12)           c4 1x1 mode 3
+[selftest] AUTO                 c4 1x1 mode 3
+[selftest] C2F sq               c4 1x1 mode 3
+[selftest] QT                   c4 1x1 mode 3
+[selftest] QT tiles             c4 1x1 mode 3
+[selftest] QT borders           c4 1x1 mode 3
+[selftest] TILE32               c4 1x1 mode 3
+[selftest] TILE32 pk            c4 1x1 mode 3
+[selftest] TILE32 pk f          c4 1x1 mode 3
+[selftest] TILE32 pk 1d         c4 1x1 mode 3
+[selftest] TILE32 pk 1df        c4 1x1 mode 3
+[selftest] TILE32 pk 1df j      c4 1x1 mode 3
+[selftest] TILE32 pk 1df j sk   c4 1x1 mode 3
+[selftest] TILE32 pk 1df j sk ov c4 1x1 mode 3
+[selftest] TILE32 pk 1df so     c4 1x1 mode 3
+[selftest] C2F sq ls            c4 1x1 mode 3
+[selftest] TILE32 ls            c4 1x1 mode 3
+[selftest] AUTO ls              c4 1x1 mode 3
+[selftest] AUTO pk              c4 1x1 mode 3
+[selftest] C2F sq pk            c4 1x1 mode 3
+[selftest] AUTO pk 1df          c4 1x1 mode 3
+[selftest] C2F tiles<=256       c4 1x1 mode 3
+[selftest] C2F tiles<=512       c4 1x1 mode 3
+[selftest] C2F tiles<=768       c4 1x1 mode 3
+[selftest] C2F tiles<=1024      c4 1x1 mode 3
+[selftest] CUDA_BASE            c8 1x1 mode 3
+[selftest] CUDA_BASE+grid       c8 1x1 mode 3
+[selftest] CUDA_OPTIM_1D        c8 1x1 mode 3
+[selftest] CUDA_OPTIM_1D+grid   c8 1x1 mode 3
+[selftest] CUDA_BASE_HDR        c8 1x1 mode 3
+[selftest] CUDA_HALO_HDR        c8 1x1 mode 3
+[selftest] CUDA_BASE_HDR+grid   c8 1x1 mode 3
+[selftest] C2F naive (8+8)      c8 1x1 mode 3
+[selftest] C2F (8+8)            c8 1x1 mode 3
+[selftest] C2F (6+10)           c8 1x1 mode 3
+[selftest] C2F (4+12)           c8 1x1 mode 3
+[selftest] AUTO                 c8 1x1 mode 3
+[selftest] C2F sq               c8 1x1 mode 3
+[selftest] QT                   c8 1x1 mode 3
+[selftest] QT tiles             c8 1x1 mode 3
+[selftest] QT borders           c8 1x1 mode 3
+[selftest] TILE32               c8 1x1 mode 3
+[selftest] TILE32 pk            c8 1x1 mode 3
+[selftest] TILE32 pk f          c8 1x1 mode 3
+[selftest] TILE32 pk 1d         c8 1x1 mode 3
+[selftest] TILE32 pk 1df        c8 1x1 mode 3
+[selftest] TILE32 pk 1df j      c8 1x1 mode 3
+[selftest] TILE32 pk 1df j sk   c8 1x1 mode 3
+[selftest] TILE32 pk 1df j sk ov c8 1x1 mode 3
+[selftest] TILE32 pk 1df so     c8 1x1 mode 3
+[selftest] C2F sq ls            c8 1x1 mode 3
+[selftest] TILE32 ls            c8 1x1 mode 3
+[selftest] AUTO ls              c8 1x1 mode 3
+[selftest] AUTO pk              c8 1x1 mode 3
+[selftest] C2F sq pk            c8 1x1 mode 3
+[selftest] AUTO pk 1df          c8 1x1 mode 3
+[selftest] C2F tiles<=256       c8 1x1 mode 3
+[selftest] C2F tiles<=512       c8 1x1 mode 3
+[selftest] C2F tiles<=768       c8 1x1 mode 3
+[selftest] C2F tiles<=1024      c8 1x1 mode 3
+[selftest] CUDA_BASE            c4 63x15 mode 0
+[selftest] CUDA_BASE+grid       c4 63x15 mode 0
+[selftest] CUDA_OPTIM_1D        c4 63x15 mode 0
+[selftest] CUDA_OPTIM_1D+grid   c4 63x15 mode 0
+[selftest] CUDA_BASE_HDR        c4 63x15 mode 0
+[selftest] CUDA_HALO_HDR        c4 63x15 mode 0
+[selftest] CUDA_BASE_HDR+grid   c4 63x15 mode 0
+[selftest] C2F naive (8+8)      c4 63x15 mode 0
+[selftest] C2F (8+8)            c4 63x15 mode 0
+[selftest] C2F (6+10)           c4 63x15 mode 0
+[selftest] C2F (4+12)           c4 63x15 mode 0
+[selftest] AUTO                 c4 63x15 mode 0
+[selftest] C2F sq               c4 63x15 mode 0
+[selftest] QT                   c4 63x15 mode 0
+[selftest] QT tiles             c4 63x15 mode 0
+[selftest] QT borders           c4 63x15 mode 0
+[selftest] TILE32               c4 63x15 mode 0
+[selftest] TILE32 pk            c4 63x15 mode 0
+[selftest] TILE32 pk f          c4 63x15 mode 0
+[selftest] TILE32 pk 1d         c4 63x15 mode 0
+[selftest] TILE32 pk 1df        c4 63x15 mode 0
+[selftest] TILE32 pk 1df j      c4 63x15 mode 0
+[selftest] TILE32 pk 1df j sk   c4 63x15 mode 0
+[selftest] TILE32 pk 1df j sk ov c4 63x15 mode 0
+[selftest] TILE32 pk 1df so     c4 63x15 mode 0
+[selftest] C2F sq ls            c4 63x15 mode 0
+[selftest] TILE32 ls            c4 63x15 mode 0
+[selftest] AUTO ls              c4 63x15 mode 0
+[selftest] AUTO pk              c4 63x15 mode 0
+[selftest] C2F sq pk            c4 63x15 mode 0
+[selftest] AUTO pk 1df          c4 63x15 mode 0
+[selftest] C2F tiles<=256       c4 63x15 mode 0
+[selftest] C2F tiles<=512       c4 63x15 mode 0
+[selftest] C2F tiles<=768       c4 63x15 mode 0
+[selftest] C2F tiles<=1024      c4 63x15 mode 0
+[selftest] CUDA_BASE            c8 63x15 mode 0
+[selftest] CUDA_BASE+grid       c8 63x15 mode 0
+[selftest] CUDA_OPTIM_1D        c8 63x15 mode 0
+[selftest] CUDA_OPTIM_1D+grid   c8 63x15 mode 0
+[selftest] CUDA_BASE_HDR        c8 63x15 mode 0
+[selftest] CUDA_HALO_HDR        c8 63x15 mode 0
+[selftest] CUDA_BASE_HDR+grid   c8 63x15 mode 0
+[selftest] C2F naive (8+8)      c8 63x15 mode 0
+[selftest] C2F (8+8)            c8 63x15 mode 0
+[selftest] C2F (6+10)           c8 63x15 mode 0
+[selftest] C2F (4+12)           c8 63x15 mode 0
+[selftest] AUTO                 c8 63x15 mode 0
+[selftest] C2F sq               c8 63x15 mode 0
+[selftest] QT                   c8 63x15 mode 0
+[selftest] QT tiles             c8 63x15 mode 0
+[selftest] QT borders           c8 63x15 mode 0
+[selftest] TILE32               c8 63x15 mode 0
+[selftest] TILE32 pk            c8 63x15 mode 0
+[selftest] TILE32 pk f          c8 63x15 mode 0
+[selftest] TILE32 pk 1d         c8 63x15 mode 0
+[selftest] TILE32 pk 1df        c8 63x15 mode 0
+[selftest] TILE32 pk 1df j      c8 63x15 mode 0
+[selftest] TILE32 pk 1df j sk   c8 63x15 mode 0
+[selftest] TILE32 pk 1df j sk ov c8 63x15 mode 0
+[selftest] TILE32 pk 1df so     c8 63x15 mode 0
+[selftest] C2F sq ls            c8 63x15 mode 0
+[selftest] TILE32 ls            c8 63x15 mode 0
+[selftest] AUTO ls              c8 63x15 mode 0
+[selftest] AUTO pk              c8 63x15 mode 0
+[selftest] C2F sq pk            c8 63x15 mode 0
+[selftest] AUTO pk 1df          c8 63x15 mode 0
+[selftest] C2F tiles<=256       c8 63x15 mode 0
+[selftest] C2F tiles<=512       c8 63x15 mode 0
+[selftest] C2F tiles<=768       c8 63x15 mode 0
+[selftest] C2F tiles<=1024      c8 63x15 mode 0
+[selftest] CUDA_BASE            c4 63x15 mode 1
+[selftest] CUDA_BASE+grid       c4 63x15 mode 1
+[selftest] CUDA_OPTIM_1D        c4 63x15 mode 1
+[selftest] CUDA_OPTIM_1D+grid   c4 63x15 mode 1
+[selftest] CUDA_BASE_HDR        c4 63x15 mode 1
+[selftest] CUDA_HALO_HDR        c4 63x15 mode 1
+[selftest] CUDA_BASE_HDR+grid   c4 63x15 mode 1
+[selftest] C2F naive (8+8)      c4 63x15 mode 1
+[selftest] C2F (8+8)            c4 63x15 mode 1
+[selftest] C2F (6+10)           c4 63x15 mode 1
+[selftest] C2F (4+12)           c4 63x15 mode 1
+[selftest] AUTO                 c4 63x15 mode 1
+[selftest] C2F sq               c4 63x15 mode 1
+[selftest] QT                   c4 63x15 mode 1
+[selftest] QT tiles             c4 63x15 mode 1
+[selftest] QT borders           c4 63x15 mode 1
+[selftest] TILE32               c4 63x15 mode 1
+[selftest] TILE32 pk            c4 63x15 mode 1
+[selftest] TILE32 pk f          c4 63x15 mode 1
+[selftest] TILE32 pk 1d         c4 63x15 mode 1
+[selftest] TILE32 pk 1df        c4 63x15 mode 1
+[selftest] TILE32 pk 1df j      c4 63x15 mode 1
+[selftest] TILE32 pk 1df j sk   c4 63x15 mode 1
+[selftest] TILE32 pk 1df j sk ov c4 63x15 mode 1
+[selftest] TILE32 pk 1df so     c4 63x15 mode 1
+[selftest] C2F sq ls            c4 63x15 mode 1
+[selftest] TILE32 ls            c4 63x15 mode 1
+[selftest] AUTO ls              c4 63x15 mode 1
+[selftest] AUTO pk              c4 63x15 mode 1
+[selftest] C2F sq pk            c4 63x15 mode 1
+[selftest] AUTO pk 1df          c4 63x15 mode 1
+[selftest] C2F tiles<=256       c4 63x15 mode 1
+[selftest] C2F tiles<=512       c4 63x15 mode 1
+[selftest] C2F tiles<=768       c4 63x15 mode 1
+[selftest] C2F tiles<=1024      c4 63x15 mode 1
+[selftest] CUDA_BASE            c8 63x15 mode 1
+[selftest] CUDA_BASE+grid       c8 63x15 mode 1
+[selftest] CUDA_OPTIM_1D        c8 63x15 mode 1
+[selftest] CUDA_OPTIM_1D+grid   c8 63x15 mode 1
+[selftest] CUDA_BASE_HDR        c8 63x15 mode 1
+[selftest] CUDA_HALO_HDR        c8 63x15 mode 1
+[selftest] CUDA_BASE_HDR+grid   c8 63x15 mode 1
+[selftest] C2F naive (8+8)      c8 63x15 mode 1
+[selftest] C2F (8+8)            c8 63x15 mode 1
+[selftest] C2F (6+10)           c8 63x15 mode 1
+[selftest] C2F (4+12)           c8 63x15 mode 1
+[selftest] AUTO                 c8 63x15 mode 1
+[selftest] C2F sq               c8 63x15 mode 1
+[selftest] QT                   c8 63x15 mode 1
+[selftest] QT tiles             c8 63x15 mode 1
+[selftest] QT borders           c8 63x15 mode 1
+[selftest] TILE32               c8 63x15 mode 1
+[selftest] TILE32 pk            c8 63x15 mode 1
+[selftest] TILE32 pk f          c8 63x15 mode 1
+[selftest] TILE32 pk 1d         c8 63x15 mode 1
+[selftest] TILE32 pk 1df        c8 63x15 mode 1
+[selftest] TILE32 pk 1df j      c8 63x15 mode 1
+[selftest] TILE32 pk 1df j sk   c8 63x15 mode 1
+[selftest] TILE32 pk 1df j sk ov c8 63x15 mode 1
+[selftest] TILE32 pk 1df so     c8 63x15 mode 1
+[selftest] C2F sq ls            c8 63x15 mode 1
+[selftest] TILE32 ls            c8 63x15 mode 1
+[selftest] AUTO ls              c8 63x15 mode 1
+[selftest] AUTO pk              c8 63x15 mode 1
+[selftest] C2F sq pk            c8 63x15 mode 1
+[selftest] AUTO pk 1df          c8 63x15 mode 1
+[selftest] C2F tiles<=256       c8 63x15 mode 1
+[selftest] C2F tiles<=512       c8 63x15 mode 1
+[selftest] C2F tiles<=768       c8 63x15 mode 1
+[selftest] C2F tiles<=1024      c8 63x15 mode 1
+[selftest] CUDA_BASE            c4 63x15 mode 2
+[selftest] CUDA_BASE+grid       c4 63x15 mode 2
+[selftest] CUDA_OPTIM_1D        c4 63x15 mode 2
+[selftest] CUDA_OPTIM_1D+grid   c4 63x15 mode 2
+[selftest] CUDA_BASE_HDR        c4 63x15 mode 2
+[selftest] CUDA_HALO_HDR        c4 63x15 mode 2
+[selftest] CUDA_BASE_HDR+grid   c4 63x15 mode 2
+[selftest] C2F naive (8+8)      c4 63x15 mode 2
+[selftest] C2F (8+8)            c4 63x15 mode 2
+[selftest] C2F (6+10)           c4 63x15 mode 2
+[selftest] C2F (4+12)           c4 63x15 mode 2
+[selftest] AUTO                 c4 63x15 mode 2
+[selftest] C2F sq               c4 63x15 mode 2
+[selftest] QT                   c4 63x15 mode 2
+[selftest] QT tiles             c4 63x15 mode 2
+[selftest] QT borders           c4 63x15 mode 2
+[selftest] TILE32               c4 63x15 mode 2
+[selftest] TILE32 pk            c4 63x15 mode 2
+[selftest] TILE32 pk f          c4 63x15 mode 2
+[selftest] TILE32 pk 1d         c4 63x15 mode 2
+[selftest] TILE32 pk 1df        c4 63x15 mode 2
+[selftest] TILE32 pk 1df j      c4 63x15 mode 2
+[selftest] TILE32 pk 1df j sk   c4 63x15 mode 2
+[selftest] TILE32 pk 1df j sk ov c4 63x15 mode 2
+[selftest] TILE32 pk 1df so     c4 63x15 mode 2
+[selftest] C2F sq ls            c4 63x15 mode 2
+[selftest] TILE32 ls            c4 63x15 mode 2
+[selftest] AUTO ls              c4 63x15 mode 2
+[selftest] AUTO pk              c4 63x15 mode 2
+[selftest] C2F sq pk            c4 63x15 mode 2
+[selftest] AUTO pk 1df          c4 63x15 mode 2
+[selftest] C2F tiles<=256       c4 63x15 mode 2
+[selftest] C2F tiles<=512       c4 63x15 mode 2
+[selftest] C2F tiles<=768       c4 63x15 mode 2
+[selftest] C2F tiles<=1024      c4 63x15 mode 2
+[selftest] CUDA_BASE            c8 63x15 mode 2
+[selftest] CUDA_BASE+grid       c8 63x15 mode 2
+[selftest] CUDA_OPTIM_1D        c8 63x15 mode 2
+[selftest] CUDA_OPTIM_1D+grid   c8 63x15 mode 2
+[selftest] CUDA_BASE_HDR        c8 63x15 mode 2
+[selftest] CUDA_HALO_HDR        c8 63x15 mode 2
+[selftest] CUDA_BASE_HDR+grid   c8 63x15 mode 2
+[selftest] C2F naive (8+8)      c8 63x15 mode 2
+[selftest] C2F (8+8)            c8 63x15 mode 2
+[selftest] C2F (6+10)           c8 63x15 mode 2
+[selftest] C2F (4+12)           c8 63x15 mode 2
+[selftest] AUTO                 c8 63x15 mode 2
+[selftest] C2F sq               c8 63x15 mode 2
+[selftest] QT                   c8 63x15 mode 2
+[selftest] QT tiles             c8 63x15 mode 2
+[selftest] QT borders           c8 63x15 mode 2
+[selftest] TILE32               c8 63x15 mode 2
+[selftest] TILE32 pk            c8 63x15 mode 2
+[selftest] TILE32 pk f          c8 63x15 mode 2
+[selftest] TILE32 pk 1d         c8 63x15 mode 2
+[selftest] TILE32 pk 1df        c8 63x15 mode 2
+[selftest] TILE32 pk 1df j      c8 63x15 mode 2
+[selftest] TILE32 pk 1df j sk   c8 63x15 mode 2
+[selftest] TILE32 pk 1df j sk ov c8 63x15 mode 2
+[selftest] TILE32 pk 1df so     c8 63x15 mode 2
+[selftest] C2F sq ls            c8 63x15 mode 2
+[selftest] TILE32 ls            c8 63x15 mode 2
+[selftest] AUTO ls              c8 63x15 mode 2
+[selftest] AUTO pk              c8 63x15 mode 2
+[selftest] C2F sq pk            c8 63x15 mode 2
+[selftest] AUTO pk 1df          c8 63x15 mode 2
+[selftest] C2F tiles<=256       c8 63x15 mode 2
+[selftest] C2F tiles<=512       c8 63x15 mode 2
+[selftest] C2F tiles<=768       c8 63x15 mode 2
+[selftest] C2F tiles<=1024      c8 63x15 mode 2
+[selftest] CUDA_BASE            c4 63x15 mode 3
+[selftest] CUDA_BASE+grid       c4 63x15 mode 3
+[selftest] CUDA_OPTIM_1D        c4 63x15 mode 3
+[selftest] CUDA_OPTIM_1D+grid   c4 63x15 mode 3
+[selftest] CUDA_BASE_HDR        c4 63x15 mode 3
+[selftest] CUDA_HALO_HDR        c4 63x15 mode 3
+[selftest] CUDA_BASE_HDR+grid   c4 63x15 mode 3
+[selftest] C2F naive (8+8)      c4 63x15 mode 3
+[selftest] C2F (8+8)            c4 63x15 mode 3
+[selftest] C2F (6+10)           c4 63x15 mode 3
+[selftest] C2F (4+12)           c4 63x15 mode 3
+[selftest] AUTO                 c4 63x15 mode 3
+[selftest] C2F sq               c4 63x15 mode 3
+[selftest] QT                   c4 63x15 mode 3
+[selftest] QT tiles             c4 63x15 mode 3
+[selftest] QT borders           c4 63x15 mode 3
+[selftest] TILE32               c4 63x15 mode 3
+[selftest] TILE32 pk            c4 63x15 mode 3
+[selftest] TILE32 pk f          c4 63x15 mode 3
+[selftest] TILE32 pk 1d         c4 63x15 mode 3
+[selftest] TILE32 pk 1df        c4 63x15 mode 3
+[selftest] TILE32 pk 1df j      c4 63x15 mode 3
+[selftest] TILE32 pk 1df j sk   c4 63x15 mode 3
+[selftest] TILE32 pk 1df j sk ov c4 63x15 mode 3
+[selftest] TILE32 pk 1df so     c4 63x15 mode 3
+[selftest] C2F sq ls            c4 63x15 mode 3
+[selftest] TILE32 ls            c4 63x15 mode 3
+[selftest] AUTO ls              c4 63x15 mode 3
+[selftest] AUTO pk              c4 63x15 mode 3
+[selftest] C2F sq pk            c4 63x15 mode 3
+[selftest] AUTO pk 1df          c4 63x15 mode 3
+[selftest] C2F tiles<=256       c4 63x15 mode 3
+[selftest] C2F tiles<=512       c4 63x15 mode 3
+[selftest] C2F tiles<=768       c4 63x15 mode 3
+[selftest] C2F tiles<=1024      c4 63x15 mode 3
+[selftest] CUDA_BASE            c8 63x15 mode 3
+[selftest] CUDA_BASE+grid       c8 63x15 mode 3
+[selftest] CUDA_OPTIM_1D        c8 63x15 mode 3
+[selftest] CUDA_OPTIM_1D+grid   c8 63x15 mode 3
+[selftest] CUDA_BASE_HDR        c8 63x15 mode 3
+[selftest] CUDA_HALO_HDR        c8 63x15 mode 3
+[selftest] CUDA_BASE_HDR+grid   c8 63x15 mode 3
+[selftest] C2F naive (8+8)      c8 63x15 mode 3
+[selftest] C2F (8+8)            c8 63x15 mode 3
+[selftest] C2F (6+10)           c8 63x15 mode 3
+[selftest] C2F (4+12)           c8 63x15 mode 3
+[selftest] AUTO                 c8 63x15 mode 3
+[selftest] C2F sq               c8 63x15 mode 3
+[selftest] QT                   c8 63x15 mode 3
+[selftest] QT tiles             c8 63x15 mode 3
+[selftest] QT borders           c8 63x15 mode 3
+[selftest] TILE32               c8 63x15 mode 3
+[selftest] TILE32 pk            c8 63x15 mode 3
+[selftest] TILE32 pk f          c8 63x15 mode 3
+[selftest] TILE32 pk 1d         c8 63x15 mode 3
+[selftest] TILE32 pk 1df        c8 63x15 mode 3
+[selftest] TILE32 pk 1df j      c8 63x15 mode 3
+[selftest] TILE32 pk 1df j sk   c8 63x15 mode 3
+[selftest] TILE32 pk 1df j sk ov c8 63x15 mode 3
+[selftest] TILE32 pk 1df so     c8 63x15 mode 3
+[selftest] C2F sq ls            c8 63x15 mode 3
+[selftest] TILE32 ls            c8 63x15 mode 3
+[selftest] AUTO ls              c8 63x15 mode 3
+[selftest] AUTO pk              c8 63x15 mode 3
+[selftest] C2F sq pk            c8 63x15 mode 3
+[selftest] AUTO pk 1df          c8 63x15 mode 3
+[selftest] C2F tiles<=256       c8 63x15 mode 3
+[selftest] C2F tiles<=512       c8 63x15 mode 3
+[selftest] C2F tiles<=768       c8 63x15 mode 3
+[selftest] C2F tiles<=1024      c8 63x15 mode 3
+[selftest] CUDA_BASE            c4 64x16 mode 0
+[selftest] CUDA_BASE+grid       c4 64x16 mode 0
+[selftest] CUDA_OPTIM_1D        c4 64x16 mode 0
+[selftest] CUDA_OPTIM_1D+grid   c4 64x16 mode 0
+[selftest] CUDA_BASE_HDR        c4 64x16 mode 0
+[selftest] CUDA_HALO_HDR        c4 64x16 mode 0
+[selftest] CUDA_BASE_HDR+grid   c4 64x16 mode 0
+[selftest] C2F naive (8+8)      c4 64x16 mode 0
+[selftest] C2F (8+8)            c4 64x16 mode 0
+[selftest] C2F (6+10)           c4 64x16 mode 0
+[selftest] C2F (4+12)           c4 64x16 mode 0
+[selftest] AUTO                 c4 64x16 mode 0
+[selftest] C2F sq               c4 64x16 mode 0
+[selftest] QT                   c4 64x16 mode 0
+[selftest] QT tiles             c4 64x16 mode 0
+[selftest] QT borders           c4 64x16 mode 0
+[selftest] TILE32               c4 64x16 mode 0
+[selftest] TILE32 pk            c4 64x16 mode 0
+[selftest] TILE32 pk f          c4 64x16 mode 0
+[selftest] TILE32 pk 1d         c4 64x16 mode 0
+[selftest] TILE32 pk 1df        c4 64x16 mode 0
+[selftest] TILE32 pk 1df j      c4 64x16 mode 0
+[selftest] TILE32 pk 1df j sk   c4 64x16 mode 0
+[selftest] TILE32 pk 1df j sk ov c4 64x16 mode 0
+[selftest] TILE32 pk 1df so     c4 64x16 mode 0
+[selftest] C2F sq ls            c4 64x16 mode 0
+[selftest] TILE32 ls            c4 64x16 mode 0
+[selftest] AUTO ls              c4 64x16 mode 0
+[selftest] AUTO pk              c4 64x16 mode 0
+[selftest] C2F sq pk            c4 64x16 mode 0
+[selftest] AUTO pk 1df          c4 64x16 mode 0
+[selftest] C2F tiles<=256       c4 64x16 mode 0
+[selftest] C2F tiles<=512       c4 64x16 mode 0
+[selftest] C2F tiles<=768       c4 64x16 mode 0
+[selftest] C2F tiles<=1024      c4 64x16 mode 0
+[selftest] CUDA_BASE            c8 64x16 mode 0
+[selftest] CUDA_BASE+grid       c8 64x16 mode 0
+[selftest] CUDA_OPTIM_1D        c8 64x16 mode 0
+[selftest] CUDA_OPTIM_1D+grid   c8 64x16 mode 0
+[selftest] CUDA_BASE_HDR        c8 64x16 mode 0
+[selftest] CUDA_HALO_HDR        c8 64x16 mode 0
+[selftest] CUDA_BASE_HDR+grid   c8 64x16 mode 0
+[selftest] C2F naive (8+8)      c8 64x16 mode 0
+[selftest] C2F (8+8)            c8 64x16 mode 0
+[selftest] C2F (6+10)           c8 64x16 mode 0
+[selftest] C2F (4+12)           c8 64x16 mode 0
+[selftest] AUTO                 c8 64x16 mode 0
+[selftest] C2F sq               c8 64x16 mode 0
+[selftest] QT                   c8 64x16 mode 0
+[selftest] QT tiles             c8 64x16 mode 0
+[selftest] QT borders           c8 64x16 mode 0
+[selftest] TILE32               c8 64x16 mode 0
+[selftest] TILE32 pk            c8 64x16 mode 0
+[selftest] TILE32 pk f          c8 64x16 mode 0
+[selftest] TILE32 pk 1d         c8 64x16 mode 0
+[selftest] TILE32 pk 1df        c8 64x16 mode 0
+[selftest] TILE32 pk 1df j      c8 64x16 mode 0
+[selftest] TILE32 pk 1df j sk   c8 64x16 mode 0
+[selftest] TILE32 pk 1df j sk ov c8 64x16 mode 0
+[selftest] TILE32 pk 1df so     c8 64x16 mode 0
+[selftest] C2F sq ls            c8 64x16 mode 0
+[selftest] TILE32 ls            c8 64x16 mode 0
+[selftest] AUTO ls              c8 64x16 mode 0
+[selftest] AUTO pk              c8 64x16 mode 0
+[selftest] C2F sq pk            c8 64x16 mode 0
+[selftest] AUTO pk 1df          c8 64x16 mode 0
+[selftest] C2F tiles<=256       c8 64x16 mode 0
+[selftest] C2F tiles<=512       c8 64x16 mode 0
+[selftest] C2F tiles<=768       c8 64x16 mode 0
+[selftest] C2F tiles<=1024      c8 64x16 mode 0
+[selftest] CUDA_BASE            c4 64x16 mode 1
+[selftest] CUDA_BASE+grid       c4 64x16 mode 1
+[selftest] CUDA_OPTIM_1D        c4 64x16 mode 1
+[selftest] CUDA_OPTIM_1D+grid   c4 64x16 mode 1
+[selftest] CUDA_BASE_HDR        c4 64x16 mode 1
+[selftest] CUDA_HALO_HDR        c4 64x16 mode 1
+[selftest] CUDA_BASE_HDR+grid   c4 64x16 mode 1
+[selftest] C2F naive (8+8)      c4 64x16 mode 1
+[selftest] C2F (8+8)            c4 64x16 mode 1
+[selftest] C2F (6+10)           c4 64x16 mode 1
+[selftest] C2F (4+12)           c4 64x16 mode 1
+[selftest] AUTO                 c4 64x16 mode 1
+[selftest] C2F sq               c4 64x16 mode 1
+[selftest] QT                   c4 64x16 mode 1
+[selftest] QT tiles             c4 64x16 mode 1
+[selftest] QT borders           c4 64x16 mode 1
+[selftest] TILE32               c4 64x16 mode 1
+[selftest] TILE32 pk            c4 64x16 mode 1
+[selftest] TILE32 pk f          c4 64x16 mode 1
+[selftest] TILE32 pk 1d         c4 64x16 mode 1
+[selftest] TILE32 pk 1df        c4 64x16 mode 1
+[selftest] TILE32 pk 1df j      c4 64x16 mode 1
+[selftest] TILE32 pk 1df j sk   c4 64x16 mode 1
+[selftest] TILE32 pk 1df j sk ov c4 64x16 mode 1
+[selftest] TILE32 pk 1df so     c4 64x16 mode 1
+[selftest] C2F sq ls            c4 64x16 mode 1
+[selftest] TILE32 ls            c4 64x16 mode 1
+[selftest] AUTO ls              c4 64x16 mode 1
+[selftest] AUTO pk              c4 64x16 mode 1
+[selftest] C2F sq pk            c4 64x16 mode 1
+[selftest] AUTO pk 1df          c4 64x16 mode 1
+[selftest] C2F tiles<=256       c4 64x16 mode 1
+[selftest] C2F tiles<=512       c4 64x16 mode 1
+[selftest] C2F tiles<=768       c4 64x16 mode 1
+[selftest] C2F tiles<=1024      c4 64x16 mode 1
+[selftest] CUDA_BASE            c8 64x16 mode 1
+[selftest] CUDA_BASE+grid       c8 64x16 mode 1
+[selftest] CUDA_OPTIM_1D        c8 64x16 mode 1
+[selftest] CUDA_OPTIM_1D+grid   c8 64x16 mode 1
+[selftest] CUDA_BASE_HDR        c8 64x16 mode 1
+[selftest] CUDA_HALO_HDR        c8 64x16 mode 1
+[selftest] CUDA_BASE_HDR+grid   c8 64x16 mode 1
+[selftest] C2F naive (8+8)      c8 64x16 mode 1
+[selftest] C2F (8+8)            c8 64x16 mode 1
+[selftest] C2F (6+10)           c8 64x16 mode 1
+[selftest] C2F (4+12)           c8 64x16 mode 1
+[selftest] AUTO                 c8 64x16 mode 1
+[selftest] C2F sq               c8 64x16 mode 1
+[selftest] QT                   c8 64x16 mode 1
+[selftest] QT tiles             c8 64x16 mode 1
+[selftest] QT borders           c8 64x16 mode 1
+[selftest] TILE32               c8 64x16 mode 1
+[selftest] TILE32 pk            c8 64x16 mode 1
+[selftest] TILE32 pk f          c8 64x16 mode 1
+[selftest] TILE32 pk 1d         c8 64x16 mode 1
+[selftest] TILE32 pk 1df        c8 64x16 mode 1
+[selftest] TILE32 pk 1df j      c8 64x16 mode 1
+[selftest] TILE32 pk 1df j sk   c8 64x16 mode 1
+[selftest] TILE32 pk 1df j sk ov c8 64x16 mode 1
+[selftest] TILE32 pk 1df so     c8 64x16 mode 1
+[selftest] C2F sq ls            c8 64x16 mode 1
+[selftest] TILE32 ls            c8 64x16 mode 1
+[selftest] AUTO ls              c8 64x16 mode 1
+[selftest] AUTO pk              c8 64x16 mode 1
+[selftest] C2F sq pk            c8 64x16 mode 1
+[selftest] AUTO pk 1df          c8 64x16 mode 1
+[selftest] C2F tiles<=256       c8 64x16 mode 1
+[selftest] C2F tiles<=512       c8 64x16 mode 1
+[selftest] C2F tiles<=768       c8 64x16 mode 1
+[selftest] C2F tiles<=1024      c8 64x16 mode 1
+[selftest] CUDA_BASE            c4 64x16 mode 2
+[selftest] CUDA_BASE+grid       c4 64x16 mode 2
+[selftest] CUDA_OPTIM_1D        c4 64x16 mode 2
+[selftest] CUDA_OPTIM_1D+grid   c4 64x16 mode 2
+[selftest] CUDA_BASE_HDR        c4 64x16 mode 2
+[selftest] CUDA_HALO_HDR        c4 64x16 mode 2
+[selftest] CUDA_BASE_HDR+grid   c4 64x16 mode 2
+[selftest] C2F naive (8+8)      c4 64x16 mode 2
+[selftest] C2F (8+8)            c4 64x16 mode 2
+[selftest] C2F (6+10)           c4 64x16 mode 2
+[selftest] C2F (4+12)           c4 64x16 mode 2
+[selftest] AUTO                 c4 64x16 mode 2
+[selftest] C2F sq               c4 64x16 mode 2
+[selftest] QT                   c4 64x16 mode 2
+[selftest] QT tiles             c4 64x16 mode 2
+[selftest] QT borders           c4 64x16 mode 2
+[selftest] TILE32               c4 64x16 mode 2
+[selftest] TILE32 pk            c4 64x16 mode 2
+[selftest] TILE32 pk f          c4 64x16 mode 2
+[selftest] TILE32 pk 1d         c4 64x16 mode 2
+[selftest] TILE32 pk 1df        c4 64x16 mode 2
+[selftest] TILE32 pk 1df j      c4 64x16 mode 2
+[selftest] TILE32 pk 1df j sk   c4 64x16 mode 2
+[selftest] TILE32 pk 1df j sk ov c4 64x16 mode 2
+[selftest] TILE32 pk 1df so     c4 64x16 mode 2
+[selftest] C2F sq ls            c4 64x16 mode 2
+[selftest] TILE32 ls            c4 64x16 mode 2
+[selftest] AUTO ls              c4 64x16 mode 2
+[selftest] AUTO pk              c4 64x16 mode 2
+[selftest] C2F sq pk            c4 64x16 mode 2
+[selftest] AUTO pk 1df          c4 64x16 mode 2
+[selftest] C2F tiles<=256       c4 64x16 mode 2
+[selftest] C2F tiles<=512       c4 64x16 mode 2
+[selftest] C2F tiles<=768       c4 64x16 mode 2
+[selftest] C2F tiles<=1024      c4 64x16 mode 2
+[selftest] CUDA_BASE            c8 64x16 mode 2
+[selftest] CUDA_BASE+grid       c8 64x16 mode 2
+[selftest] CUDA_OPTIM_1D        c8 64x16 mode 2
+[selftest] CUDA_OPTIM_1D+grid   c8 64x16 mode 2
+[selftest] CUDA_BASE_HDR        c8 64x16 mode 2
+[selftest] CUDA_HALO_HDR        c8 64x16 mode 2
+[selftest] CUDA_BASE_HDR+grid   c8 64x16 mode 2
+[selftest] C2F naive (8+8)      c8 64x16 mode 2
+[selftest] C2F (8+8)            c8 64x16 mode 2
+[selftest] C2F (6+10)           c8 64x16 mode 2
+[selftest] C2F (4+12)           c8 64x16 mode 2
+[selftest] AUTO                 c8 64x16 mode 2
+[selftest] C2F sq               c8 64x16 mode 2
+[selftest] QT                   c8 64x16 mode 2
+[selftest] QT tiles             c8 64x16 mode 2
+[selftest] QT borders           c8 64x16 mode 2
+[selftest] TILE32               c8 64x16 mode 2
+[selftest] TILE32 pk            c8 64x16 mode 2
+[selftest] TILE32 pk f          c8 64x16 mode 2
+[selftest] TILE32 pk 1d         c8 64x16 mode 2
+[selftest] TILE32 pk 1df        c8 64x16 mode 2
+[selftest] TILE32 pk 1df j      c8 64x16 mode 2
+[selftest] TILE32 pk 1df j sk   c8 64x16 mode 2
+[selftest] TILE32 pk 1df j sk ov c8 64x16 mode 2
+[selftest] TILE32 pk 1df so     c8 64x16 mode 2
+[selftest] C2F sq ls            c8 64x16 mode 2
+[selftest] TILE32 ls            c8 64x16 mode 2
+[selftest] AUTO ls              c8 64x16 mode 2
+[selftest] AUTO pk              c8 64x16 mode 2
+[selftest] C2F sq pk            c8 64x16 mode 2
+[selftest] AUTO pk 1df          c8 64x16 mode 2
+[selftest] C2F tiles<=256       c8 64x16 mode 2
+[selftest] C2F tiles<=512       c8 64x16 mode 2
+[selftest] C2F tiles<=768       c8 64x16 mode 2
+[selftest] C2F tiles<=1024      c8 64x16 mode 2
+[selftest] CUDA_BASE            c4 64x16 mode 3
+[selftest] CUDA_BASE+grid       c4 64x16 mode 3
+[selftest] CUDA_OPTIM_1D        c4 64x16 mode 3
+[selftest] CUDA_OPTIM_1D+grid   c4 64x16 mode 3
+[selftest] CUDA_BASE_HDR        c4 64x16 mode 3
+[selftest] CUDA_HALO_HDR        c4 64x16 mode 3
+[selftest] CUDA_BASE_HDR+grid   c4 64x16 mode 3
+[selftest] C2F naive (8+8)      c4 64x16 mode 3
+[selftest] C2F (8+8)            c4 64x16 mode 3
+[selftest] C2F (6+10)           c4 64x16 mode 3
+[selftest] C2F (4+12)           c4 64x16 mode 3
+[selftest] AUTO                 c4 64x16 mode 3
+[selftest] C2F sq               c4 64x16 mode 3
+[selftest] QT                   c4 64x16 mode 3
+[selftest] QT tiles             c4 64x16 mode 3
+[selftest] QT borders           c4 64x16 mode 3
+[selftest] TILE32               c4 64x16 mode 3
+[selftest] TILE32 pk            c4 64x16 mode 3
+[selftest] TILE32 pk f          c4 64x16 mode 3
+[selftest] TILE32 pk 1d         c4 64x16 mode 3
+[selftest] TILE32 pk 1df        c4 64x16 mode 3
+[selftest] TILE32 pk 1df j      c4 64x16 mode 3
+[selftest] TILE32 pk 1df j sk   c4 64x16 mode 3
+[selftest] TILE32 pk 1df j sk ov c4 64x16 mode 3
+[selftest] TILE32 pk 1df so     c4 64x16 mode 3
+[selftest] C2F sq ls            c4 64x16 mode 3
+[selftest] TILE32 ls            c4 64x16 mode 3
+[selftest] AUTO ls              c4 64x16 mode 3
+[selftest] AUTO pk              c4 64x16 mode 3
+[selftest] C2F sq pk            c4 64x16 mode 3
+[selftest] AUTO pk 1df          c4 64x16 mode 3
+[selftest] C2F tiles<=256       c4 64x16 mode 3
+[selftest] C2F tiles<=512       c4 64x16 mode 3
+[selftest] C2F tiles<=768       c4 64x16 mode 3
+[selftest] C2F tiles<=1024      c4 64x16 mode 3
+[selftest] CUDA_BASE            c8 64x16 mode 3
+[selftest] CUDA_BASE+grid       c8 64x16 mode 3
+[selftest] CUDA_OPTIM_1D        c8 64x16 mode 3
+[selftest] CUDA_OPTIM_1D+grid   c8 64x16 mode 3
+[selftest] CUDA_BASE_HDR        c8 64x16 mode 3
+[selftest] CUDA_HALO_HDR        c8 64x16 mode 3
+[selftest] CUDA_BASE_HDR+grid   c8 64x16 mode 3
+[selftest] C2F naive (8+8)      c8 64x16 mode 3
+[selftest] C2F (8+8)            c8 64x16 mode 3
+[selftest] C2F (6+10)           c8 64x16 mode 3
+[selftest] C2F (4+12)           c8 64x16 mode 3
+[selftest] AUTO                 c8 64x16 mode 3
+[selftest] C2F sq               c8 64x16 mode 3
+[selftest] QT                   c8 64x16 mode 3
+[selftest] QT tiles             c8 64x16 mode 3
+[selftest] QT borders           c8 64x16 mode 3
+[selftest] TILE32               c8 64x16 mode 3
+[selftest] TILE32 pk            c8 64x16 mode 3
+[selftest] TILE32 pk f          c8 64x16 mode 3
+[selftest] TILE32 pk 1d         c8 64x16 mode 3
+[selftest] TILE32 pk 1df        c8 64x16 mode 3
+[selftest] TILE32 pk 1df j      c8 64x16 mode 3
+[selftest] TILE32 pk 1df j sk   c8 64x16 mode 3
+[selftest] TILE32 pk 1df j sk ov c8 64x16 mode 3
+[selftest] TILE32 pk 1df so     c8 64x16 mode 3
+[selftest] C2F sq ls            c8 64x16 mode 3
+[selftest] TILE32 ls            c8 64x16 mode 3
+[selftest] AUTO ls              c8 64x16 mode 3
+[selftest] AUTO pk              c8 64x16 mode 3
+[selftest] C2F sq pk            c8 64x16 mode 3
+[selftest] AUTO pk 1df          c8 64x16 mode 3
+[selftest] C2F tiles<=256       c8 64x16 mode 3
+[selftest] C2F tiles<=512       c8 64x16 mode 3
+[selftest] C2F tiles<=768       c8 64x16 mode 3
+[selftest] C2F tiles<=1024      c8 64x16 mode 3
+[selftest] CUDA_BASE            c4 65x17 mode 0
+[selftest] CUDA_BASE+grid       c4 65x17 mode 0
+[selftest] CUDA_OPTIM_1D        c4 65x17 mode 0
+[selftest] CUDA_OPTIM_1D+grid   c4 65x17 mode 0
+[selftest] CUDA_BASE_HDR        c4 65x17 mode 0
+[selftest] CUDA_HALO_HDR        c4 65x17 mode 0
+[selftest] CUDA_BASE_HDR+grid   c4 65x17 mode 0
+[selftest] C2F naive (8+8)      c4 65x17 mode 0
+[selftest] C2F (8+8)            c4 65x17 mode 0
+[selftest] C2F (6+10)           c4 65x17 mode 0
+[selftest] C2F (4+12)           c4 65x17 mode 0
+[selftest] AUTO                 c4 65x17 mode 0
+[selftest] C2F sq               c4 65x17 mode 0
+[selftest] QT                   c4 65x17 mode 0
+[selftest] QT tiles             c4 65x17 mode 0
+[selftest] QT borders           c4 65x17 mode 0
+[selftest] TILE32               c4 65x17 mode 0
+[selftest] TILE32 pk            c4 65x17 mode 0
+[selftest] TILE32 pk f          c4 65x17 mode 0
+[selftest] TILE32 pk 1d         c4 65x17 mode 0
+[selftest] TILE32 pk 1df        c4 65x17 mode 0
+[selftest] TILE32 pk 1df j      c4 65x17 mode 0
+[selftest] TILE32 pk 1df j sk   c4 65x17 mode 0
+[selftest] TILE32 pk 1df j sk ov c4 65x17 mode 0
+[selftest] TILE32 pk 1df so     c4 65x17 mode 0
+[selftest] C2F sq ls            c4 65x17 mode 0
+[selftest] TILE32 ls            c4 65x17 mode 0
+[selftest] AUTO ls              c4 65x17 mode 0
+[selftest] AUTO pk              c4 65x17 mode 0
+[selftest] C2F sq pk            c4 65x17 mode 0
+[selftest] AUTO pk 1df          c4 65x17 mode 0
+[selftest] C2F tiles<=256       c4 65x17 mode 0
+[selftest] C2F tiles<=512       c4 65x17 mode 0
+[selftest] C2F tiles<=768       c4 65x17 mode 0
+[selftest] C2F tiles<=1024      c4 65x17 mode 0
+[selftest] CUDA_BASE            c8 65x17 mode 0
+[selftest] CUDA_BASE+grid       c8 65x17 mode 0
+[selftest] CUDA_OPTIM_1D        c8 65x17 mode 0
+[selftest] CUDA_OPTIM_1D+grid   c8 65x17 mode 0
+[selftest] CUDA_BASE_HDR        c8 65x17 mode 0
+[selftest] CUDA_HALO_HDR        c8 65x17 mode 0
+[selftest] CUDA_BASE_HDR+grid   c8 65x17 mode 0
+[selftest] C2F naive (8+8)      c8 65x17 mode 0
+[selftest] C2F (8+8)            c8 65x17 mode 0
+[selftest] C2F (6+10)           c8 65x17 mode 0
+[selftest] C2F (4+12)           c8 65x17 mode 0
+[selftest] AUTO                 c8 65x17 mode 0
+[selftest] C2F sq               c8 65x17 mode 0
+[selftest] QT                   c8 65x17 mode 0
+[selftest] QT tiles             c8 65x17 mode 0
+[selftest] QT borders           c8 65x17 mode 0
+[selftest] TILE32               c8 65x17 mode 0
+[selftest] TILE32 pk            c8 65x17 mode 0
+[selftest] TILE32 pk f          c8 65x17 mode 0
+[selftest] TILE32 pk 1d         c8 65x17 mode 0
+[selftest] TILE32 pk 1df        c8 65x17 mode 0
+[selftest] TILE32 pk 1df j      c8 65x17 mode 0
+[selftest] TILE32 pk 1df j sk   c8 65x17 mode 0
+[selftest] TILE32 pk 1df j sk ov c8 65x17 mode 0
+[selftest] TILE32 pk 1df so     c8 65x17 mode 0
+[selftest] C2F sq ls            c8 65x17 mode 0
+[selftest] TILE32 ls            c8 65x17 mode 0
+[selftest] AUTO ls              c8 65x17 mode 0
+[selftest] AUTO pk              c8 65x17 mode 0
+[selftest] C2F sq pk            c8 65x17 mode 0
+[selftest] AUTO pk 1df          c8 65x17 mode 0
+[selftest] C2F tiles<=256       c8 65x17 mode 0
+[selftest] C2F tiles<=512       c8 65x17 mode 0
+[selftest] C2F tiles<=768       c8 65x17 mode 0
+[selftest] C2F tiles<=1024      c8 65x17 mode 0
+[selftest] CUDA_BASE            c4 65x17 mode 1
+[selftest] CUDA_BASE+grid       c4 65x17 mode 1
+[selftest] CUDA_OPTIM_1D        c4 65x17 mode 1
+[selftest] CUDA_OPTIM_1D+grid   c4 65x17 mode 1
+[selftest] CUDA_BASE_HDR        c4 65x17 mode 1
+[selftest] CUDA_HALO_HDR        c4 65x17 mode 1
+[selftest] CUDA_BASE_HDR+grid   c4 65x17 mode 1
+[selftest] C2F naive (8+8)      c4 65x17 mode 1
+[selftest] C2F (8+8)            c4 65x17 mode 1
+[selftest] C2F (6+10)           c4 65x17 mode 1
+[selftest] C2F (4+12)           c4 65x17 mode 1
+[selftest] AUTO                 c4 65x17 mode 1
+[selftest] C2F sq               c4 65x17 mode 1
+[selftest] QT                   c4 65x17 mode 1
+[selftest] QT tiles             c4 65x17 mode 1
+[selftest] QT borders           c4 65x17 mode 1
+[selftest] TILE32               c4 65x17 mode 1
+[selftest] TILE32 pk            c4 65x17 mode 1
+[selftest] TILE32 pk f          c4 65x17 mode 1
+[selftest] TILE32 pk 1d         c4 65x17 mode 1
+[selftest] TILE32 pk 1df        c4 65x17 mode 1
+[selftest] TILE32 pk 1df j      c4 65x17 mode 1
+[selftest] TILE32 pk 1df j sk   c4 65x17 mode 1
+[selftest] TILE32 pk 1df j sk ov c4 65x17 mode 1
+[selftest] TILE32 pk 1df so     c4 65x17 mode 1
+[selftest] C2F sq ls            c4 65x17 mode 1
+[selftest] TILE32 ls            c4 65x17 mode 1
+[selftest] AUTO ls              c4 65x17 mode 1
+[selftest] AUTO pk              c4 65x17 mode 1
+[selftest] C2F sq pk            c4 65x17 mode 1
+[selftest] AUTO pk 1df          c4 65x17 mode 1
+[selftest] C2F tiles<=256       c4 65x17 mode 1
+[selftest] C2F tiles<=512       c4 65x17 mode 1
+[selftest] C2F tiles<=768       c4 65x17 mode 1
+[selftest] C2F tiles<=1024      c4 65x17 mode 1
+[selftest] CUDA_BASE            c8 65x17 mode 1
+[selftest] CUDA_BASE+grid       c8 65x17 mode 1
+[selftest] CUDA_OPTIM_1D        c8 65x17 mode 1
+[selftest] CUDA_OPTIM_1D+grid   c8 65x17 mode 1
+[selftest] CUDA_BASE_HDR        c8 65x17 mode 1
+[selftest] CUDA_HALO_HDR        c8 65x17 mode 1
+[selftest] CUDA_BASE_HDR+grid   c8 65x17 mode 1
+[selftest] C2F naive (8+8)      c8 65x17 mode 1
+[selftest] C2F (8+8)            c8 65x17 mode 1
+[selftest] C2F (6+10)           c8 65x17 mode 1
+[selftest] C2F (4+12)           c8 65x17 mode 1
+[selftest] AUTO                 c8 65x17 mode 1
+[selftest] C2F sq               c8 65x17 mode 1
+[selftest] QT                   c8 65x17 mode 1
+[selftest] QT tiles             c8 65x17 mode 1
+[selftest] QT borders           c8 65x17 mode 1
+[selftest] TILE32               c8 65x17 mode 1
+[selftest] TILE32 pk            c8 65x17 mode 1
+[selftest] TILE32 pk f          c8 65x17 mode 1
+[selftest] TILE32 pk 1d         c8 65x17 mode 1
+[selftest] TILE32 pk 1df        c8 65x17 mode 1
+[selftest] TILE32 pk 1df j      c8 65x17 mode 1
+[selftest] TILE32 pk 1df j sk   c8 65x17 mode 1
+[selftest] TILE32 pk 1df j sk ov c8 65x17 mode 1
+[selftest] TILE32 pk 1df so     c8 65x17 mode 1
+[selftest] C2F sq ls            c8 65x17 mode 1
+[selftest] TILE32 ls            c8 65x17 mode 1
+[selftest] AUTO ls              c8 65x17 mode 1
+[selftest] AUTO pk              c8 65x17 mode 1
+[selftest] C2F sq pk            c8 65x17 mode 1
+[selftest] AUTO pk 1df          c8 65x17 mode 1
+[selftest] C2F tiles<=256       c8 65x17 mode 1
+[selftest] C2F tiles<=512       c8 65x17 mode 1
+[selftest] C2F tiles<=768       c8 65x17 mode 1
+[selftest] C2F tiles<=1024      c8 65x17 mode 1
+[selftest] CUDA_BASE            c4 65x17 mode 2
+[selftest] CUDA_BASE+grid       c4 65x17 mode 2
+[selftest] CUDA_OPTIM_1D        c4 65x17 mode 2
+[selftest] CUDA_OPTIM_1D+grid   c4 65x17 mode 2
+[selftest] CUDA_BASE_HDR        c4 65x17 mode 2
+[selftest] CUDA_HALO_HDR        c4 65x17 mode 2
+[selftest] CUDA_BASE_HDR+grid   c4 65x17 mode 2
+[selftest] C2F naive (8+8)      c4 65x17 mode 2
+[selftest] C2F (8+8)            c4 65x17 mode 2
+[selftest] C2F (6+10)           c4 65x17 mode 2
+[selftest] C2F (4+12)           c4 65x17 mode 2
+[selftest] AUTO                 c4 65x17 mode 2
+[selftest] C2F sq               c4 65x17 mode 2
+[selftest] QT                   c4 65x17 mode 2
+[selftest] QT tiles             c4 65x17 mode 2
+[selftest] QT borders           c4 65x17 mode 2
+[selftest] TILE32               c4 65x17 mode 2
+[selftest] TILE32 pk            c4 65x17 mode 2
+[selftest] TILE32 pk f          c4 65x17 mode 2
+[selftest] TILE32 pk 1d         c4 65x17 mode 2
+[selftest] TILE32 pk 1df        c4 65x17 mode 2
+[selftest] TILE32 pk 1df j      c4 65x17 mode 2
+[selftest] TILE32 pk 1df j sk   c4 65x17 mode 2
+[selftest] TILE32 pk 1df j sk ov c4 65x17 mode 2
+[selftest] TILE32 pk 1df so     c4 65x17 mode 2
+[selftest] C2F sq ls            c4 65x17 mode 2
+[selftest] TILE32 ls            c4 65x17 mode 2
+[selftest] AUTO ls              c4 65x17 mode 2
+[selftest] AUTO pk              c4 65x17 mode 2
+[selftest] C2F sq pk            c4 65x17 mode 2
+[selftest] AUTO pk 1df          c4 65x17 mode 2
+[selftest] C2F tiles<=256       c4 65x17 mode 2
+[selftest] C2F tiles<=512       c4 65x17 mode 2
+[selftest] C2F tiles<=768       c4 65x17 mode 2
+[selftest] C2F tiles<=1024      c4 65x17 mode 2
+[selftest] CUDA_BASE            c8 65x17 mode 2
+[selftest] CUDA_BASE+grid       c8 65x17 mode 2
+[selftest] CUDA_OPTIM_1D        c8 65x17 mode 2
+[selftest] CUDA_OPTIM_1D+grid   c8 65x17 mode 2
+[selftest] CUDA_BASE_HDR        c8 65x17 mode 2
+[selftest] CUDA_HALO_HDR        c8 65x17 mode 2
+[selftest] CUDA_BASE_HDR+grid   c8 65x17 mode 2
+[selftest] C2F naive (8+8)      c8 65x17 mode 2
+[selftest] C2F (8+8)            c8 65x17 mode 2
+[selftest] C2F (6+10)           c8 65x17 mode 2
+[selftest] C2F (4+12)           c8 65x17 mode 2
+[selftest] AUTO                 c8 65x17 mode 2
+[selftest] C2F sq               c8 65x17 mode 2
+[selftest] QT                   c8 65x17 mode 2
+[selftest] QT tiles             c8 65x17 mode 2
+[selftest] QT borders           c8 65x17 mode 2
+[selftest] TILE32               c8 65x17 mode 2
+[selftest] TILE32 pk            c8 65x17 mode 2
+[selftest] TILE32 pk f          c8 65x17 mode 2
+[selftest] TILE32 pk 1d         c8 65x17 mode 2
+[selftest] TILE32 pk 1df        c8 65x17 mode 2
+[selftest] TILE32 pk 1df j      c8 65x17 mode 2
+[selftest] TILE32 pk 1df j sk   c8 65x17 mode 2
+[selftest] TILE32 pk 1df j sk ov c8 65x17 mode 2
+[selftest] TILE32 pk 1df so     c8 65x17 mode 2
+[selftest] C2F sq ls            c8 65x17 mode 2
+[selftest] TILE32 ls            c8 65x17 mode 2
+[selftest] AUTO ls              c8 65x17 mode 2
+[selftest] AUTO pk              c8 65x17 mode 2
+[selftest] C2F sq pk            c8 65x17 mode 2
+[selftest] AUTO pk 1df          c8 65x17 mode 2
+[selftest] C2F tiles<=256       c8 65x17 mode 2
+[selftest] C2F tiles<=512       c8 65x17 mode 2
+[selftest] C2F tiles<=768       c8 65x17 mode 2
+[selftest] C2F tiles<=1024      c8 65x17 mode 2
+[selftest] CUDA_BASE            c4 65x17 mode 3
+[selftest] CUDA_BASE+grid       c4 65x17 mode 3
+[selftest] CUDA_OPTIM_1D        c4 65x17 mode 3
+[selftest] CUDA_OPTIM_1D+grid   c4 65x17 mode 3
+[selftest] CUDA_BASE_HDR        c4 65x17 mode 3
+[selftest] CUDA_HALO_HDR        c4 65x17 mode 3
+[selftest] CUDA_BASE_HDR+grid   c4 65x17 mode 3
+[selftest] C2F naive (8+8)      c4 65x17 mode 3
+[selftest] C2F (8+8)            c4 65x17 mode 3
+[selftest] C2F (6+10)           c4 65x17 mode 3
+[selftest] C2F (4+12)           c4 65x17 mode 3
+[selftest] AUTO                 c4 65x17 mode 3
+[selftest] C2F sq               c4 65x17 mode 3
+[selftest] QT                   c4 65x17 mode 3
+[selftest] QT tiles             c4 65x17 mode 3
+[selftest] QT borders           c4 65x17 mode 3
+[selftest] TILE32               c4 65x17 mode 3
+[selftest] TILE32 pk            c4 65x17 mode 3
+[selftest] TILE32 pk f          c4 65x17 mode 3
+[selftest] TILE32 pk 1d         c4 65x17 mode 3
+[selftest] TILE32 pk 1df        c4 65x17 mode 3
+[selftest] TILE32 pk 1df j      c4 65x17 mode 3
+[selftest] TILE32 pk 1df j sk   c4 65x17 mode 3
+[selftest] TILE32 pk 1df j sk ov c4 65x17 mode 3
+[selftest] TILE32 pk 1df so     c4 65x17 mode 3
+[selftest] C2F sq ls            c4 65x17 mode 3
+[selftest] TILE32 ls            c4 65x17 mode 3
+[selftest] AUTO ls              c4 65x17 mode 3
+[selftest] AUTO pk              c4 65x17 mode 3
+[selftest] C2F sq pk            c4 65x17 mode 3
+[selftest] AUTO pk 1df          c4 65x17 mode 3
+[selftest] C2F tiles<=256       c4 65x17 mode 3
+[selftest] C2F tiles<=512       c4 65x17 mode 3
+[selftest] C2F tiles<=768       c4 65x17 mode 3
+[selftest] C2F tiles<=1024      c4 65x17 mode 3
+[selftest] CUDA_BASE            c8 65x17 mode 3
+[selftest] CUDA_BASE+grid       c8 65x17 mode 3
+[selftest] CUDA_OPTIM_1D        c8 65x17 mode 3
+[selftest] CUDA_OPTIM_1D+grid   c8 65x17 mode 3
+[selftest] CUDA_BASE_HDR        c8 65x17 mode 3
+[selftest] CUDA_HALO_HDR        c8 65x17 mode 3
+[selftest] CUDA_BASE_HDR+grid   c8 65x17 mode 3
+[selftest] C2F naive (8+8)      c8 65x17 mode 3
+[selftest] C2F (8+8)            c8 65x17 mode 3
+[selftest] C2F (6+10)           c8 65x17 mode 3
+[selftest] C2F (4+12)           c8 65x17 mode 3
+[selftest] AUTO                 c8 65x17 mode 3
+[selftest] C2F sq               c8 65x17 mode 3
+[selftest] QT                   c8 65x17 mode 3
+[selftest] QT tiles             c8 65x17 mode 3
+[selftest] QT borders           c8 65x17 mode 3
+[selftest] TILE32               c8 65x17 mode 3
+[selftest] TILE32 pk            c8 65x17 mode 3
+[selftest] TILE32 pk f          c8 65x17 mode 3
+[selftest] TILE32 pk 1d         c8 65x17 mode 3
+[selftest] TILE32 pk 1df        c8 65x17 mode 3
+[selftest] TILE32 pk 1df j      c8 65x17 mode 3
+[selftest] TILE32 pk 1df j sk   c8 65x17 mode 3
+[selftest] TILE32 pk 1df j sk ov c8 65x17 mode 3
+[selftest] TILE32 pk 1df so     c8 65x17 mode 3
+[selftest] C2F sq ls            c8 65x17 mode 3
+[selftest] TILE32 ls            c8 65x17 mode 3
+[selftest] AUTO ls              c8 65x17 mode 3
+[selftest] AUTO pk              c8 65x17 mode 3
+[selftest] C2F sq pk            c8 65x17 mode 3
+[selftest] AUTO pk 1df          c8 65x17 mode 3
+[selftest] C2F tiles<=256       c8 65x17 mode 3
+[selftest] C2F tiles<=512       c8 65x17 mode 3
+[selftest] C2F tiles<=768       c8 65x17 mode 3
+[selftest] C2F tiles<=1024      c8 65x17 mode 3
+[selftest] CUDA_BASE            c4 130x33 mode 0
+[selftest] CUDA_BASE+grid       c4 130x33 mode 0
+[selftest] CUDA_OPTIM_1D        c4 130x33 mode 0
+[selftest] CUDA_OPTIM_1D+grid   c4 130x33 mode 0
+[selftest] CUDA_BASE_HDR        c4 130x33 mode 0
+[selftest] CUDA_HALO_HDR        c4 130x33 mode 0
+[selftest] CUDA_BASE_HDR+grid   c4 130x33 mode 0
+[selftest] C2F naive (8+8)      c4 130x33 mode 0
+[selftest] C2F (8+8)            c4 130x33 mode 0
+[selftest] C2F (6+10)           c4 130x33 mode 0
+[selftest] C2F (4+12)           c4 130x33 mode 0
+[selftest] AUTO                 c4 130x33 mode 0
+[selftest] C2F sq               c4 130x33 mode 0
+[selftest] QT                   c4 130x33 mode 0
+[selftest] QT tiles             c4 130x33 mode 0
+[selftest] QT borders           c4 130x33 mode 0
+[selftest] TILE32               c4 130x33 mode 0
+[selftest] TILE32 pk            c4 130x33 mode 0
+[selftest] TILE32 pk f          c4 130x33 mode 0
+[selftest] TILE32 pk 1d         c4 130x33 mode 0
+[selftest] TILE32 pk 1df        c4 130x33 mode 0
+[selftest] TILE32 pk 1df j      c4 130x33 mode 0
+[selftest] TILE32 pk 1df j sk   c4 130x33 mode 0
+[selftest] TILE32 pk 1df j sk ov c4 130x33 mode 0
+[selftest] TILE32 pk 1df so     c4 130x33 mode 0
+[selftest] C2F sq ls            c4 130x33 mode 0
+[selftest] TILE32 ls            c4 130x33 mode 0
+[selftest] AUTO ls              c4 130x33 mode 0
+[selftest] AUTO pk              c4 130x33 mode 0
+[selftest] C2F sq pk            c4 130x33 mode 0
+[selftest] AUTO pk 1df          c4 130x33 mode 0
+[selftest] C2F tiles<=256       c4 130x33 mode 0
+[selftest] C2F tiles<=512       c4 130x33 mode 0
+[selftest] C2F tiles<=768       c4 130x33 mode 0
+[selftest] C2F tiles<=1024      c4 130x33 mode 0
+[selftest] CUDA_BASE            c8 130x33 mode 0
+[selftest] CUDA_BASE+grid       c8 130x33 mode 0
+[selftest] CUDA_OPTIM_1D        c8 130x33 mode 0
+[selftest] CUDA_OPTIM_1D+grid   c8 130x33 mode 0
+[selftest] CUDA_BASE_HDR        c8 130x33 mode 0
+[selftest] CUDA_HALO_HDR        c8 130x33 mode 0
+[selftest] CUDA_BASE_HDR+grid   c8 130x33 mode 0
+[selftest] C2F naive (8+8)      c8 130x33 mode 0
+[selftest] C2F (8+8)            c8 130x33 mode 0
+[selftest] C2F (6+10)           c8 130x33 mode 0
+[selftest] C2F (4+12)           c8 130x33 mode 0
+[selftest] AUTO                 c8 130x33 mode 0
+[selftest] C2F sq               c8 130x33 mode 0
+[selftest] QT                   c8 130x33 mode 0
+[selftest] QT tiles             c8 130x33 mode 0
+[selftest] QT borders           c8 130x33 mode 0
+[selftest] TILE32               c8 130x33 mode 0
+[selftest] TILE32 pk            c8 130x33 mode 0
+[selftest] TILE32 pk f          c8 130x33 mode 0
+[selftest] TILE32 pk 1d         c8 130x33 mode 0
+[selftest] TILE32 pk 1df        c8 130x33 mode 0
+[selftest] TILE32 pk 1df j      c8 130x33 mode 0
+[selftest] TILE32 pk 1df j sk   c8 130x33 mode 0
+[selftest] TILE32 pk 1df j sk ov c8 130x33 mode 0
+[selftest] TILE32 pk 1df so     c8 130x33 mode 0
+[selftest] C2F sq ls            c8 130x33 mode 0
+[selftest] TILE32 ls            c8 130x33 mode 0
+[selftest] AUTO ls              c8 130x33 mode 0
+[selftest] AUTO pk              c8 130x33 mode 0
+[selftest] C2F sq pk            c8 130x33 mode 0
+[selftest] AUTO pk 1df          c8 130x33 mode 0
+[selftest] C2F tiles<=256       c8 130x33 mode 0
+[selftest] C2F tiles<=512       c8 130x33 mode 0
+[selftest] C2F tiles<=768       c8 130x33 mode 0
+[selftest] C2F tiles<=1024      c8 130x33 mode 0
+[selftest] CUDA_BASE            c4 130x33 mode 1
+[selftest] CUDA_BASE+grid       c4 130x33 mode 1
+[selftest] CUDA_OPTIM_1D        c4 130x33 mode 1
+[selftest] CUDA_OPTIM_1D+grid   c4 130x33 mode 1
+[selftest] CUDA_BASE_HDR        c4 130x33 mode 1
+[selftest] CUDA_HALO_HDR        c4 130x33 mode 1
+[selftest] CUDA_BASE_HDR+grid   c4 130x33 mode 1
+[selftest] C2F naive (8+8)      c4 130x33 mode 1
+[selftest] C2F (8+8)            c4 130x33 mode 1
+[selftest] C2F (6+10)           c4 130x33 mode 1
+[selftest] C2F (4+12)           c4 130x33 mode 1
+[selftest] AUTO                 c4 130x33 mode 1
+[selftest] C2F sq               c4 130x33 mode 1
+[selftest] QT                   c4 130x33 mode 1
+[selftest] QT tiles             c4 130x33 mode 1
+[selftest] QT borders           c4 130x33 mode 1
+[selftest] TILE32               c4 130x33 mode 1
+[selftest] TILE32 pk            c4 130x33 mode 1
+[selftest] TILE32 pk f          c4 130x33 mode 1
+[selftest] TILE32 pk 1d         c4 130x33 mode 1
+[selftest] TILE32 pk 1df        c4 130x33 mode 1
+[selftest] TILE32 pk 1df j      c4 130x33 mode 1
+[selftest] TILE32 pk 1df j sk   c4 130x33 mode 1
+[selftest] TILE32 pk 1df j sk ov c4 130x33 mode 1
+[selftest] TILE32 pk 1df so     c4 130x33 mode 1
+[selftest] C2F sq ls            c4 130x33 mode 1
+[selftest] TILE32 ls            c4 130x33 mode 1
+[selftest] AUTO ls              c4 130x33 mode 1
+[selftest] AUTO pk              c4 130x33 mode 1
+[selftest] C2F sq pk            c4 130x33 mode 1
+[selftest] AUTO pk 1df          c4 130x33 mode 1
+[selftest] C2F tiles<=256       c4 130x33 mode 1
+[selftest] C2F tiles<=512       c4 130x33 mode 1
+[selftest] C2F tiles<=768       c4 130x33 mode 1
+[selftest] C2F tiles<=1024      c4 130x33 mode 1
+[selftest] CUDA_BASE            c8 130x33 mode 1
+[selftest] CUDA_BASE+grid       c8 130x33 mode 1
+[selftest] CUDA_OPTIM_1D        c8 130x33 mode 1
+[selftest] CUDA_OPTIM_1D+grid   c8 130x33 mode 1
+[selftest] CUDA_BASE_HDR        c8 130x33 mode 1
+[selftest] CUDA_HALO_HDR        c8 130x33 mode 1
+[selftest] CUDA_BASE_HDR+grid   c8 130x33 mode 1
+[selftest] C2F naive (8+8)      c8 130x33 mode 1
+[selftest] C2F (8+8)            c8 130x33 mode 1
+[selftest] C2F (6+10)           c8 130x33 mode 1
+[selftest] C2F (4+12)           c8 130x33 mode 1
+[selftest] AUTO                 c8 130x33 mode 1
+[selftest] C2F sq               c8 130x33 mode 1
+[selftest] QT                   c8 130x33 mode 1
+[selftest] QT tiles             c8 130x33 mode 1
+[selftest] QT borders           c8 130x33 mode 1
+[selftest] TILE32               c8 130x33 mode 1
+[selftest] TILE32 pk            c8 130x33 mode 1
+[selftest] TILE32 pk f          c8 130x33 mode 1
+[selftest] TILE32 pk 1d         c8 130x33 mode 1
+[selftest] TILE32 pk 1df        c8 130x33 mode 1
+[selftest] TILE32 pk 1df j      c8 130x33 mode 1
+[selftest] TILE32 pk 1df j sk   c8 130x33 mode 1
+[selftest] TILE32 pk 1df j sk ov c8 130x33 mode 1
+[selftest] TILE32 pk 1df so     c8 130x33 mode 1
+[selftest] C2F sq ls            c8 130x33 mode 1
+[selftest] TILE32 ls            c8 130x33 mode 1
+[selftest] AUTO ls              c8 130x33 mode 1
+[selftest] AUTO pk              c8 130x33 mode 1
+[selftest] C2F sq pk            c8 130x33 mode 1
+[selftest] AUTO pk 1df          c8 130x33 mode 1
+[selftest] C2F tiles<=256       c8 130x33 mode 1
+[selftest] C2F tiles<=512       c8 130x33 mode 1
+[selftest] C2F tiles<=768       c8 130x33 mode 1
+[selftest] C2F tiles<=1024      c8 130x33 mode 1
+[selftest] CUDA_BASE            c4 130x33 mode 2
+[selftest] CUDA_BASE+grid       c4 130x33 mode 2
+[selftest] CUDA_OPTIM_1D        c4 130x33 mode 2
+[selftest] CUDA_OPTIM_1D+grid   c4 130x33 mode 2
+[selftest] CUDA_BASE_HDR        c4 130x33 mode 2
+[selftest] CUDA_HALO_HDR        c4 130x33 mode 2
+[selftest] CUDA_BASE_HDR+grid   c4 130x33 mode 2
+[selftest] C2F naive (8+8)      c4 130x33 mode 2
+[selftest] C2F (8+8)            c4 130x33 mode 2
+[selftest] C2F (6+10)           c4 130x33 mode 2
+[selftest] C2F (4+12)           c4 130x33 mode 2
+[selftest] AUTO                 c4 130x33 mode 2
+[selftest] C2F sq               c4 130x33 mode 2
+[selftest] QT                   c4 130x33 mode 2
+[selftest] QT tiles             c4 130x33 mode 2
+[selftest] QT borders           c4 130x33 mode 2
+[selftest] TILE32               c4 130x33 mode 2
+[selftest] TILE32 pk            c4 130x33 mode 2
+[selftest] TILE32 pk f          c4 130x33 mode 2
+[selftest] TILE32 pk 1d         c4 130x33 mode 2
+[selftest] TILE32 pk 1df        c4 130x33 mode 2
+[selftest] TILE32 pk 1df j      c4 130x33 mode 2
+[selftest] TILE32 pk 1df j sk   c4 130x33 mode 2
+[selftest] TILE32 pk 1df j sk ov c4 130x33 mode 2
+[selftest] TILE32 pk 1df so     c4 130x33 mode 2
+[selftest] C2F sq ls            c4 130x33 mode 2
+[selftest] TILE32 ls            c4 130x33 mode 2
+[selftest] AUTO ls              c4 130x33 mode 2
+[selftest] AUTO pk              c4 130x33 mode 2
+[selftest] C2F sq pk            c4 130x33 mode 2
+[selftest] AUTO pk 1df          c4 130x33 mode 2
+[selftest] C2F tiles<=256       c4 130x33 mode 2
+[selftest] C2F tiles<=512       c4 130x33 mode 2
+[selftest] C2F tiles<=768       c4 130x33 mode 2
+[selftest] C2F tiles<=1024      c4 130x33 mode 2
+[selftest] CUDA_BASE            c8 130x33 mode 2
+[selftest] CUDA_BASE+grid       c8 130x33 mode 2
+[selftest] CUDA_OPTIM_1D        c8 130x33 mode 2
+[selftest] CUDA_OPTIM_1D+grid   c8 130x33 mode 2
+[selftest] CUDA_BASE_HDR        c8 130x33 mode 2
+[selftest] CUDA_HALO_HDR        c8 130x33 mode 2
+[selftest] CUDA_BASE_HDR+grid   c8 130x33 mode 2
+[selftest] C2F naive (8+8)      c8 130x33 mode 2
+[selftest] C2F (8+8)            c8 130x33 mode 2
+[selftest] C2F (6+10)           c8 130x33 mode 2
+[selftest] C2F (4+12)           c8 130x33 mode 2
+[selftest] AUTO                 c8 130x33 mode 2
+[selftest] C2F sq               c8 130x33 mode 2
+[selftest] QT                   c8 130x33 mode 2
+[selftest] QT tiles             c8 130x33 mode 2
+[selftest] QT borders           c8 130x33 mode 2
+[selftest] TILE32               c8 130x33 mode 2
+[selftest] TILE32 pk            c8 130x33 mode 2
+[selftest] TILE32 pk f          c8 130x33 mode 2
+[selftest] TILE32 pk 1d         c8 130x33 mode 2
+[selftest] TILE32 pk 1df        c8 130x33 mode 2
+[selftest] TILE32 pk 1df j      c8 130x33 mode 2
+[selftest] TILE32 pk 1df j sk   c8 130x33 mode 2
+[selftest] TILE32 pk 1df j sk ov c8 130x33 mode 2
+[selftest] TILE32 pk 1df so     c8 130x33 mode 2
+[selftest] C2F sq ls            c8 130x33 mode 2
+[selftest] TILE32 ls            c8 130x33 mode 2
+[selftest] AUTO ls              c8 130x33 mode 2
+[selftest] AUTO pk              c8 130x33 mode 2
+[selftest] C2F sq pk            c8 130x33 mode 2
+[selftest] AUTO pk 1df          c8 130x33 mode 2
+[selftest] C2F tiles<=256       c8 130x33 mode 2
+[selftest] C2F tiles<=512       c8 130x33 mode 2
+[selftest] C2F tiles<=768       c8 130x33 mode 2
+[selftest] C2F tiles<=1024      c8 130x33 mode 2
+[selftest] CUDA_BASE            c4 130x33 mode 3
+[selftest] CUDA_BASE+grid       c4 130x33 mode 3
+[selftest] CUDA_OPTIM_1D        c4 130x33 mode 3
+[selftest] CUDA_OPTIM_1D+grid   c4 130x33 mode 3
+[selftest] CUDA_BASE_HDR        c4 130x33 mode 3
+[selftest] CUDA_HALO_HDR        c4 130x33 mode 3
+[selftest] CUDA_BASE_HDR+grid   c4 130x33 mode 3
+[selftest] C2F naive (8+8)      c4 130x33 mode 3
+[selftest] C2F (8+8)            c4 130x33 mode 3
+[selftest] C2F (6+10)           c4 130x33 mode 3
+[selftest] C2F (4+12)           c4 130x33 mode 3
+[selftest] AUTO                 c4 130x33 mode 3
+[selftest] C2F sq               c4 130x33 mode 3
+[selftest] QT                   c4 130x33 mode 3
+[selftest] QT tiles             c4 130x33 mode 3
+[selftest] QT borders           c4 130x33 mode 3
+[selftest] TILE32               c4 130x33 mode 3
+[selftest] TILE32 pk            c4 130x33 mode 3
+[selftest] TILE32 pk f          c4 130x33 mode 3
+[selftest] TILE32 pk 1d         c4 130x33 mode 3
+[selftest] TILE32 pk 1df        c4 130x33 mode 3
+[selftest] TILE32 pk 1df j      c4 130x33 mode 3
+[selftest] TILE32 pk 1df j sk   c4 130x33 mode 3
+[selftest] TILE32 pk 1df j sk ov c4 130x33 mode 3
+[selftest] TILE32 pk 1df so     c4 130x33 mode 3
+[selftest] C2F sq ls            c4 130x33 mode 3
+[selftest] TILE32 ls            c4 130x33 mode 3
+[selftest] AUTO ls              c4 130x33 mode 3
+[selftest] AUTO pk              c4 130x33 mode 3
+[selftest] C2F sq pk            c4 130x33 mode 3
+[selftest] AUTO pk 1df          c4 130x33 mode 3
+[selftest] C2F tiles<=256       c4 130x33 mode 3
+[selftest] C2F tiles<=512       c4 130x33 mode 3
+[selftest] C2F tiles<=768       c4 130x33 mode 3
+[selftest] C2F tiles<=1024      c4 130x33 mode 3
+[selftest] CUDA_BASE            c8 130x33 mode 3
+[selftest] CUDA_BASE+grid       c8 130x33 mode 3
+[selftest] CUDA_OPTIM_1D        c8 130x33 mode 3
+[selftest] CUDA_OPTIM_1D+grid   c8 130x33 mode 3
+[selftest] CUDA_BASE_HDR        c8 130x33 mode 3
+[selftest] CUDA_HALO_HDR        c8 130x33 mode 3
+[selftest] CUDA_BASE_HDR+grid   c8 130x33 mode 3
+[selftest] C2F naive (8+8)      c8 130x33 mode 3
+[selftest] C2F (8+8)            c8 130x33 mode 3
+[selftest] C2F (6+10)           c8 130x33 mode 3
+[selftest] C2F (4+12)           c8 130x33 mode 3
+[selftest] AUTO                 c8 130x33 mode 3
+[selftest] C2F sq               c8 130x33 mode 3
+[selftest] QT                   c8 130x33 mode 3
+[selftest] QT tiles             c8 130x33 mode 3
+[selftest] QT borders           c8 130x33 mode 3
+[selftest] TILE32               c8 130x33 mode 3
+[selftest] TILE32 pk            c8 130x33 mode 3
+[selftest] TILE32 pk f          c8 130x33 mode 3
+[selftest] TILE32 pk 1d         c8 130x33 mode 3
+[selftest] TILE32 pk 1df        c8 130x33 mode 3
+[selftest] TILE32 pk 1df j      c8 130x33 mode 3
+[selftest] TILE32 pk 1df j sk   c8 130x33 mode 3
+[selftest] TILE32 pk 1df j sk ov c8 130x33 mode 3
+[selftest] TILE32 pk 1df so     c8 130x33 mode 3
+[selftest] C2F sq ls            c8 130x33 mode 3
+[selftest] TILE32 ls            c8 130x33 mode 3
+[selftest] AUTO ls              c8 130x33 mode 3
+[selftest] AUTO pk              c8 130x33 mode 3
+[selftest] C2F sq pk            c8 130x33 mode 3
+[selftest] AUTO pk 1df          c8 130x33 mode 3
+[selftest] C2F tiles<=256       c8 130x33 mode 3
+[selftest] C2F tiles<=512       c8 130x33 mode 3
+[selftest] C2F tiles<=768       c8 130x33 mode 3
+[selftest] C2F tiles<=1024      c8 130x33 mode 3
+[selftest] CUDA_BASE            c4 200x150 mode 0
+[selftest] CUDA_BASE+grid       c4 200x150 mode 0
+[selftest] CUDA_OPTIM_1D        c4 200x150 mode 0
+[selftest] CUDA_OPTIM_1D+grid   c4 200x150 mode 0
+[selftest] CUDA_BASE_HDR        c4 200x150 mode 0
+[selftest] CUDA_HALO_HDR        c4 200x150 mode 0
+[selftest] CUDA_BASE_HDR+grid   c4 200x150 mode 0
+[selftest] C2F naive (8+8)      c4 200x150 mode 0
+[selftest] C2F (8+8)            c4 200x150 mode 0
+[selftest] C2F (6+10)           c4 200x150 mode 0
+[selftest] C2F (4+12)           c4 200x150 mode 0
+[selftest] AUTO                 c4 200x150 mode 0
+[selftest] C2F sq               c4 200x150 mode 0
+[selftest] QT                   c4 200x150 mode 0
+[selftest] QT tiles             c4 200x150 mode 0
+[selftest] QT borders           c4 200x150 mode 0
+[selftest] TILE32               c4 200x150 mode 0
+[selftest] TILE32 pk            c4 200x150 mode 0
+[selftest] TILE32 pk f          c4 200x150 mode 0
+[selftest] TILE32 pk 1d         c4 200x150 mode 0
+[selftest] TILE32 pk 1df        c4 200x150 mode 0
+[selftest] TILE32 pk 1df j      c4 200x150 mode 0
+[selftest] TILE32 pk 1df j sk   c4 200x150 mode 0
+[selftest] TILE32 pk 1df j sk ov c4 200x150 mode 0
+[selftest] TILE32 pk 1df so     c4 200x150 mode 0
+[selftest] C2F sq ls            c4 200x150 mode 0
+[selftest] TILE32 ls            c4 200x150 mode 0
+[selftest] AUTO ls              c4 200x150 mode 0
+[selftest] AUTO pk              c4 200x150 mode 0
+[selftest] C2F sq pk            c4 200x150 mode 0
+[selftest] AUTO pk 1df          c4 200x150 mode 0
+[selftest] C2F tiles<=256       c4 200x150 mode 0
+[selftest] C2F tiles<=512       c4 200x150 mode 0
+[selftest] C2F tiles<=768       c4 200x150 mode 0
+[selftest] C2F tiles<=1024      c4 200x150 mode 0
+[selftest] CUDA_BASE            c8 200x150 mode 0
+[selftest] CUDA_BASE+grid       c8 200x150 mode 0
+[selftest] CUDA_OPTIM_1D        c8 200x150 mode 0
+[selftest] CUDA_OPTIM_1D+grid   c8 200x150 mode 0
+[selftest] CUDA_BASE_HDR        c8 200x150 mode 0
+[selftest] CUDA_HALO_HDR        c8 200x150 mode 0
+[selftest] CUDA_BASE_HDR+grid   c8 200x150 mode 0
+[selftest] C2F naive (8+8)      c8 200x150 mode 0
+[selftest] C2F (8+8)            c8 200x150 mode 0
+[selftest] C2F (6+10)           c8 200x150 mode 0
+[selftest] C2F (4+12)           c8 200x150 mode 0
+[selftest] AUTO                 c8 200x150 mode 0
+[selftest] C2F sq               c8 200x150 mode 0
+[selftest] QT                   c8 200x150 mode 0
+[selftest] QT tiles             c8 200x150 mode 0
+[selftest] QT borders           c8 200x150 mode 0
+[selftest] TILE32               c8 200x150 mode 0
+[selftest] TILE32 pk            c8 200x150 mode 0
+[selftest] TILE32 pk f          c8 200x150 mode 0
+[selftest] TILE32 pk 1d         c8 200x150 mode 0
+[selftest] TILE32 pk 1df        c8 200x150 mode 0
+[selftest] TILE32 pk 1df j      c8 200x150 mode 0
+[selftest] TILE32 pk 1df j sk   c8 200x150 mode 0
+[selftest] TILE32 pk 1df j sk ov c8 200x150 mode 0
+[selftest] TILE32 pk 1df so     c8 200x150 mode 0
+[selftest] C2F sq ls            c8 200x150 mode 0
+[selftest] TILE32 ls            c8 200x150 mode 0
+[selftest] AUTO ls              c8 200x150 mode 0
+[selftest] AUTO pk              c8 200x150 mode 0
+[selftest] C2F sq pk            c8 200x150 mode 0
+[selftest] AUTO pk 1df          c8 200x150 mode 0
+[selftest] C2F tiles<=256       c8 200x150 mode 0
+[selftest] C2F tiles<=512       c8 200x150 mode 0
+[selftest] C2F tiles<=768       c8 200x150 mode 0
+[selftest] C2F tiles<=1024      c8 200x150 mode 0
+[selftest] CUDA_BASE            c4 200x150 mode 1
+[selftest] CUDA_BASE+grid       c4 200x150 mode 1
+[selftest] CUDA_OPTIM_1D        c4 200x150 mode 1
+[selftest] CUDA_OPTIM_1D+grid   c4 200x150 mode 1
+[selftest] CUDA_BASE_HDR        c4 200x150 mode 1
+[selftest] CUDA_HALO_HDR        c4 200x150 mode 1
+[selftest] CUDA_BASE_HDR+grid   c4 200x150 mode 1
+[selftest] C2F naive (8+8)      c4 200x150 mode 1
+[selftest] C2F (8+8)            c4 200x150 mode 1
+[selftest] C2F (6+10)           c4 200x150 mode 1
+[selftest] C2F (4+12)           c4 200x150 mode 1
+[selftest] AUTO                 c4 200x150 mode 1
+[selftest] C2F sq               c4 200x150 mode 1
+[selftest] QT                   c4 200x150 mode 1
+[selftest] QT tiles             c4 200x150 mode 1
+[selftest] QT borders           c4 200x150 mode 1
+[selftest] TILE32               c4 200x150 mode 1
+[selftest] TILE32 pk            c4 200x150 mode 1
+[selftest] TILE32 pk f          c4 200x150 mode 1
+[selftest] TILE32 pk 1d         c4 200x150 mode 1
+[selftest] TILE32 pk 1df        c4 200x150 mode 1
+[selftest] TILE32 pk 1df j      c4 200x150 mode 1
+[selftest] TILE32 pk 1df j sk   c4 200x150 mode 1
+[selftest] TILE32 pk 1df j sk ov c4 200x150 mode 1
+[selftest] TILE32 pk 1df so     c4 200x150 mode 1
+[selftest] C2F sq ls            c4 200x150 mode 1
+[selftest] TILE32 ls            c4 200x150 mode 1
+[selftest] AUTO ls              c4 200x150 mode 1
+[selftest] AUTO pk              c4 200x150 mode 1
+[selftest] C2F sq pk            c4 200x150 mode 1
+[selftest] AUTO pk 1df          c4 200x150 mode 1
+[selftest] C2F tiles<=256       c4 200x150 mode 1
+[selftest] C2F tiles<=512       c4 200x150 mode 1
+[selftest] C2F tiles<=768       c4 200x150 mode 1
+[selftest] C2F tiles<=1024      c4 200x150 mode 1
+[selftest] CUDA_BASE            c8 200x150 mode 1
+[selftest] CUDA_BASE+grid       c8 200x150 mode 1
+[selftest] CUDA_OPTIM_1D        c8 200x150 mode 1
+[selftest] CUDA_OPTIM_1D+grid   c8 200x150 mode 1
+[selftest] CUDA_BASE_HDR        c8 200x150 mode 1
+[selftest] CUDA_HALO_HDR        c8 200x150 mode 1
+[selftest] CUDA_BASE_HDR+grid   c8 200x150 mode 1
+[selftest] C2F naive (8+8)      c8 200x150 mode 1
+[selftest] C2F (8+8)            c8 200x150 mode 1
+[selftest] C2F (6+10)           c8 200x150 mode 1
+[selftest] C2F (4+12)           c8 200x150 mode 1
+[selftest] AUTO                 c8 200x150 mode 1
+[selftest] C2F sq               c8 200x150 mode 1
+[selftest] QT                   c8 200x150 mode 1
+[selftest] QT tiles             c8 200x150 mode 1
+[selftest] QT borders           c8 200x150 mode 1
+[selftest] TILE32               c8 200x150 mode 1
+[selftest] TILE32 pk            c8 200x150 mode 1
+[selftest] TILE32 pk f          c8 200x150 mode 1
+[selftest] TILE32 pk 1d         c8 200x150 mode 1
+[selftest] TILE32 pk 1df        c8 200x150 mode 1
+[selftest] TILE32 pk 1df j      c8 200x150 mode 1
+[selftest] TILE32 pk 1df j sk   c8 200x150 mode 1
+[selftest] TILE32 pk 1df j sk ov c8 200x150 mode 1
+[selftest] TILE32 pk 1df so     c8 200x150 mode 1
+[selftest] C2F sq ls            c8 200x150 mode 1
+[selftest] TILE32 ls            c8 200x150 mode 1
+[selftest] AUTO ls              c8 200x150 mode 1
+[selftest] AUTO pk              c8 200x150 mode 1
+[selftest] C2F sq pk            c8 200x150 mode 1
+[selftest] AUTO pk 1df          c8 200x150 mode 1
+[selftest] C2F tiles<=256       c8 200x150 mode 1
+[selftest] C2F tiles<=512       c8 200x150 mode 1
+[selftest] C2F tiles<=768       c8 200x150 mode 1
+[selftest] C2F tiles<=1024      c8 200x150 mode 1
+[selftest] CUDA_BASE            c4 200x150 mode 2
+[selftest] CUDA_BASE+grid       c4 200x150 mode 2
+[selftest] CUDA_OPTIM_1D        c4 200x150 mode 2
+[selftest] CUDA_OPTIM_1D+grid   c4 200x150 mode 2
+[selftest] CUDA_BASE_HDR        c4 200x150 mode 2
+[selftest] CUDA_HALO_HDR        c4 200x150 mode 2
+[selftest] CUDA_BASE_HDR+grid   c4 200x150 mode 2
+[selftest] C2F naive (8+8)      c4 200x150 mode 2
+[selftest] C2F (8+8)            c4 200x150 mode 2
+[selftest] C2F (6+10)           c4 200x150 mode 2
+[selftest] C2F (4+12)           c4 200x150 mode 2
+[selftest] AUTO                 c4 200x150 mode 2
+[selftest] C2F sq               c4 200x150 mode 2
+[selftest] QT                   c4 200x150 mode 2
+[selftest] QT tiles             c4 200x150 mode 2
+[selftest] QT borders           c4 200x150 mode 2
+[selftest] TILE32               c4 200x150 mode 2
+[selftest] TILE32 pk            c4 200x150 mode 2
+[selftest] TILE32 pk f          c4 200x150 mode 2
+[selftest] TILE32 pk 1d         c4 200x150 mode 2
+[selftest] TILE32 pk 1df        c4 200x150 mode 2
+[selftest] TILE32 pk 1df j      c4 200x150 mode 2
+[selftest] TILE32 pk 1df j sk   c4 200x150 mode 2
+[selftest] TILE32 pk 1df j sk ov c4 200x150 mode 2
+[selftest] TILE32 pk 1df so     c4 200x150 mode 2
+[selftest] C2F sq ls            c4 200x150 mode 2
+[selftest] TILE32 ls            c4 200x150 mode 2
+[selftest] AUTO ls              c4 200x150 mode 2
+[selftest] AUTO pk              c4 200x150 mode 2
+[selftest] C2F sq pk            c4 200x150 mode 2
+[selftest] AUTO pk 1df          c4 200x150 mode 2
+[selftest] C2F tiles<=256       c4 200x150 mode 2
+[selftest] C2F tiles<=512       c4 200x150 mode 2
+[selftest] C2F tiles<=768       c4 200x150 mode 2
+[selftest] C2F tiles<=1024      c4 200x150 mode 2
+[selftest] CUDA_BASE            c8 200x150 mode 2
+[selftest] CUDA_BASE+grid       c8 200x150 mode 2
+[selftest] CUDA_OPTIM_1D        c8 200x150 mode 2
+[selftest] CUDA_OPTIM_1D+grid   c8 200x150 mode 2
+[selftest] CUDA_BASE_HDR        c8 200x150 mode 2
+[selftest] CUDA_HALO_HDR        c8 200x150 mode 2
+[selftest] CUDA_BASE_HDR+grid   c8 200x150 mode 2
+[selftest] C2F naive (8+8)      c8 200x150 mode 2
+[selftest] C2F (8+8)            c8 200x150 mode 2
+[selftest] C2F (6+10)           c8 200x150 mode 2
+[selftest] C2F (4+12)           c8 200x150 mode 2
+[selftest] AUTO                 c8 200x150 mode 2
+[selftest] C2F sq               c8 200x150 mode 2
+[selftest] QT                   c8 200x150 mode 2
+[selftest] QT tiles             c8 200x150 mode 2
+[selftest] QT borders           c8 200x150 mode 2
+[selftest] TILE32               c8 200x150 mode 2
+[selftest] TILE32 pk            c8 200x150 mode 2
+[selftest] TILE32 pk f          c8 200x150 mode 2
+[selftest] TILE32 pk 1d         c8 200x150 mode 2
+[selftest] TILE32 pk 1df        c8 200x150 mode 2
+[selftest] TILE32 pk 1df j      c8 200x150 mode 2
+[selftest] TILE32 pk 1df j sk   c8 200x150 mode 2
+[selftest] TILE32 pk 1df j sk ov c8 200x150 mode 2
+[selftest] TILE32 pk 1df so     c8 200x150 mode 2
+[selftest] C2F sq ls            c8 200x150 mode 2
+[selftest] TILE32 ls            c8 200x150 mode 2
+[selftest] AUTO ls              c8 200x150 mode 2
+[selftest] AUTO pk              c8 200x150 mode 2
+[selftest] C2F sq pk            c8 200x150 mode 2
+[selftest] AUTO pk 1df          c8 200x150 mode 2
+[selftest] C2F tiles<=256       c8 200x150 mode 2
+[selftest] C2F tiles<=512       c8 200x150 mode 2
+[selftest] C2F tiles<=768       c8 200x150 mode 2
+[selftest] C2F tiles<=1024      c8 200x150 mode 2
+[selftest] CUDA_BASE            c4 200x150 mode 3
+[selftest] CUDA_BASE+grid       c4 200x150 mode 3
+[selftest] CUDA_OPTIM_1D        c4 200x150 mode 3
+[selftest] CUDA_OPTIM_1D+grid   c4 200x150 mode 3
+[selftest] CUDA_BASE_HDR        c4 200x150 mode 3
+[selftest] CUDA_HALO_HDR        c4 200x150 mode 3
+[selftest] CUDA_BASE_HDR+grid   c4 200x150 mode 3
+[selftest] C2F naive (8+8)      c4 200x150 mode 3
+[selftest] C2F (8+8)            c4 200x150 mode 3
+[selftest] C2F (6+10)           c4 200x150 mode 3
+[selftest] C2F (4+12)           c4 200x150 mode 3
+[selftest] AUTO                 c4 200x150 mode 3
+[selftest] C2F sq               c4 200x150 mode 3
+[selftest] QT                   c4 200x150 mode 3
+[selftest] QT tiles             c4 200x150 mode 3
+[selftest] QT borders           c4 200x150 mode 3
+[selftest] TILE32               c4 200x150 mode 3
+[selftest] TILE32 pk            c4 200x150 mode 3
+[selftest] TILE32 pk f          c4 200x150 mode 3
+[selftest] TILE32 pk 1d         c4 200x150 mode 3
+[selftest] TILE32 pk 1df        c4 200x150 mode 3
+[selftest] TILE32 pk 1df j      c4 200x150 mode 3
+[selftest] TILE32 pk 1df j sk   c4 200x150 mode 3
+[selftest] TILE32 pk 1df j sk ov c4 200x150 mode 3
+[selftest] TILE32 pk 1df so     c4 200x150 mode 3
+[selftest] C2F sq ls            c4 200x150 mode 3
+[selftest] TILE32 ls            c4 200x150 mode 3
+[selftest] AUTO ls              c4 200x150 mode 3
+[selftest] AUTO pk              c4 200x150 mode 3
+[selftest] C2F sq pk            c4 200x150 mode 3
+[selftest] AUTO pk 1df          c4 200x150 mode 3
+[selftest] C2F tiles<=256       c4 200x150 mode 3
+[selftest] C2F tiles<=512       c4 200x150 mode 3
+[selftest] C2F tiles<=768       c4 200x150 mode 3
+[selftest] C2F tiles<=1024      c4 200x150 mode 3
+[selftest] CUDA_BASE            c8 200x150 mode 3
+[selftest] CUDA_BASE+grid       c8 200x150 mode 3
+[selftest] CUDA_OPTIM_1D        c8 200x150 mode 3
+[selftest] CUDA_OPTIM_1D+grid   c8 200x150 mode 3
+[selftest] CUDA_BASE_HDR        c8 200x150 mode 3
+[selftest] CUDA_HALO_HDR        c8 200x150 mode 3
+[selftest] CUDA_BASE_HDR+grid   c8 200x150 mode 3
+[selftest] C2F naive (8+8)      c8 200x150 mode 3
+[selftest] C2F (8+8)            c8 200x150 mode 3
+[selftest] C2F (6+10)           c8 200x150 mode 3
+[selftest] C2F (4+12)           c8 200x150 mode 3
+[selftest] AUTO                 c8 200x150 mode 3
+[selftest] C2F sq               c8 200x150 mode 3
+[selftest] QT                   c8 200x150 mode 3
+[selftest] QT tiles             c8 200x150 mode 3
+[selftest] QT borders           c8 200x150 mode 3
+[selftest] TILE32               c8 200x150 mode 3
+[selftest] TILE32 pk            c8 200x150 mode 3
+[selftest] TILE32 pk f          c8 200x150 mode 3
+[selftest] TILE32 pk 1d         c8 200x150 mode 3
+[selftest] TILE32 pk 1df        c8 200x150 mode 3
+[selftest] TILE32 pk 1df j      c8 200x150 mode 3
+[selftest] TILE32 pk 1df j sk   c8 200x150 mode 3
+[selftest] TILE32 pk 1df j sk ov c8 200x150 mode 3
+[selftest] TILE32 pk 1df so     c8 200x150 mode 3
+[selftest] C2F sq ls            c8 200x150 mode 3
+[selftest] TILE32 ls            c8 200x150 mode 3
+[selftest] AUTO ls              c8 200x150 mode 3
+[selftest] AUTO pk              c8 200x150 mode 3
+[selftest] C2F sq pk            c8 200x150 mode 3
+[selftest] AUTO pk 1df          c8 200x150 mode 3
+[selftest] C2F tiles<=256       c8 200x150 mode 3
+[selftest] C2F tiles<=512       c8 200x150 mode 3
+[selftest] C2F tiles<=768       c8 200x150 mode 3
+[selftest] C2F tiles<=1024      c8 200x150 mode 3
+[selftest] CUDA_BASE            c4 517x389 mode 0
+[selftest] CUDA_BASE+grid       c4 517x389 mode 0
+[selftest] CUDA_OPTIM_1D        c4 517x389 mode 0
+[selftest] CUDA_OPTIM_1D+grid   c4 517x389 mode 0
+[selftest] CUDA_BASE_HDR        c4 517x389 mode 0
+[selftest] CUDA_HALO_HDR        c4 517x389 mode 0
+[selftest] CUDA_BASE_HDR+grid   c4 517x389 mode 0
+[selftest] C2F naive (8+8)      c4 517x389 mode 0
+[selftest] C2F (8+8)            c4 517x389 mode 0
+[selftest] C2F (6+10)           c4 517x389 mode 0
+[selftest] C2F (4+12)           c4 517x389 mode 0
+[selftest] AUTO                 c4 517x389 mode 0
+[selftest] C2F sq               c4 517x389 mode 0
+[selftest] QT                   c4 517x389 mode 0
+[selftest] QT tiles             c4 517x389 mode 0
+[selftest] QT borders           c4 517x389 mode 0
+[selftest] TILE32               c4 517x389 mode 0
+[selftest] TILE32 pk            c4 517x389 mode 0
+[selftest] TILE32 pk f          c4 517x389 mode 0
+[selftest] TILE32 pk 1d         c4 517x389 mode 0
+[selftest] TILE32 pk 1df        c4 517x389 mode 0
+[selftest] TILE32 pk 1df j      c4 517x389 mode 0
+[selftest] TILE32 pk 1df j sk   c4 517x389 mode 0
+[selftest] TILE32 pk 1df j sk ov c4 517x389 mode 0
+[selftest] TILE32 pk 1df so     c4 517x389 mode 0
+[selftest] C2F sq ls            c4 517x389 mode 0
+[selftest] TILE32 ls            c4 517x389 mode 0
+[selftest] AUTO ls              c4 517x389 mode 0
+[selftest] AUTO pk              c4 517x389 mode 0
+[selftest] C2F sq pk            c4 517x389 mode 0
+[selftest] AUTO pk 1df          c4 517x389 mode 0
+[selftest] C2F tiles<=256       c4 517x389 mode 0
+[selftest] C2F tiles<=512       c4 517x389 mode 0
+[selftest] C2F tiles<=768       c4 517x389 mode 0
+[selftest] C2F tiles<=1024      c4 517x389 mode 0
+[selftest] CUDA_BASE            c8 517x389 mode 0
+[selftest] CUDA_BASE+grid       c8 517x389 mode 0
+[selftest] CUDA_OPTIM_1D        c8 517x389 mode 0
+[selftest] CUDA_OPTIM_1D+grid   c8 517x389 mode 0
+[selftest] CUDA_BASE_HDR        c8 517x389 mode 0
+[selftest] CUDA_HALO_HDR        c8 517x389 mode 0
+[selftest] CUDA_BASE_HDR+grid   c8 517x389 mode 0
+[selftest] C2F naive (8+8)      c8 517x389 mode 0
+[selftest] C2F (8+8)            c8 517x389 mode 0
+[selftest] C2F (6+10)           c8 517x389 mode 0
+[selftest] C2F (4+12)           c8 517x389 mode 0
+[selftest] AUTO                 c8 517x389 mode 0
+[selftest] C2F sq               c8 517x389 mode 0
+[selftest] QT                   c8 517x389 mode 0
+[selftest] QT tiles             c8 517x389 mode 0
+[selftest] QT borders           c8 517x389 mode 0
+[selftest] TILE32               c8 517x389 mode 0
+[selftest] TILE32 pk            c8 517x389 mode 0
+[selftest] TILE32 pk f          c8 517x389 mode 0
+[selftest] TILE32 pk 1d         c8 517x389 mode 0
+[selftest] TILE32 pk 1df        c8 517x389 mode 0
+[selftest] TILE32 pk 1df j      c8 517x389 mode 0
+[selftest] TILE32 pk 1df j sk   c8 517x389 mode 0
+[selftest] TILE32 pk 1df j sk ov c8 517x389 mode 0
+[selftest] TILE32 pk 1df so     c8 517x389 mode 0
+[selftest] C2F sq ls            c8 517x389 mode 0
+[selftest] TILE32 ls            c8 517x389 mode 0
+[selftest] AUTO ls              c8 517x389 mode 0
+[selftest] AUTO pk              c8 517x389 mode 0
+[selftest] C2F sq pk            c8 517x389 mode 0
+[selftest] AUTO pk 1df          c8 517x389 mode 0
+[selftest] C2F tiles<=256       c8 517x389 mode 0
+[selftest] C2F tiles<=512       c8 517x389 mode 0
+[selftest] C2F tiles<=768       c8 517x389 mode 0
+[selftest] C2F tiles<=1024      c8 517x389 mode 0
+[selftest] CUDA_BASE            c4 517x389 mode 1
+[selftest] CUDA_BASE+grid       c4 517x389 mode 1
+[selftest] CUDA_OPTIM_1D        c4 517x389 mode 1
+[selftest] CUDA_OPTIM_1D+grid   c4 517x389 mode 1
+[selftest] CUDA_BASE_HDR        c4 517x389 mode 1
+[selftest] CUDA_HALO_HDR        c4 517x389 mode 1
+[selftest] CUDA_BASE_HDR+grid   c4 517x389 mode 1
+[selftest] C2F naive (8+8)      c4 517x389 mode 1
+[selftest] C2F (8+8)            c4 517x389 mode 1
+[selftest] C2F (6+10)           c4 517x389 mode 1
+[selftest] C2F (4+12)           c4 517x389 mode 1
+[selftest] AUTO                 c4 517x389 mode 1
+[selftest] C2F sq               c4 517x389 mode 1
+[selftest] QT                   c4 517x389 mode 1
+[selftest] QT tiles             c4 517x389 mode 1
+[selftest] QT borders           c4 517x389 mode 1
+[selftest] TILE32               c4 517x389 mode 1
+[selftest] TILE32 pk            c4 517x389 mode 1
+[selftest] TILE32 pk f          c4 517x389 mode 1
+[selftest] TILE32 pk 1d         c4 517x389 mode 1
+[selftest] TILE32 pk 1df        c4 517x389 mode 1
+[selftest] TILE32 pk 1df j      c4 517x389 mode 1
+[selftest] TILE32 pk 1df j sk   c4 517x389 mode 1
+[selftest] TILE32 pk 1df j sk ov c4 517x389 mode 1
+[selftest] TILE32 pk 1df so     c4 517x389 mode 1
+[selftest] C2F sq ls            c4 517x389 mode 1
+[selftest] TILE32 ls            c4 517x389 mode 1
+[selftest] AUTO ls              c4 517x389 mode 1
+[selftest] AUTO pk              c4 517x389 mode 1
+[selftest] C2F sq pk            c4 517x389 mode 1
+[selftest] AUTO pk 1df          c4 517x389 mode 1
+[selftest] C2F tiles<=256       c4 517x389 mode 1
+[selftest] C2F tiles<=512       c4 517x389 mode 1
+[selftest] C2F tiles<=768       c4 517x389 mode 1
+[selftest] C2F tiles<=1024      c4 517x389 mode 1
+[selftest] CUDA_BASE            c8 517x389 mode 1
+[selftest] CUDA_BASE+grid       c8 517x389 mode 1
+[selftest] CUDA_OPTIM_1D        c8 517x389 mode 1
+[selftest] CUDA_OPTIM_1D+grid   c8 517x389 mode 1
+[selftest] CUDA_BASE_HDR        c8 517x389 mode 1
+[selftest] CUDA_HALO_HDR        c8 517x389 mode 1
+[selftest] CUDA_BASE_HDR+grid   c8 517x389 mode 1
+[selftest] C2F naive (8+8)      c8 517x389 mode 1
+[selftest] C2F (8+8)            c8 517x389 mode 1
+[selftest] C2F (6+10)           c8 517x389 mode 1
+[selftest] C2F (4+12)           c8 517x389 mode 1
+[selftest] AUTO                 c8 517x389 mode 1
+[selftest] C2F sq               c8 517x389 mode 1
+[selftest] QT                   c8 517x389 mode 1
+[selftest] QT tiles             c8 517x389 mode 1
+[selftest] QT borders           c8 517x389 mode 1
+[selftest] TILE32               c8 517x389 mode 1
+[selftest] TILE32 pk            c8 517x389 mode 1
+[selftest] TILE32 pk f          c8 517x389 mode 1
+[selftest] TILE32 pk 1d         c8 517x389 mode 1
+[selftest] TILE32 pk 1df        c8 517x389 mode 1
+[selftest] TILE32 pk 1df j      c8 517x389 mode 1
+[selftest] TILE32 pk 1df j sk   c8 517x389 mode 1
+[selftest] TILE32 pk 1df j sk ov c8 517x389 mode 1
+[selftest] TILE32 pk 1df so     c8 517x389 mode 1
+[selftest] C2F sq ls            c8 517x389 mode 1
+[selftest] TILE32 ls            c8 517x389 mode 1
+[selftest] AUTO ls              c8 517x389 mode 1
+[selftest] AUTO pk              c8 517x389 mode 1
+[selftest] C2F sq pk            c8 517x389 mode 1
+[selftest] AUTO pk 1df          c8 517x389 mode 1
+[selftest] C2F tiles<=256       c8 517x389 mode 1
+[selftest] C2F tiles<=512       c8 517x389 mode 1
+[selftest] C2F tiles<=768       c8 517x389 mode 1
+[selftest] C2F tiles<=1024      c8 517x389 mode 1
+[selftest] CUDA_BASE            c4 517x389 mode 2
+[selftest] CUDA_BASE+grid       c4 517x389 mode 2
+[selftest] CUDA_OPTIM_1D        c4 517x389 mode 2
+[selftest] CUDA_OPTIM_1D+grid   c4 517x389 mode 2
+[selftest] CUDA_BASE_HDR        c4 517x389 mode 2
+[selftest] CUDA_HALO_HDR        c4 517x389 mode 2
+[selftest] CUDA_BASE_HDR+grid   c4 517x389 mode 2
+[selftest] C2F naive (8+8)      c4 517x389 mode 2
+[selftest] C2F (8+8)            c4 517x389 mode 2
+[selftest] C2F (6+10)           c4 517x389 mode 2
+[selftest] C2F (4+12)           c4 517x389 mode 2
+[selftest] AUTO                 c4 517x389 mode 2
+[selftest] C2F sq               c4 517x389 mode 2
+[selftest] QT                   c4 517x389 mode 2
+[selftest] QT tiles             c4 517x389 mode 2
+[selftest] QT borders           c4 517x389 mode 2
+[selftest] TILE32               c4 517x389 mode 2
+[selftest] TILE32 pk            c4 517x389 mode 2
+[selftest] TILE32 pk f          c4 517x389 mode 2
+[selftest] TILE32 pk 1d         c4 517x389 mode 2
+[selftest] TILE32 pk 1df        c4 517x389 mode 2
+[selftest] TILE32 pk 1df j      c4 517x389 mode 2
+[selftest] TILE32 pk 1df j sk   c4 517x389 mode 2
+[selftest] TILE32 pk 1df j sk ov c4 517x389 mode 2
+[selftest] TILE32 pk 1df so     c4 517x389 mode 2
+[selftest] C2F sq ls            c4 517x389 mode 2
+[selftest] TILE32 ls            c4 517x389 mode 2
+[selftest] AUTO ls              c4 517x389 mode 2
+[selftest] AUTO pk              c4 517x389 mode 2
+[selftest] C2F sq pk            c4 517x389 mode 2
+[selftest] AUTO pk 1df          c4 517x389 mode 2
+[selftest] C2F tiles<=256       c4 517x389 mode 2
+[selftest] C2F tiles<=512       c4 517x389 mode 2
+[selftest] C2F tiles<=768       c4 517x389 mode 2
+[selftest] C2F tiles<=1024      c4 517x389 mode 2
+[selftest] CUDA_BASE            c8 517x389 mode 2
+[selftest] CUDA_BASE+grid       c8 517x389 mode 2
+[selftest] CUDA_OPTIM_1D        c8 517x389 mode 2
+[selftest] CUDA_OPTIM_1D+grid   c8 517x389 mode 2
+[selftest] CUDA_BASE_HDR        c8 517x389 mode 2
+[selftest] CUDA_HALO_HDR        c8 517x389 mode 2
+[selftest] CUDA_BASE_HDR+grid   c8 517x389 mode 2
+[selftest] C2F naive (8+8)      c8 517x389 mode 2
+[selftest] C2F (8+8)            c8 517x389 mode 2
+[selftest] C2F (6+10)           c8 517x389 mode 2
+[selftest] C2F (4+12)           c8 517x389 mode 2
+[selftest] AUTO                 c8 517x389 mode 2
+[selftest] C2F sq               c8 517x389 mode 2
+[selftest] QT                   c8 517x389 mode 2
+[selftest] QT tiles             c8 517x389 mode 2
+[selftest] QT borders           c8 517x389 mode 2
+[selftest] TILE32               c8 517x389 mode 2
+[selftest] TILE32 pk            c8 517x389 mode 2
+[selftest] TILE32 pk f          c8 517x389 mode 2
+[selftest] TILE32 pk 1d         c8 517x389 mode 2
+[selftest] TILE32 pk 1df        c8 517x389 mode 2
+[selftest] TILE32 pk 1df j      c8 517x389 mode 2
+[selftest] TILE32 pk 1df j sk   c8 517x389 mode 2
+[selftest] TILE32 pk 1df j sk ov c8 517x389 mode 2
+[selftest] TILE32 pk 1df so     c8 517x389 mode 2
+[selftest] C2F sq ls            c8 517x389 mode 2
+[selftest] TILE32 ls            c8 517x389 mode 2
+[selftest] AUTO ls              c8 517x389 mode 2
+[selftest] AUTO pk              c8 517x389 mode 2
+[selftest] C2F sq pk            c8 517x389 mode 2
+[selftest] AUTO pk 1df          c8 517x389 mode 2
+[selftest] C2F tiles<=256       c8 517x389 mode 2
+[selftest] C2F tiles<=512       c8 517x389 mode 2
+[selftest] C2F tiles<=768       c8 517x389 mode 2
+[selftest] C2F tiles<=1024      c8 517x389 mode 2
+[selftest] CUDA_BASE            c4 517x389 mode 3
+[selftest] CUDA_BASE+grid       c4 517x389 mode 3
+[selftest] CUDA_OPTIM_1D        c4 517x389 mode 3
+[selftest] CUDA_OPTIM_1D+grid   c4 517x389 mode 3
+[selftest] CUDA_BASE_HDR        c4 517x389 mode 3
+[selftest] CUDA_HALO_HDR        c4 517x389 mode 3
+[selftest] CUDA_BASE_HDR+grid   c4 517x389 mode 3
+[selftest] C2F naive (8+8)      c4 517x389 mode 3
+[selftest] C2F (8+8)            c4 517x389 mode 3
+[selftest] C2F (6+10)           c4 517x389 mode 3
+[selftest] C2F (4+12)           c4 517x389 mode 3
+[selftest] AUTO                 c4 517x389 mode 3
+[selftest] C2F sq               c4 517x389 mode 3
+[selftest] QT                   c4 517x389 mode 3
+[selftest] QT tiles             c4 517x389 mode 3
+[selftest] QT borders           c4 517x389 mode 3
+[selftest] TILE32               c4 517x389 mode 3
+[selftest] TILE32 pk            c4 517x389 mode 3
+[selftest] TILE32 pk f          c4 517x389 mode 3
+[selftest] TILE32 pk 1d         c4 517x389 mode 3
+[selftest] TILE32 pk 1df        c4 517x389 mode 3
+[selftest] TILE32 pk 1df j      c4 517x389 mode 3
+[selftest] TILE32 pk 1df j sk   c4 517x389 mode 3
+[selftest] TILE32 pk 1df j sk ov c4 517x389 mode 3
+[selftest] TILE32 pk 1df so     c4 517x389 mode 3
+[selftest] C2F sq ls            c4 517x389 mode 3
+[selftest] TILE32 ls            c4 517x389 mode 3
+[selftest] AUTO ls              c4 517x389 mode 3
+[selftest] AUTO pk              c4 517x389 mode 3
+[selftest] C2F sq pk            c4 517x389 mode 3
+[selftest] AUTO pk 1df          c4 517x389 mode 3
+[selftest] C2F tiles<=256       c4 517x389 mode 3
+[selftest] C2F tiles<=512       c4 517x389 mode 3
+[selftest] C2F tiles<=768       c4 517x389 mode 3
+[selftest] C2F tiles<=1024      c4 517x389 mode 3
+[selftest] CUDA_BASE            c8 517x389 mode 3
+[selftest] CUDA_BASE+grid       c8 517x389 mode 3
+[selftest] CUDA_OPTIM_1D        c8 517x389 mode 3
+[selftest] CUDA_OPTIM_1D+grid   c8 517x389 mode 3
+[selftest] CUDA_BASE_HDR        c8 517x389 mode 3
+[selftest] CUDA_HALO_HDR        c8 517x389 mode 3
+[selftest] CUDA_BASE_HDR+grid   c8 517x389 mode 3
+[selftest] C2F naive (8+8)      c8 517x389 mode 3
+[selftest] C2F (8+8)            c8 517x389 mode 3
+[selftest] C2F (6+10)           c8 517x389 mode 3
+[selftest] C2F (4+12)           c8 517x389 mode 3
+[selftest] AUTO                 c8 517x389 mode 3
+[selftest] C2F sq               c8 517x389 mode 3
+[selftest] QT                   c8 517x389 mode 3
+[selftest] QT tiles             c8 517x389 mode 3
+[selftest] QT borders           c8 517x389 mode 3
+[selftest] TILE32               c8 517x389 mode 3
+[selftest] TILE32 pk            c8 517x389 mode 3
+[selftest] TILE32 pk f          c8 517x389 mode 3
+[selftest] TILE32 pk 1d         c8 517x389 mode 3
+[selftest] TILE32 pk 1df        c8 517x389 mode 3
+[selftest] TILE32 pk 1df j      c8 517x389 mode 3
+[selftest] TILE32 pk 1df j sk   c8 517x389 mode 3
+[selftest] TILE32 pk 1df j sk ov c8 517x389 mode 3
+[selftest] TILE32 pk 1df so     c8 517x389 mode 3
+[selftest] C2F sq ls            c8 517x389 mode 3
+[selftest] TILE32 ls            c8 517x389 mode 3
+[selftest] AUTO ls              c8 517x389 mode 3
+[selftest] AUTO pk              c8 517x389 mode 3
+[selftest] C2F sq pk            c8 517x389 mode 3
+[selftest] AUTO pk 1df          c8 517x389 mode 3
+[selftest] C2F tiles<=256       c8 517x389 mode 3
+[selftest] C2F tiles<=512       c8 517x389 mode 3
+[selftest] C2F tiles<=768       c8 517x389 mode 3
+[selftest] C2F tiles<=1024      c8 517x389 mode 3
+[selftest] CUDA_BASE            c4 1024x768 mode 0
+[selftest] CUDA_BASE+grid       c4 1024x768 mode 0
+[selftest] CUDA_OPTIM_1D        c4 1024x768 mode 0
+[selftest] CUDA_OPTIM_1D+grid   c4 1024x768 mode 0
+[selftest] CUDA_BASE_HDR        c4 1024x768 mode 0
+[selftest] CUDA_HALO_HDR        c4 1024x768 mode 0
+[selftest] CUDA_BASE_HDR+grid   c4 1024x768 mode 0
+[selftest] C2F naive (8+8)      c4 1024x768 mode 0
+[selftest] C2F (8+8)            c4 1024x768 mode 0
+[selftest] C2F (6+10)           c4 1024x768 mode 0
+[selftest] C2F (4+12)           c4 1024x768 mode 0
+[selftest] AUTO                 c4 1024x768 mode 0
+[selftest] C2F sq               c4 1024x768 mode 0
+[selftest] QT                   c4 1024x768 mode 0
+[selftest] QT tiles             c4 1024x768 mode 0
+[selftest] QT borders           c4 1024x768 mode 0
+[selftest] TILE32               c4 1024x768 mode 0
+[selftest] TILE32 pk            c4 1024x768 mode 0
+[selftest] TILE32 pk f          c4 1024x768 mode 0
+[selftest] TILE32 pk 1d         c4 1024x768 mode 0
+[selftest] TILE32 pk 1df        c4 1024x768 mode 0
+[selftest] TILE32 pk 1df j      c4 1024x768 mode 0
+[selftest] TILE32 pk 1df j sk   c4 1024x768 mode 0
+[selftest] TILE32 pk 1df j sk ov c4 1024x768 mode 0
+[selftest] TILE32 pk 1df so     c4 1024x768 mode 0
+[selftest] C2F sq ls            c4 1024x768 mode 0
+[selftest] TILE32 ls            c4 1024x768 mode 0
+[selftest] AUTO ls              c4 1024x768 mode 0
+[selftest] AUTO pk              c4 1024x768 mode 0
+[selftest] C2F sq pk            c4 1024x768 mode 0
+[selftest] AUTO pk 1df          c4 1024x768 mode 0
+[selftest] C2F tiles<=256       c4 1024x768 mode 0
+[selftest] C2F tiles<=512       c4 1024x768 mode 0
+[selftest] C2F tiles<=768       c4 1024x768 mode 0
+[selftest] C2F tiles<=1024      c4 1024x768 mode 0
+[selftest] CUDA_BASE            c8 1024x768 mode 0
+[selftest] CUDA_BASE+grid       c8 1024x768 mode 0
+[selftest] CUDA_OPTIM_1D        c8 1024x768 mode 0
+[selftest] CUDA_OPTIM_1D+grid   c8 1024x768 mode 0
+[selftest] CUDA_BASE_HDR        c8 1024x768 mode 0
+[selftest] CUDA_HALO_HDR        c8 1024x768 mode 0
+[selftest] CUDA_BASE_HDR+grid   c8 1024x768 mode 0
+[selftest] C2F naive (8+8)      c8 1024x768 mode 0
+[selftest] C2F (8+8)            c8 1024x768 mode 0
+[selftest] C2F (6+10)           c8 1024x768 mode 0
+[selftest] C2F (4+12)           c8 1024x768 mode 0
+[selftest] AUTO                 c8 1024x768 mode 0
+[selftest] C2F sq               c8 1024x768 mode 0
+[selftest] QT                   c8 1024x768 mode 0
+[selftest] QT tiles             c8 1024x768 mode 0
+[selftest] QT borders           c8 1024x768 mode 0
+[selftest] TILE32               c8 1024x768 mode 0
+[selftest] TILE32 pk            c8 1024x768 mode 0
+[selftest] TILE32 pk f          c8 1024x768 mode 0
+[selftest] TILE32 pk 1d         c8 1024x768 mode 0
+[selftest] TILE32 pk 1df        c8 1024x768 mode 0
+[selftest] TILE32 pk 1df j      c8 1024x768 mode 0
+[selftest] TILE32 pk 1df j sk   c8 1024x768 mode 0
+[selftest] TILE32 pk 1df j sk ov c8 1024x768 mode 0
+[selftest] TILE32 pk 1df so     c8 1024x768 mode 0
+[selftest] C2F sq ls            c8 1024x768 mode 0
+[selftest] TILE32 ls            c8 1024x768 mode 0
+[selftest] AUTO ls              c8 1024x768 mode 0
+[selftest] AUTO pk              c8 1024x768 mode 0
+[selftest] C2F sq pk            c8 1024x768 mode 0
+[selftest] AUTO pk 1df          c8 1024x768 mode 0
+[selftest] C2F tiles<=256       c8 1024x768 mode 0
+[selftest] C2F tiles<=512       c8 1024x768 mode 0
+[selftest] C2F tiles<=768       c8 1024x768 mode 0
+[selftest] C2F tiles<=1024      c8 1024x768 mode 0
+[selftest] CUDA_BASE            c4 1024x768 mode 1
+[selftest] CUDA_BASE+grid       c4 1024x768 mode 1
+[selftest] CUDA_OPTIM_1D        c4 1024x768 mode 1
+[selftest] CUDA_OPTIM_1D+grid   c4 1024x768 mode 1
+[selftest] CUDA_BASE_HDR        c4 1024x768 mode 1
+[selftest] CUDA_HALO_HDR        c4 1024x768 mode 1
+[selftest] CUDA_BASE_HDR+grid   c4 1024x768 mode 1
+[selftest] C2F naive (8+8)      c4 1024x768 mode 1
+[selftest] C2F (8+8)            c4 1024x768 mode 1
+[selftest] C2F (6+10)           c4 1024x768 mode 1
+[selftest] C2F (4+12)           c4 1024x768 mode 1
+[selftest] AUTO                 c4 1024x768 mode 1
+[selftest] C2F sq               c4 1024x768 mode 1
+[selftest] QT                   c4 1024x768 mode 1
+[selftest] QT tiles             c4 1024x768 mode 1
+[selftest] QT borders           c4 1024x768 mode 1
+[selftest] TILE32               c4 1024x768 mode 1
+[selftest] TILE32 pk            c4 1024x768 mode 1
+[selftest] TILE32 pk f          c4 1024x768 mode 1
+[selftest] TILE32 pk 1d         c4 1024x768 mode 1
+[selftest] TILE32 pk 1df        c4 1024x768 mode 1
+[selftest] TILE32 pk 1df j      c4 1024x768 mode 1
+[selftest] TILE32 pk 1df j sk   c4 1024x768 mode 1
+[selftest] TILE32 pk 1df j sk ov c4 1024x768 mode 1
+[selftest] TILE32 pk 1df so     c4 1024x768 mode 1
+[selftest] C2F sq ls            c4 1024x768 mode 1
+[selftest] TILE32 ls            c4 1024x768 mode 1
+[selftest] AUTO ls              c4 1024x768 mode 1
+[selftest] AUTO pk              c4 1024x768 mode 1
+[selftest] C2F sq pk            c4 1024x768 mode 1
+[selftest] AUTO pk 1df          c4 1024x768 mode 1
+[selftest] C2F tiles<=256       c4 1024x768 mode 1
+[selftest] C2F tiles<=512       c4 1024x768 mode 1
+[selftest] C2F tiles<=768       c4 1024x768 mode 1
+[selftest] C2F tiles<=1024      c4 1024x768 mode 1
+[selftest] CUDA_BASE            c8 1024x768 mode 1
+[selftest] CUDA_BASE+grid       c8 1024x768 mode 1
+[selftest] CUDA_OPTIM_1D        c8 1024x768 mode 1
+[selftest] CUDA_OPTIM_1D+grid   c8 1024x768 mode 1
+[selftest] CUDA_BASE_HDR        c8 1024x768 mode 1
+[selftest] CUDA_HALO_HDR        c8 1024x768 mode 1
+[selftest] CUDA_BASE_HDR+grid   c8 1024x768 mode 1
+[selftest] C2F naive (8+8)      c8 1024x768 mode 1
+[selftest] C2F (8+8)            c8 1024x768 mode 1
+[selftest] C2F (6+10)           c8 1024x768 mode 1
+[selftest] C2F (4+12)           c8 1024x768 mode 1
+[selftest] AUTO                 c8 1024x768 mode 1
+[selftest] C2F sq               c8 1024x768 mode 1
+[selftest] QT                   c8 1024x768 mode 1
+[selftest] QT tiles             c8 1024x768 mode 1
+[selftest] QT borders           c8 1024x768 mode 1
+[selftest] TILE32               c8 1024x768 mode 1
+[selftest] TILE32 pk            c8 1024x768 mode 1
+[selftest] TILE32 pk f          c8 1024x768 mode 1
+[selftest] TILE32 pk 1d         c8 1024x768 mode 1
+[selftest] TILE32 pk 1df        c8 1024x768 mode 1
+[selftest] TILE32 pk 1df j      c8 1024x768 mode 1
+[selftest] TILE32 pk 1df j sk   c8 1024x768 mode 1
+[selftest] TILE32 pk 1df j sk ov c8 1024x768 mode 1
+[selftest] TILE32 pk 1df so     c8 1024x768 mode 1
+[selftest] C2F sq ls            c8 1024x768 mode 1
+[selftest] TILE32 ls            c8 1024x768 mode 1
+[selftest] AUTO ls              c8 1024x768 mode 1
+[selftest] AUTO pk              c8 1024x768 mode 1
+[selftest] C2F sq pk            c8 1024x768 mode 1
+[selftest] AUTO pk 1df          c8 1024x768 mode 1
+[selftest] C2F tiles<=256       c8 1024x768 mode 1
+[selftest] C2F tiles<=512       c8 1024x768 mode 1
+[selftest] C2F tiles<=768       c8 1024x768 mode 1
+[selftest] C2F tiles<=1024      c8 1024x768 mode 1
+[selftest] CUDA_BASE            c4 1024x768 mode 2
+[selftest] CUDA_BASE+grid       c4 1024x768 mode 2
+[selftest] CUDA_OPTIM_1D        c4 1024x768 mode 2
+[selftest] CUDA_OPTIM_1D+grid   c4 1024x768 mode 2
+[selftest] CUDA_BASE_HDR        c4 1024x768 mode 2
+[selftest] CUDA_HALO_HDR        c4 1024x768 mode 2
+[selftest] CUDA_BASE_HDR+grid   c4 1024x768 mode 2
+[selftest] C2F naive (8+8)      c4 1024x768 mode 2
+[selftest] C2F (8+8)            c4 1024x768 mode 2
+[selftest] C2F (6+10)           c4 1024x768 mode 2
+[selftest] C2F (4+12)           c4 1024x768 mode 2
+[selftest] AUTO                 c4 1024x768 mode 2
+[selftest] C2F sq               c4 1024x768 mode 2
+[selftest] QT                   c4 1024x768 mode 2
+[selftest] QT tiles             c4 1024x768 mode 2
+[selftest] QT borders           c4 1024x768 mode 2
+[selftest] TILE32               c4 1024x768 mode 2
+[selftest] TILE32 pk            c4 1024x768 mode 2
+[selftest] TILE32 pk f          c4 1024x768 mode 2
+[selftest] TILE32 pk 1d         c4 1024x768 mode 2
+[selftest] TILE32 pk 1df        c4 1024x768 mode 2
+[selftest] TILE32 pk 1df j      c4 1024x768 mode 2
+[selftest] TILE32 pk 1df j sk   c4 1024x768 mode 2
+[selftest] TILE32 pk 1df j sk ov c4 1024x768 mode 2
+[selftest] TILE32 pk 1df so     c4 1024x768 mode 2
+[selftest] C2F sq ls            c4 1024x768 mode 2
+[selftest] TILE32 ls            c4 1024x768 mode 2
+[selftest] AUTO ls              c4 1024x768 mode 2
+[selftest] AUTO pk              c4 1024x768 mode 2
+[selftest] C2F sq pk            c4 1024x768 mode 2
+[selftest] AUTO pk 1df          c4 1024x768 mode 2
+[selftest] C2F tiles<=256       c4 1024x768 mode 2
+[selftest] C2F tiles<=512       c4 1024x768 mode 2
+[selftest] C2F tiles<=768       c4 1024x768 mode 2
+[selftest] C2F tiles<=1024      c4 1024x768 mode 2
+[selftest] CUDA_BASE            c8 1024x768 mode 2
+[selftest] CUDA_BASE+grid       c8 1024x768 mode 2
+[selftest] CUDA_OPTIM_1D        c8 1024x768 mode 2
+[selftest] CUDA_OPTIM_1D+grid   c8 1024x768 mode 2
+[selftest] CUDA_BASE_HDR        c8 1024x768 mode 2
+[selftest] CUDA_HALO_HDR        c8 1024x768 mode 2
+[selftest] CUDA_BASE_HDR+grid   c8 1024x768 mode 2
+[selftest] C2F naive (8+8)      c8 1024x768 mode 2
+[selftest] C2F (8+8)            c8 1024x768 mode 2
+[selftest] C2F (6+10)           c8 1024x768 mode 2
+[selftest] C2F (4+12)           c8 1024x768 mode 2
+[selftest] AUTO                 c8 1024x768 mode 2
+[selftest] C2F sq               c8 1024x768 mode 2
+[selftest] QT                   c8 1024x768 mode 2
+[selftest] QT tiles             c8 1024x768 mode 2
+[selftest] QT borders           c8 1024x768 mode 2
+[selftest] TILE32               c8 1024x768 mode 2
+[selftest] TILE32 pk            c8 1024x768 mode 2
+[selftest] TILE32 pk f          c8 1024x768 mode 2
+[selftest] TILE32 pk 1d         c8 1024x768 mode 2
+[selftest] TILE32 pk 1df        c8 1024x768 mode 2
+[selftest] TILE32 pk 1df j      c8 1024x768 mode 2
+[selftest] TILE32 pk 1df j sk   c8 1024x768 mode 2
+[selftest] TILE32 pk 1df j sk ov c8 1024x768 mode 2
+[selftest] TILE32 pk 1df so     c8 1024x768 mode 2
+[selftest] C2F sq ls            c8 1024x768 mode 2
+[selftest] TILE32 ls            c8 1024x768 mode 2
+[selftest] AUTO ls              c8 1024x768 mode 2
+[selftest] AUTO pk              c8 1024x768 mode 2
+[selftest] C2F sq pk            c8 1024x768 mode 2
+[selftest] AUTO pk 1df          c8 1024x768 mode 2
+[selftest] C2F tiles<=256       c8 1024x768 mode 2
+[selftest] C2F tiles<=512       c8 1024x768 mode 2
+[selftest] C2F tiles<=768       c8 1024x768 mode 2
+[selftest] C2F tiles<=1024      c8 1024x768 mode 2
+[selftest] CUDA_BASE            c4 1024x768 mode 3
+[selftest] CUDA_BASE+grid       c4 1024x768 mode 3
+[selftest] CUDA_OPTIM_1D        c4 1024x768 mode 3
+[selftest] CUDA_OPTIM_1D+grid   c4 1024x768 mode 3
+[selftest] CUDA_BASE_HDR        c4 1024x768 mode 3
+[selftest] CUDA_HALO_HDR        c4 1024x768 mode 3
+[selftest] CUDA_BASE_HDR+grid   c4 1024x768 mode 3
+[selftest] C2F naive (8+8)      c4 1024x768 mode 3
+[selftest] C2F (8+8)            c4 1024x768 mode 3
+[selftest] C2F (6+10)           c4 1024x768 mode 3
+[selftest] C2F (4+12)           c4 1024x768 mode 3
+[selftest] AUTO                 c4 1024x768 mode 3
+[selftest] C2F sq               c4 1024x768 mode 3
+[selftest] QT                   c4 1024x768 mode 3
+[selftest] QT tiles             c4 1024x768 mode 3
+[selftest] QT borders           c4 1024x768 mode 3
+[selftest] TILE32               c4 1024x768 mode 3
+[selftest] TILE32 pk            c4 1024x768 mode 3
+[selftest] TILE32 pk f          c4 1024x768 mode 3
+[selftest] TILE32 pk 1d         c4 1024x768 mode 3
+[selftest] TILE32 pk 1df        c4 1024x768 mode 3
+[selftest] TILE32 pk 1df j      c4 1024x768 mode 3
+[selftest] TILE32 pk 1df j sk   c4 1024x768 mode 3
+[selftest] TILE32 pk 1df j sk ov c4 1024x768 mode 3
+[selftest] TILE32 pk 1df so     c4 1024x768 mode 3
+[selftest] C2F sq ls            c4 1024x768 mode 3
+[selftest] TILE32 ls            c4 1024x768 mode 3
+[selftest] AUTO ls              c4 1024x768 mode 3
+[selftest] AUTO pk              c4 1024x768 mode 3
+[selftest] C2F sq pk            c4 1024x768 mode 3
+[selftest] AUTO pk 1df          c4 1024x768 mode 3
+[selftest] C2F tiles<=256       c4 1024x768 mode 3
+[selftest] C2F tiles<=512       c4 1024x768 mode 3
+[selftest] C2F tiles<=768       c4 1024x768 mode 3
+[selftest] C2F tiles<=1024      c4 1024x768 mode 3
+[selftest] CUDA_BASE            c8 1024x768 mode 3
+[selftest] CUDA_BASE+grid       c8 1024x768 mode 3
+[selftest] CUDA_OPTIM_1D        c8 1024x768 mode 3
+[selftest] CUDA_OPTIM_1D+grid   c8 1024x768 mode 3
+[selftest] CUDA_BASE_HDR        c8 1024x768 mode 3
+[selftest] CUDA_HALO_HDR        c8 1024x768 mode 3
+[selftest] CUDA_BASE_HDR+grid   c8 1024x768 mode 3
+[selftest] C2F naive (8+8)      c8 1024x768 mode 3
+[selftest] C2F (8+8)            c8 1024x768 mode 3
+[selftest] C2F (6+10)           c8 1024x768 mode 3
+[selftest] C2F (4+12)           c8 1024x768 mode 3
+[selftest] AUTO                 c8 1024x768 mode 3
+[selftest] C2F sq               c8 1024x768 mode 3
+[selftest] QT                   c8 1024x768 mode 3
+[selftest] QT tiles             c8 1024x768 mode 3
+[selftest] QT borders           c8 1024x768 mode 3
+[selftest] TILE32               c8 1024x768 mode 3
+[selftest] TILE32 pk            c8 1024x768 mode 3
+[selftest] TILE32 pk f          c8 1024x768 mode 3
+[selftest] TILE32 pk 1d         c8 1024x768 mode 3
+[selftest] TILE32 pk 1df        c8 1024x768 mode 3
+[selftest] TILE32 pk 1df j      c8 1024x768 mode 3
+[selftest] TILE32 pk 1df j sk   c8 1024x768 mode 3
+[selftest] TILE32 pk 1df j sk ov c8 1024x768 mode 3
+[selftest] TILE32 pk 1df so     c8 1024x768 mode 3
+[selftest] C2F sq ls            c8 1024x768 mode 3
+[selftest] TILE32 ls            c8 1024x768 mode 3
+[selftest] AUTO ls              c8 1024x768 mode 3
+[selftest] AUTO pk              c8 1024x768 mode 3
+[selftest] C2F sq pk            c8 1024x768 mode 3
+[selftest] AUTO pk 1df          c8 1024x768 mode 3
+[selftest] C2F tiles<=256       c8 1024x768 mode 3
+[selftest] C2F tiles<=512       c8 1024x768 mode 3
+[selftest] C2F tiles<=768       c8 1024x768 mode 3
+[selftest] C2F tiles<=1024      c8 1024x768 mode 3
+selftest: 2640 checks, 0 failures

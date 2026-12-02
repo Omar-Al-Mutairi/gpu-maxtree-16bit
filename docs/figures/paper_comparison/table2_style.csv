@@ -1,0 +1,127 @@
+hardware,image,cls,copy_ms,tile_ms,border_ms,flatten_ms,total_ms
+Desktop-RTX5060,s2_dhahran_b8a,Satellite (Sentinel-2),0.3445,6.6184,3.8555,1.5829,12.4013
+Desktop-RTX5060,ct_liver_mosaic8x8,"Medical (CT, MRI)",0.1505,4.6195,1.758,0.8179,7.3459
+Desktop-RTX5060,photo16_big_building,Photos (native 16-bit),0.3792,15.6252,26.1719,2.0305,44.2068
+Desktop-RTX5060,ct_liver_slice,"Medical (CT, MRI)",0.0216,0.1404,0.273,0.0164,0.4514000000000001
+Desktop-RTX5060,mr_head_mosaic8x8,"Medical (CT, MRI)",0.1504,0.832,0.2158,0.1943,1.3924999999999998
+Desktop-RTX5060,mr_head_slice,"Medical (CT, MRI)",0.0076,0.0672,0.0364,0.0082,0.11939999999999999
+Desktop-RTX5060,photo16_artificial,Photos (native 16-bit),0.1138,1.5751,3.0692,0.2891,5.0472
+Desktop-RTX5060,photo16_big_tree,Photos (native 16-bit),0.2807,10.9521,16.2419,1.4606,28.935299999999998
+Desktop-RTX5060,photo16_bridge,Photos (native 16-bit),0.2073,4.6504,7.0506,0.6223,12.5306
+Desktop-RTX5060,photo16_cathedral,Photos (native 16-bit),0.1949,2.3699,3.9661,0.3316,6.8625
+Desktop-RTX5060,photo16_deer,Photos (native 16-bit),0.1532,4.6151,5.0927,0.5424,10.403400000000001
+Desktop-RTX5060,photo16_fireworks,Photos (native 16-bit),0.1303,2.0808,2.0539,0.3694,4.6344
+Desktop-RTX5060,photo16_flower_foveon,Photos (native 16-bit),0.2444,1.2928,2.5275,0.1861,4.2508
+Desktop-RTX5060,photo16_hdr,Photos (native 16-bit),0.1139,2.4045,3.2587,0.344,6.121100000000001
+Desktop-RTX5060,photo16_leaves_iso_1600,Photos (native 16-bit),0.105,2.5964,5.2422,0.3247,8.2683
+Desktop-RTX5060,photo16_leaves_iso_200,Photos (native 16-bit),0.1052,2.9478,4.6068,0.3274,7.9872
+Desktop-RTX5060,photo16_nightshot_iso_100,Photos (native 16-bit),0.1304,2.871,3.0139,0.4072,6.422499999999999
+Desktop-RTX5060,photo16_nightshot_iso_1600,Photos (native 16-bit),0.1303,2.8861,3.5353,0.4073,6.9590000000000005
+Desktop-RTX5060,photo16_spider_web,Photos (native 16-bit),0.1194,4.8376,5.8507,0.6835,11.491200000000001
+Desktop-RTX5060,photo16_zone_plate,Synthetic,0.1654,2.635,1.8343,0.3137,4.9483999999999995
+Desktop-RTX5060,s2_alps_b8a,Satellite (Sentinel-2),0.34,2.8724,1.7001,1.1743,6.086799999999999
+JRCAI-A100,s2_dhahran_b8a,Satellite (Sentinel-2),0.3371,5.5211,2.6967,0.3917,8.9466
+JRCAI-A100,ct_liver_mosaic8x8,"Medical (CT, MRI)",0.169,3.2063,1.3389,0.258,4.9722
+JRCAI-A100,photo16_big_building,Photos (native 16-bit),0.3991,11.8973,19.1345,0.6277,32.0586
+JRCAI-A100,ct_liver_slice,"Medical (CT, MRI)",0.0286,0.1324,0.4659,0.0113,0.6382
+JRCAI-A100,mr_head_mosaic8x8,"Medical (CT, MRI)",0.1892,0.5768,0.1388,0.0635,0.9683
+JRCAI-A100,mr_head_slice,"Medical (CT, MRI)",0.0197,0.0797,0.0737,0.0092,0.18229999999999996
+JRCAI-A100,photo16_artificial,Photos (native 16-bit),0.1363,1.3105,4.628,0.0942,6.169
+JRCAI-A100,photo16_big_tree,Photos (native 16-bit),0.2996,8.907,12.2081,0.4536,21.8683
+JRCAI-A100,photo16_bridge,Photos (native 16-bit),0.1295,4.0038,9.4525,0.215,13.8008
+JRCAI-A100,photo16_cathedral,Photos (native 16-bit),0.1276,1.9105,3.9793,0.1085,6.125900000000001
+JRCAI-A100,photo16_deer,Photos (native 16-bit),0.1333,4.0501,5.1195,0.1894,9.4923
+JRCAI-A100,photo16_fireworks,Photos (native 16-bit),0.1449,1.608,2.3409,0.1219,4.2157
+JRCAI-A100,photo16_flower_foveon,Photos (native 16-bit),0.1619,0.9669,5.868,0.0727,7.069500000000001
+JRCAI-A100,photo16_hdr,Photos (native 16-bit),0.1397,1.8358,3.8492,0.1178,5.9425
+JRCAI-A100,photo16_leaves_iso_1600,Photos (native 16-bit),0.1352,1.9196,5.4216,0.108,7.5844
+JRCAI-A100,photo16_leaves_iso_200,Photos (native 16-bit),0.1311,2.0006,5.4374,0.1106,7.6797
+JRCAI-A100,photo16_nightshot_iso_100,Photos (native 16-bit),0.161,2.2065,3.3551,0.1454,5.868
+JRCAI-A100,photo16_nightshot_iso_1600,Photos (native 16-bit),0.1458,2.5251,4.1784,0.1475,6.9967999999999995
+JRCAI-A100,photo16_spider_web,Photos (native 16-bit),0.1366,3.6961,33.237,0.2806,37.350300000000004
+JRCAI-A100,photo16_zone_plate,Synthetic,0.1312,2.3037,1.41,0.1142,3.9591
+JRCAI-A100,s2_alps_b8a,Satellite (Sentinel-2),0.3048,4.643,1.7444,0.2939,6.9860999999999995
+JRCAI-A4500,s2_dhahran_b8a,Satellite (Sentinel-2),0.9813,13.3223,5.8424,0.8786,21.0246
+JRCAI-A4500,ct_liver_mosaic8x8,"Medical (CT, MRI)",0.5412,5.31,2.1233,0.4623,8.4368
+JRCAI-A4500,photo16_big_building,Photos (native 16-bit),2.3403,18.4836,40.8863,1.8596,63.5698
+JRCAI-A4500,ct_liver_slice,"Medical (CT, MRI)",0.0728,0.1124,0.3103,0.0113,0.5068
+JRCAI-A4500,mr_head_mosaic8x8,"Medical (CT, MRI)",0.5332,0.8959,0.1695,0.1122,1.7108
+JRCAI-A4500,mr_head_slice,"Medical (CT, MRI)",0.0157,0.0581,0.0445,0.0067,0.125
+JRCAI-A4500,photo16_artificial,Photos (native 16-bit),0.3957,1.6624,3.82,0.1843,6.0624
+JRCAI-A4500,photo16_big_tree,Photos (native 16-bit),0.8773,13.6287,27.3966,1.4577,43.3603
+JRCAI-A4500,photo16_bridge,Photos (native 16-bit),0.4106,4.8527,12.0187,0.4874,17.7694
+JRCAI-A4500,photo16_cathedral,Photos (native 16-bit),0.3781,2.3379,5.7943,0.2335,8.743799999999998
+JRCAI-A4500,photo16_deer,Photos (native 16-bit),0.3668,5.1957,8.0138,0.4193,13.9956
+JRCAI-A4500,photo16_fireworks,Photos (native 16-bit),0.4534,1.9949,3.2261,0.2345,5.9089
+JRCAI-A4500,photo16_flower_foveon,Photos (native 16-bit),0.449,1.1139,5.3171,0.1413,7.0213
+JRCAI-A4500,photo16_hdr,Photos (native 16-bit),0.397,2.2139,5.0365,0.258,7.9054
+JRCAI-A4500,photo16_leaves_iso_1600,Photos (native 16-bit),0.3622,2.2816,7.4045,0.2478,10.2961
+JRCAI-A4500,photo16_leaves_iso_200,Photos (native 16-bit),0.3616,2.3178,7.0308,0.2468,9.957
+JRCAI-A4500,photo16_nightshot_iso_100,Photos (native 16-bit),0.4536,2.6958,4.9823,0.3082,8.4399
+JRCAI-A4500,photo16_nightshot_iso_1600,Photos (native 16-bit),0.4547,3.1333,5.9387,0.3328,9.8595
+JRCAI-A4500,photo16_spider_web,Photos (native 16-bit),0.3888,4.4481,11.5246,0.6103,16.971799999999998
+JRCAI-A4500,photo16_zone_plate,Synthetic,0.3708,2.6528,3.0664,0.2284,6.3184
+JRCAI-A4500,s2_alps_b8a,Satellite (Sentinel-2),0.98,12.8646,2.9962,0.7096,17.550400000000003
+JRCAI-A5000,s2_dhahran_b8a,Satellite (Sentinel-2),0.2919,5.5667,4.6683,0.7101,11.237000000000002
+JRCAI-A5000,ct_liver_mosaic8x8,"Medical (CT, MRI)",0.1655,3.6638,1.7715,0.4024,6.0032000000000005
+JRCAI-A5000,photo16_big_building,Photos (native 16-bit),0.38,13.6014,31.8627,1.5119,47.355999999999995
+JRCAI-A5000,ct_liver_slice,"Medical (CT, MRI)",0.0265,0.1073,0.3231,0.0102,0.46709999999999996
+JRCAI-A5000,mr_head_mosaic8x8,"Medical (CT, MRI)",0.167,0.6338,0.1423,0.0973,1.0404
+JRCAI-A5000,mr_head_slice,"Medical (CT, MRI)",0.0085,0.0537,0.0461,0.006,0.11430000000000001
+JRCAI-A5000,photo16_artificial,Photos (native 16-bit),0.1266,1.3335,3.861,0.1536,5.4747
+JRCAI-A5000,photo16_big_tree,Photos (native 16-bit),0.2608,10.0933,21.4492,1.1885,32.9918
+JRCAI-A5000,photo16_bridge,Photos (native 16-bit),0.1293,4.307,10.8599,0.3872,15.683399999999999
+JRCAI-A5000,photo16_cathedral,Photos (native 16-bit),0.1187,2.0745,4.9151,0.192,7.3003
+JRCAI-A5000,photo16_deer,Photos (native 16-bit),0.1141,4.5986,6.3714,0.3471,11.431199999999999
+JRCAI-A5000,photo16_fireworks,Photos (native 16-bit),0.1447,1.725,2.7119,0.2008,4.7824
+JRCAI-A5000,photo16_flower_foveon,Photos (native 16-bit),0.1407,1.0124,5.0063,0.1198,6.2792
+JRCAI-A5000,photo16_hdr,Photos (native 16-bit),0.1269,1.987,4.3674,0.2058,6.6871
+JRCAI-A5000,photo16_leaves_iso_1600,Photos (native 16-bit),0.117,2.0389,6.1776,0.1992,8.5327
+JRCAI-A5000,photo16_leaves_iso_200,Photos (native 16-bit),0.1168,2.0566,6.187,0.1997,8.5601
+JRCAI-A5000,photo16_nightshot_iso_100,Photos (native 16-bit),0.1449,2.4171,4.119,0.2538,6.934799999999999
+JRCAI-A5000,photo16_nightshot_iso_1600,Photos (native 16-bit),0.1441,2.7959,5.4635,0.2694,8.672899999999998
+JRCAI-A5000,photo16_spider_web,Photos (native 16-bit),0.1298,4.0093,11.9962,0.49,16.6253
+JRCAI-A5000,photo16_zone_plate,Synthetic,0.117,2.3942,2.432,0.1915,5.1347000000000005
+JRCAI-A5000,s2_alps_b8a,Satellite (Sentinel-2),0.3073,4.6866,2.5012,0.5986,8.0937
+JRCAI-A6000,s2_dhahran_b8a,Satellite (Sentinel-2),0.2907,5.0777,5.5689,0.6574,11.5947
+JRCAI-A6000,ct_liver_mosaic8x8,"Medical (CT, MRI)",0.1651,2.9018,1.9041,0.3425,5.3135
+JRCAI-A6000,photo16_big_building,Photos (native 16-bit),0.379,9.861,33.0307,1.3993,44.67
+JRCAI-A6000,ct_liver_slice,"Medical (CT, MRI)",0.0341,0.1046,0.3225,0.0092,0.4704
+JRCAI-A6000,mr_head_mosaic8x8,"Medical (CT, MRI)",0.1672,0.5255,0.1576,0.086,0.9362999999999999
+JRCAI-A6000,mr_head_slice,"Medical (CT, MRI)",0.0109,0.0551,0.0471,0.0061,0.1192
+JRCAI-A6000,photo16_artificial,Photos (native 16-bit),0.1269,1.1544,4.2121,0.1403,5.6337
+JRCAI-A6000,photo16_big_tree,Photos (native 16-bit),0.2605,7.5089,21.9976,1.1561,30.923099999999998
+JRCAI-A6000,photo16_bridge,Photos (native 16-bit),0.1268,3.4015,11.9884,0.3651,15.8818
+JRCAI-A6000,photo16_cathedral,Photos (native 16-bit),0.1196,1.6499,5.8409,0.1731,7.7835
+JRCAI-A6000,photo16_deer,Photos (native 16-bit),0.1144,3.551,7.018,0.3415,11.024899999999999
+JRCAI-A6000,photo16_fireworks,Photos (native 16-bit),0.1451,1.411,3.0341,0.1807,4.7709
+JRCAI-A6000,photo16_flower_foveon,Photos (native 16-bit),0.141,0.8419,6.0001,0.1014,7.0844
+JRCAI-A6000,photo16_hdr,Photos (native 16-bit),0.1268,1.578,4.862,0.1833,6.750100000000001
+JRCAI-A6000,photo16_leaves_iso_1600,Photos (native 16-bit),0.1169,1.6132,6.9217,0.1849,8.8367
+JRCAI-A6000,photo16_leaves_iso_200,Photos (native 16-bit),0.1164,1.6518,6.6108,0.1843,8.5633
+JRCAI-A6000,photo16_nightshot_iso_100,Photos (native 16-bit),0.1451,1.8975,4.5399,0.2243,6.806800000000001
+JRCAI-A6000,photo16_nightshot_iso_1600,Photos (native 16-bit),0.1452,2.156,5.9693,0.2529,8.5234
+JRCAI-A6000,photo16_spider_web,Photos (native 16-bit),0.12,3.2649,12.9842,0.47,16.8391
+JRCAI-A6000,photo16_zone_plate,Synthetic,0.1174,1.9563,2.8046,0.1782,5.056500000000001
+JRCAI-A6000,s2_alps_b8a,Satellite (Sentinel-2),0.2938,4.6339,3.0454,0.5596,8.5327
+JRCAI-RTX3090,s2_dhahran_b8a,Satellite (Sentinel-2),0.298,4.6568,5.1933,0.5786,10.7267
+JRCAI-RTX3090,ct_liver_mosaic8x8,"Medical (CT, MRI)",0.1661,2.8514,1.8694,0.3198,5.2067
+JRCAI-RTX3090,photo16_big_building,Photos (native 16-bit),0.396,9.731,31.6706,1.3039,43.1015
+JRCAI-RTX3090,ct_liver_slice,"Medical (CT, MRI)",0.0344,0.1015,0.3277,0.009,0.4726
+JRCAI-RTX3090,mr_head_mosaic8x8,"Medical (CT, MRI)",0.1666,0.5734,0.156,0.0857,0.9817
+JRCAI-RTX3090,mr_head_slice,"Medical (CT, MRI)",0.0107,0.0532,0.0477,0.0055,0.11710000000000001
+JRCAI-RTX3090,photo16_artificial,Photos (native 16-bit),0.1265,1.1002,3.6122,0.1276,4.966500000000001
+JRCAI-RTX3090,photo16_big_tree,Photos (native 16-bit),0.2627,7.3678,21.0146,1.0776,29.7227
+JRCAI-RTX3090,photo16_bridge,Photos (native 16-bit),0.1278,3.3327,11.1298,0.3346,14.9249
+JRCAI-RTX3090,photo16_cathedral,Photos (native 16-bit),0.1182,1.6171,5.4168,0.1614,7.313500000000001
+JRCAI-RTX3090,photo16_deer,Photos (native 16-bit),0.1157,3.4789,6.8787,0.3117,10.785
+JRCAI-RTX3090,photo16_fireworks,Photos (native 16-bit),0.144,1.3686,2.9296,0.1672,4.6094
+JRCAI-RTX3090,photo16_flower_foveon,Photos (native 16-bit),0.1403,0.8177,5.3261,0.0956,6.379700000000001
+JRCAI-RTX3090,photo16_hdr,Photos (native 16-bit),0.1266,1.5469,4.5761,0.1683,6.4179
+JRCAI-RTX3090,photo16_leaves_iso_1600,Photos (native 16-bit),0.1163,1.5943,5.9275,0.1702,7.808300000000001
+JRCAI-RTX3090,photo16_leaves_iso_200,Photos (native 16-bit),0.1164,1.607,6.3178,0.1687,8.2099
+JRCAI-RTX3090,photo16_nightshot_iso_100,Photos (native 16-bit),0.1447,1.8618,4.618,0.2098,6.834300000000001
+JRCAI-RTX3090,photo16_nightshot_iso_1600,Photos (native 16-bit),0.1446,2.1349,5.6414,0.2338,8.1547
+JRCAI-RTX3090,photo16_spider_web,Photos (native 16-bit),0.1208,3.1944,12.3851,0.4404,16.1407
+JRCAI-RTX3090,photo16_zone_plate,Synthetic,0.1168,1.8914,2.736,0.1642,4.9084
+JRCAI-RTX3090,s2_alps_b8a,Satellite (Sentinel-2),0.2994,3.4286,2.7394,0.4716,6.939

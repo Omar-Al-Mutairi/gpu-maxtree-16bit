@@ -1,0 +1,99 @@
+NVIDIA A100-SXM4-80GB
+NVIDIA A100-SXM4-80GB
+NVIDIA A100-SXM4-80GB
+== photo16_spider_web / TILE32 pk 1df j
+  [link stats] zips 750464, links onto a root 11836, re-links 14871910, lost races 128093, already linked 39656; pixels whose parent changed 8074085 (minimum links); links per needed change 1.84
+  [zip length] link attempts per zip, bins [2^k - 1, 2^(k+1) - 1): share of zips / share of attempts
+    k=0: 0.85% / 0.0%; k=1: 27.94% / 2.1%; k=2: 21.17% / 4.5%; k=3: 18.17% / 9.0%; k=4: 14.86% / 15.7%; k=5: 9.97% / 21.5%; k=6: 4.92% / 21.1%; k=7: 1.63% / 13.8%; k=8: 0.38% / 6.4%; k=9: 0.09% / 3.1%; k=10: 0.02% / 1.2%; k=11: 0.00% / 0.2%; k=12: 0.00% / 0.1%; k=13: 0.00% / 0.6%; k=14: 0.00% / 0.8%;
+    zips 750464, attempts 15051495, mean 20.1, longest bin k=14 (5 zips)
+  [jump stats] finds 31372841, plain steps 35565284 (1.13 per find), jump tests 17714144, jumps taken 5822112 (32.9% of tests), finds ending after a jump 102805
+  [link stats] zips 750464, links onto a root 11836, re-links 14866508, lost races 129527, already linked 39320; pixels whose parent changed 8074085 (minimum links); links per needed change 1.84
+  [zip length] link attempts per zip, bins [2^k - 1, 2^(k+1) - 1): share of zips / share of attempts
+    k=0: 0.83% / 0.0%; k=1: 27.93% / 2.1%; k=2: 21.12% / 4.5%; k=3: 18.19% / 9.0%; k=4: 14.84% / 15.7%; k=5: 10.06% / 21.7%; k=6: 4.92% / 21.1%; k=7: 1.63% / 13.8%; k=8: 0.37% / 6.2%; k=9: 0.09% / 2.9%; k=10: 0.02% / 1.3%; k=11: 0.00% / 0.2%; k=12: 0.00% / 0.1%; k=13: 0.00% / 0.4%; k=14: 0.00% / 0.8%;
+    zips 750464, attempts 15047191, mean 20.1, longest bin k=14 (6 zips)
+  [jump stats] finds 31363471, plain steps 35584751 (1.13 per find), jump tests 17735353, jumps taken 5830003 (32.9% of tests), finds ending after a jump 102549
+TILE32 pk 1df j         16   223.325 ms   223.325 ms   303.914 ms       54.3 skipped
+== photo16_spider_web / TILE32 pk 1df j sk ov
+  [link stats] zips 773916, links onto a root 11836, re-links 14701132, lost races 253485, already linked 45489; pixels whose parent changed 8074085 (minimum links); links per needed change 1.82
+  [zip length] link attempts per zip, bins [2^k - 1, 2^(k+1) - 1): share of zips / share of attempts
+    k=0: 1.47% / 0.0%; k=1: 27.74% / 2.2%; k=2: 20.68% / 4.5%; k=3: 18.09% / 9.3%; k=4: 15.25% / 16.7%; k=5: 9.93% / 22.1%; k=6: 4.74% / 21.1%; k=7: 1.67% / 14.6%; k=8: 0.37% / 6.3%; k=9: 0.05% / 1.6%; k=10: 0.01% / 0.5%; k=11: 0.00% / 0.3%; k=12: 0.00% / 0.2%; k=13: 0.00% / 0.3%; k=14: 0.00% / 0.4%;
+    zips 773916, attempts 15011942, mean 19.4, longest bin k=14 (3 zips)
+  [jump stats] finds 31203581, plain steps 35506142 (1.14 per find), jump tests 17485225, jumps taken 6206160 (35.5% of tests), finds ending after a jump 129462
+  [link stats] zips 773916, links onto a root 11836, re-links 14673270, lost races 253149, already linked 45370; pixels whose parent changed 8074085 (minimum links); links per needed change 1.82
+  [zip length] link attempts per zip, bins [2^k - 1, 2^(k+1) - 1): share of zips / share of attempts
+    k=0: 1.49% / 0.0%; k=1: 27.76% / 2.2%; k=2: 20.67% / 4.5%; k=3: 18.10% / 9.3%; k=4: 15.25% / 16.7%; k=5: 9.92% / 22.1%; k=6: 4.74% / 21.1%; k=7: 1.64% / 14.4%; k=8: 0.37% / 6.3%; k=9: 0.05% / 1.8%; k=10: 0.01% / 0.6%; k=11: 0.00% / 0.1%; k=12: 0.00% / 0.3%; k=13: 0.00% / 0.4%; k=14: 0.00% / 0.2%;
+    zips 773916, attempts 14983625, mean 19.4, longest bin k=14 (1 zips)
+  [jump stats] finds 31147521, plain steps 35768433 (1.15 per find), jump tests 17725895, jumps taken 6218390 (35.1% of tests), finds ending after a jump 129401
+TILE32 pk 1df j sk ov    16   219.660 ms   219.660 ms   298.045 ms       55.2 skipped
+== photo16_deer / TILE32 pk 1df j
+  [link stats] zips 664292, links onto a root 10540, re-links 10705887, lost races 117477, already linked 41828; pixels whose parent changed 5326862 (minimum links); links per needed change 2.01
+  [zip length] link attempts per zip, bins [2^k - 1, 2^(k+1) - 1): share of zips / share of attempts
+    k=0: 1.38% / 0.0%; k=1: 24.31% / 2.2%; k=2: 22.50% / 5.9%; k=3: 21.95% / 13.4%; k=4: 16.83% / 21.5%; k=5: 8.68% / 22.5%; k=6: 3.11% / 16.1%; k=7: 0.92% / 9.6%; k=8: 0.24% / 5.0%; k=9: 0.07% / 3.0%; k=10: 0.01% / 0.7%; k=11: 0.00% / 0.0%;
+    zips 664292, attempts 10875732, mean 16.4, longest bin k=11 (2 zips)
+  [jump stats] finds 22857835, plain steps 29294702 (1.28 per find), jump tests 26091350, jumps taken 13950835 (53.5% of tests), finds ending after a jump 72115
+  [link stats] zips 664292, links onto a root 10540, re-links 10701151, lost races 117548, already linked 41232; pixels whose parent changed 5326862 (minimum links); links per needed change 2.01
+  [zip length] link attempts per zip, bins [2^k - 1, 2^(k+1) - 1): share of zips / share of attempts
+    k=0: 1.34% / 0.0%; k=1: 24.28% / 2.2%; k=2: 22.54% / 5.9%; k=3: 21.90% / 13.4%; k=4: 16.88% / 21.6%; k=5: 8.68% / 22.5%; k=6: 3.15% / 16.3%; k=7: 0.92% / 9.6%; k=8: 0.24% / 5.0%; k=9: 0.06% / 2.6%; k=10: 0.01% / 0.8%; k=11: 0.00% / 0.1%;
+    zips 664292, attempts 10870471, mean 16.4, longest bin k=11 (4 zips)
+  [jump stats] finds 22848434, plain steps 29282459 (1.28 per find), jump tests 26076174, jumps taken 13947912 (53.5% of tests), finds ending after a jump 72289
+TILE32 pk 1df j         16   158.575 ms   158.575 ms   224.571 ms       67.3 skipped
+== photo16_deer / TILE32 pk 1df j sk ov
+  [link stats] zips 685164, links onto a root 10540, re-links 10146751, lost races 309778, already linked 51248; pixels whose parent changed 5326862 (minimum links); links per needed change 1.91
+  [zip length] link attempts per zip, bins [2^k - 1, 2^(k+1) - 1): share of zips / share of attempts
+    k=0: 0.58% / 0.0%; k=1: 23.30% / 2.3%; k=2: 19.73% / 5.5%; k=3: 21.51% / 14.3%; k=4: 21.67% / 29.9%; k=5: 10.29% / 27.9%; k=6: 2.35% / 12.6%; k=7: 0.46% / 5.1%; k=8: 0.09% / 2.0%; k=9: 0.01% / 0.5%; k=10: 0.00% / 0.1%; k=11: 0.00% / 0.0%;
+    zips 685164, attempts 10518317, mean 15.4, longest bin k=11 (1 zips)
+  [jump stats] finds 21973608, plain steps 35617377 (1.62 per find), jump tests 31310887, jumps taken 13704418 (43.8% of tests), finds ending after a jump 97557
+  [link stats] zips 685164, links onto a root 10540, re-links 10153077, lost races 309553, already linked 51035; pixels whose parent changed 5326862 (minimum links); links per needed change 1.91
+  [zip length] link attempts per zip, bins [2^k - 1, 2^(k+1) - 1): share of zips / share of attempts
+    k=0: 0.58% / 0.0%; k=1: 23.33% / 2.3%; k=2: 19.76% / 5.5%; k=3: 21.36% / 14.2%; k=4: 21.78% / 30.0%; k=5: 10.28% / 27.8%; k=6: 2.33% / 12.5%; k=7: 0.46% / 5.0%; k=8: 0.10% / 2.1%; k=9: 0.01% / 0.6%; k=10: 0.00% / 0.1%; k=11: 0.00% / 0.1%;
+    zips 685164, attempts 10524205, mean 15.4, longest bin k=11 (3 zips)
+  [jump stats] finds 21986035, plain steps 35411384 (1.61 per find), jump tests 31110905, jumps taken 13702241 (44.0% of tests), finds ending after a jump 97317
+TILE32 pk 1df j sk ov    16   148.246 ms   148.246 ms   218.195 ms       72.0 skipped
+== photo16_big_building / TILE32 pk 1df j
+  [link stats] zips 2437204, links onto a root 38419, re-links 51119372, lost races 382392, already linked 86734; pixels whose parent changed 24509333 (minimum links); links per needed change 2.09
+  [zip length] link attempts per zip, bins [2^k - 1, 2^(k+1) - 1): share of zips / share of attempts
+    k=0: 0.94% / 0.0%; k=1: 28.40% / 2.1%; k=2: 20.79% / 4.2%; k=3: 18.02% / 8.5%; k=4: 15.03% / 15.1%; k=5: 9.92% / 20.2%; k=6: 4.62% / 18.7%; k=7: 1.60% / 12.9%; k=8: 0.47% / 7.5%; k=9: 0.16% / 5.2%; k=10: 0.05% / 3.6%; k=11: 0.02% / 1.9%; k=12: 0.00% / 0.1%;
+    zips 2437204, attempts 51626917, mean 21.2, longest bin k=12 (17 zips)
+  [jump stats] finds 107495544, plain steps 139378845 (1.30 per find), jump tests 88621698, jumps taken 27379930 (30.9% of tests), finds ending after a jump 344880
+  [link stats] zips 2437204, links onto a root 38419, re-links 51166261, lost races 383199, already linked 86544; pixels whose parent changed 24509333 (minimum links); links per needed change 2.09
+  [zip length] link attempts per zip, bins [2^k - 1, 2^(k+1) - 1): share of zips / share of attempts
+    k=0: 0.93% / 0.0%; k=1: 28.37% / 2.1%; k=2: 20.80% / 4.2%; k=3: 18.04% / 8.5%; k=4: 15.00% / 15.0%; k=5: 9.95% / 20.2%; k=6: 4.61% / 18.7%; k=7: 1.59% / 12.8%; k=8: 0.48% / 7.7%; k=9: 0.15% / 5.0%; k=10: 0.06% / 3.7%; k=11: 0.01% / 1.8%; k=12: 0.00% / 0.2%;
+    zips 2437204, attempts 51674423, mean 21.2, longest bin k=12 (21 zips)
+  [jump stats] finds 107590129, plain steps 138920473 (1.29 per find), jump tests 88225532, jumps taken 27350226 (31.0% of tests), finds ending after a jump 344632
+TILE32 pk 1df j         16   668.398 ms   668.398 ms   905.136 ms       58.4 skipped
+== photo16_big_building / TILE32 pk 1df j sk ov
+  [link stats] zips 2513648, links onto a root 38419, re-links 46349235, lost races 722699, already linked 107371; pixels whose parent changed 24509333 (minimum links); links per needed change 1.89
+  [zip length] link attempts per zip, bins [2^k - 1, 2^(k+1) - 1): share of zips / share of attempts
+    k=0: 1.51% / 0.0%; k=1: 28.64% / 2.4%; k=2: 19.85% / 4.5%; k=3: 16.98% / 9.0%; k=4: 15.31% / 17.4%; k=5: 11.02% / 25.3%; k=6: 4.98% / 22.6%; k=7: 1.41% / 12.6%; k=8: 0.27% / 4.7%; k=9: 0.03% / 1.1%; k=10: 0.00% / 0.2%; k=11: 0.00% / 0.0%;
+    zips 2513648, attempts 47217724, mean 18.8, longest bin k=11 (6 zips)
+  [jump stats] finds 98448465, plain steps 193912280 (1.97 per find), jump tests 142931869, jumps taken 29060270 (20.3% of tests), finds ending after a jump 399912
+  [link stats] zips 2513648, links onto a root 38419, re-links 46334187, lost races 722638, already linked 107226; pixels whose parent changed 24509333 (minimum links); links per needed change 1.89
+  [zip length] link attempts per zip, bins [2^k - 1, 2^(k+1) - 1): share of zips / share of attempts
+    k=0: 1.53% / 0.0%; k=1: 28.67% / 2.4%; k=2: 19.85% / 4.5%; k=3: 16.96% / 9.0%; k=4: 15.27% / 17.4%; k=5: 11.05% / 25.4%; k=6: 4.96% / 22.6%; k=7: 1.42% / 12.7%; k=8: 0.27% / 4.7%; k=9: 0.03% / 1.1%; k=10: 0.00% / 0.2%; k=11: 0.00% / 0.0%;
+    zips 2513648, attempts 47202470, mean 18.8, longest bin k=11 (6 zips)
+  [jump stats] finds 98418308, plain steps 193486707 (1.97 per find), jump tests 142569363, jumps taken 29084469 (20.4% of tests), finds ending after a jump 400092
+TILE32 pk 1df j sk ov    16   624.767 ms   624.767 ms   861.185 ms       62.5 skipped
+== photo16_cathedral / TILE32 pk 1df j
+  [link stats] zips 372496, links onto a root 5921, re-links 7237455, lost races 63993, already linked 22164; pixels whose parent changed 3504062 (minimum links); links per needed change 2.07
+  [zip length] link attempts per zip, bins [2^k - 1, 2^(k+1) - 1): share of zips / share of attempts
+    k=0: 0.89% / 0.0%; k=1: 30.43% / 2.3%; k=2: 21.02% / 4.6%; k=3: 17.46% / 8.8%; k=4: 14.02% / 15.1%; k=5: 9.23% / 20.2%; k=6: 4.58% / 20.1%; k=7: 1.72% / 15.1%; k=8: 0.53% / 9.1%; k=9: 0.11% / 3.5%; k=10: 0.01% / 0.7%; k=11: 0.00% / 0.2%; k=12: 0.00% / 0.1%;
+    zips 372496, attempts 7329533, mean 19.7, longest bin k=12 (1 zips)
+  [jump stats] finds 15283895, plain steps 18013400 (1.18 per find), jump tests 11195411, jumps taken 4028385 (36.0% of tests), finds ending after a jump 54882
+  [link stats] zips 372496, links onto a root 5921, re-links 7231645, lost races 64542, already linked 22735; pixels whose parent changed 3504062 (minimum links); links per needed change 2.07
+  [zip length] link attempts per zip, bins [2^k - 1, 2^(k+1) - 1): share of zips / share of attempts
+    k=0: 0.77% / 0.0%; k=1: 30.48% / 2.3%; k=2: 21.06% / 4.6%; k=3: 17.47% / 8.8%; k=4: 14.04% / 15.1%; k=5: 9.25% / 20.3%; k=6: 4.57% / 20.0%; k=7: 1.72% / 15.1%; k=8: 0.53% / 9.1%; k=9: 0.10% / 3.5%; k=10: 0.01% / 0.9%; k=11: 0.00% / 0.2%; k=12: 0.00% / 0.1%;
+    zips 372496, attempts 7324843, mean 19.7, longest bin k=12 (1 zips)
+  [jump stats] finds 15272824, plain steps 18057976 (1.18 per find), jump tests 11223334, jumps taken 4025787 (35.9% of tests), finds ending after a jump 54848
+TILE32 pk 1df j         16    99.057 ms    99.057 ms   136.513 ms       60.7 skipped
+== photo16_cathedral / TILE32 pk 1df j sk ov
+  [link stats] zips 384183, links onto a root 5921, re-links 7114758, lost races 126941, already linked 28932; pixels whose parent changed 3504062 (minimum links); links per needed change 2.03
+  [zip length] link attempts per zip, bins [2^k - 1, 2^(k+1) - 1): share of zips / share of attempts
+    k=0: 0.84% / 0.0%; k=1: 30.81% / 2.5%; k=2: 20.83% / 4.7%; k=3: 17.09% / 9.0%; k=4: 14.06% / 15.8%; k=5: 9.62% / 21.9%; k=6: 4.51% / 20.5%; k=7: 1.73% / 15.7%; k=8: 0.44% / 7.6%; k=9: 0.06% / 2.0%; k=10: 0.01% / 0.4%; k=11: 0.00% / 0.0%;
+    zips 384183, attempts 7276552, mean 18.9, longest bin k=11 (1 zips)
+  [jump stats] finds 15124823, plain steps 19235238 (1.27 per find), jump tests 11992825, jumps taken 3866339 (32.2% of tests), finds ending after a jump 63886
+  [link stats] zips 384183, links onto a root 5921, re-links 7119385, lost races 128345, already linked 29413; pixels whose parent changed 3504062 (minimum links); links per needed change 2.03
+  [zip length] link attempts per zip, bins [2^k - 1, 2^(k+1) - 1): share of zips / share of attempts
+    k=0: 0.75% / 0.0%; k=1: 30.85% / 2.5%; k=2: 20.88% / 4.7%; k=3: 17.03% / 8.9%; k=4: 14.09% / 15.8%; k=5: 9.66% / 22.0%; k=6: 4.51% / 20.4%; k=7: 1.73% / 15.6%; k=8: 0.43% / 7.6%; k=9: 0.06% / 2.1%; k=10: 0.00% / 0.3%;
+    zips 384183, attempts 7283064, mean 19.0, longest bin k=10 (19 zips)
+  [jump stats] finds 15135481, plain steps 19270049 (1.27 per find), jump tests 12018129, jumps taken 3862491 (32.1% of tests), finds ending after a jump 64160
+TILE32 pk 1df j sk ov    16    98.263 ms    98.263 ms   137.573 ms       61.2 skipped

@@ -1,0 +1,4 @@
+label: Desktop-RTX5060
+date: 2026-11-10T16:24:28Z
+bench: cuda/build/maxtree_bench.exe, reps 10
+rows: 231, rows with mismatches: 0

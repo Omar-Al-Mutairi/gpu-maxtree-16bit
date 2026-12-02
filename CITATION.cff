@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below and the base paper by Blin et al."
+title: "Closing the 16-Bit Gap in GPU Max-Tree Construction: Packed Records, Jump Pointers and a Min-Pooling Skeleton"
+authors:
+  - family-names: Almutairi
+    given-names: Omar Salman
+    affiliation: King Fahd University of Petroleum and Minerals (KFUPM)
+date-released: 2026-12-02
+license: GPL-3.0-only
+repository-code: "https://github.com/Omar-Al-Mutairi/gpu-maxtree-16bit"
+references:
+  - type: article
+    title: "Max-Tree Computation on GPUs"
+    authors:
+      - family-names: Blin
+        given-names: Nicolas
+      - family-names: Carlinet
+        given-names: Edwin
+      - family-names: Lemaitre
+        given-names: Florian
+      - family-names: Lacassagne
+        given-names: Lionel
+      - family-names: Géraud
+        given-names: Thierry
+    journal: "IEEE Transactions on Parallel and Distributed Systems"
+    volume: 33
+    issue: 12
+    start: 3520
+    end: 3531
+    year: 2022
+    doi: 10.1109/TPDS.2022.3158488

@@ -1,0 +1,10 @@
+device            NVIDIA RTX A5000 (CC 8.6), 64 SMs
+driver / runtime  12080 / 12010
+global memory     25.29 GB, bus 384 bit, L2 6144 KB
+clocks            SM 1695 MHz, memory 8001 MHz
+shared memory     100 KB/SM, 48 KB/block default, 99 KB/block opt-in
+threads           1536/SM, 1024/block, 16 blocks/SM, regs 65536/SM
+unified addressing 1, can map host memory 1, pageable access 0
+host pointer usable for registered memory 1 (0: the halo variant needs a pinned copy)
+cudaMallocPitch   1000 B row -> 1024 B pitch
+cluster launch    NOT supported
