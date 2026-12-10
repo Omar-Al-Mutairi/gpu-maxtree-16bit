@@ -75,8 +75,10 @@ A5000, A6000 and A100), with every output compared bit for bit against a CPU ref
 2.49--3.56\x\ faster than the authors' 16-bit kernel and 2.25--3.35\x\ faster than their best 16-bit variant on each
 image, and faster on every image of every GPU. It reduces the cost of 16 bits over the authors' 8-bit kernel from
 6.7--8.8\x\ to 1.9--3.4\x. Its throughput is about 1.1~GPix/s on five of the six GPUs, from 30 to 108 streaming
-multiprocessors, which confirms that the remaining cost is latency, not bandwidth. We also report twelve exact ideas
-that did not pay off and the reason for each.
+multiprocessors, which confirms that the remaining cost is latency, not bandwidth. On 41 further images from six
+families (astronomy, elevation, microscopy, medical, satellite and synthetic), it is faster than the authors' kernel on
+every real image on four cluster GPUs, and its gain follows the shape of the max-tree, not the type of image. We also
+report twelve exact ideas that did not pay off and the reason for each.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -119,6 +121,9 @@ zips of thousands of link attempts that bounded the border kernel.
 \item An \textbf{evaluation on six GPUs} with the original paper's protocol and chart types, bit-exact on every run,
 including the finding that the method's throughput is nearly independent of GPU width and an explained anomaly on
 the largest GPU (Section~\ref{sec:results}).
+\item A \textbf{generality study} on 41 more images from six families, with exact max-tree descriptors for all 62
+images, which shows that the gain depends on the tree's shape (levels, depth, branching, tile-crossing nodes) rather
+than on the image's context, and locates the method's limit (Section~\ref{sec:generality}).
 \item \textbf{Twelve negative results}, each implemented exactly and measured, with the common lesson that the GPU
 pays for waiting, not for work; and a CPU design study that bounds what the merge can still gain.
 \end{itemize}
@@ -409,7 +414,13 @@ and GCC 11.4 (A100: CUDA 12.8). Clocks as reported by the driver.}
 \emph{Images.} We use 21 native 16-bit images, 244~MPix in total (Table~\ref{tab:data}): CT and MRI volumes, used as a
 middle slice and as an $8\times8$ mosaic of 64 slices; two Sentinel-2 L2A near-infrared bands with large flat areas; and
 15 photographs from a public 16-bit test set that use most of the 65,536 levels. The repository gives the source URL of
-every image and a script that rebuilds the exact files, which we verified by size and distinct-level count.
+every image and a script that rebuilds the exact files, which we verified by size and distinct-level count. A
+second set of 41 images, used only for the generality study of Section~\ref{sec:generality}, adds astronomy (five
+Digitized Sky Survey plates~\cite{dss}), elevation (five Copernicus DEM tiles~\cite{copdem}, quantized to 0.1~m),
+microscopy (Cell Tracking Challenge~\cite{ctc} and BBBC039~\cite{bbbc039}), eight more CT and MRI images from four 3D
+Slicer volumes~\cite{slicer}, six more Sentinel-2 scenes~\cite{sentinel}, and eleven synthetic images that vary one
+property at a time (smoothness, number of levels, and extremes: white noise, a single-chain ramp, flat plateaus, a star
+field).
 
 \begin{table}[!t]
 \caption{Benchmark Images (All Native 16-Bit)}
@@ -582,6 +593,73 @@ build). The A100 keeps zips of 16,383--32,766 attempts that the skeleton removes
 \label{fig:zips}
 \end{figure}
 
+\subsection{Generality Across Image Families and Tree Shapes}\label{sec:generality}
+The 21 images above come from three families. To test that the method is not tied to them, we ran the protocol on the
+41 images of the second set on four cluster GPUs (RTX~A5000, A6000, RTX~3090, A100; 2,255 rows including a
+control run on a second A6000 node, 0 mismatches, self-test 0 failures on every node) and computed exact max-tree descriptors for all 62 images on the CPU: nodes per
+pixel, depth, leaf share, the share of pixels in nodes that cross a $32\times32$ tile edge, and flat area. The new
+images widen every descriptor's range (nodes per pixel from 0.07--0.55 to 0.0002--0.60; tile-crossing share from
+0.47--0.93 to 0.40--1.00).
+
+\begin{table}[!t]
+\caption{Generality Set: Speed-Up Over the Authors' 16-Bit Base, Geometric Mean (Worst Image)}
+\label{tab:general}
+\centering
+\tabstyle{2}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{\,}lrrrr@{\,}}
+\toprule
+\head \textbf{Family (new images)} & \textbf{A5000} & \textbf{A6000} & \textbf{RTX 3090} & \textbf{A100}\\
+\midrule
+Medical (8) & 2.02 (1.53) & 1.94 (1.69) & 2.03 (1.56) & 1.76 (1.44)\\
+Satellite (6) & 2.44 (2.30) & 2.20 (1.98) & 2.24 (2.17) & 1.86 (1.68)\\
+Astronomy (5) & 2.92 (2.39) & 2.67 (2.19) & 2.86 (2.39) & 2.26 (1.50)\\
+Elevation (5) & 2.19 (1.53) & 1.86 (1.27) & 1.92 (1.14) & 1.79 (1.26)\\
+Microscopy (6) & 1.88 (1.67) & 1.76 (1.64) & 1.86 (1.71) & 1.63 (1.33)\\
+\textbf{All real (30)} & \textbf{2.23 (1.53)} & \textbf{2.04 (1.27)} & \textbf{2.13 (1.14)} & \textbf{1.83 (1.26)}\\
+Synthetic (11) & 2.78 (0.85) & 2.51 (0.65) & 2.70 (0.89) & 2.01 (0.56)\\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{\columnwidth}{\scriptsize Against the authors' best 16-bit variant the 30 real images give 2.14, 2.00, 2.01 and
+1.73\x\ (worst 1.53, 1.27, 1.14, 1.22). A first A6000 run, on a node whose host-to-device copy reaches only 5.6~GB/s
+(12.1~GB/s on the node above), gave 1.46\x\ (worst 1.07) on the real images.}
+\end{table}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{fig_generality}
+\caption{Generality on the RTX~A5000 (62 images: the 21 of Table~\ref{tab:data} and 41 new; kernel time incl. input copy,
+10 runs). (a)~Speed-up per family. (b,c)~Speed-up against two exact max-tree descriptors: it grows with the number of
+nodes and falls as more of the image lies in nodes that cross tile edges. (d)~Synthetic sweeps that change one property:
+smoother images gain less, and more levels gain more.}
+\label{fig:generality}
+\end{figure*}
+
+\emph{The method is faster on every real image of every family.} Table~\ref{tab:general} gives the results by family:
+all 30 real new images are faster than the authors' Base on all four GPUs (1.14--3.6\x), with astronomy, the original
+application of the max-tree~\cite{berger2007}, among the largest gains. The node matters as well as the GPU: on a second
+A6000 node with a 5.6~GB/s host-to-device copy, which is inside the timed window, the same images gain only 1.46\x\
+(still faster on every real image), the effect already seen on the A4500 node.
+
+\emph{The gain follows the tree, not the context.} Across the 62 images the speed-up grows with the number of distinct
+levels (Spearman $\rho=+0.55$), the mean node depth ($+0.49$) and the nodes per pixel ($+0.44$), and falls with the share
+of pixels in tile-crossing nodes ($-0.44$); the signs are the same on every GPU, and images of different families with
+similar trees have similar speed-ups (Fig.~\ref{fig:generality}b,c). The synthetic sweeps isolate the two causes
+(Fig.~\ref{fig:generality}d): from rough to smooth noise (spectral slope 0.5 to 2) the gain falls from 8.95\x\ to
+1.21\x, and the same image at 8, 10, 12 and 16 bits gains 1.91, 2.30, 2.39 and 4.89\x. The method gains most where the
+16-bit penalty is largest: many levels and branchy, deep trees.
+
+\emph{Where it loses.} The only losses are synthetic. A diagonal ramp, whose whole tree is one chain, runs at
+0.56--0.89\x: its tree work takes 1.4~ms, so both codes are bound by the 33.5~MB input transfer, and our border merge and
+flatten start only after the last copied band. On the slow-copy A6000 node three more synthetic images lose by 4--7\%
+for the same reason; on the control node they do not. Very smooth images whose few long chains cross every tile (the smoothest noise, the Himalaya DEM)
+gain only 1.1--1.5\x\ and are border-bound, the limit of the tiles-then-merge design discussed below. Per step, the
+skeleton and the overlap help on every family, while the jump pointers help only where in-tile chains are long
+(photographs, satellite, rough synthetic images) and cost 1--5\% on the medical, microscopy, astronomy and elevation
+images.
+
 \subsection{What Did Not Work, and Why}
 Table~\ref{tab:neg} lists twelve ideas that were implemented exactly and measured on all images but did not pay off.
 They share one lesson. Every idea that helped reduced the number of dependent loads or the time a group of threads
@@ -635,7 +713,8 @@ Design~B's coarse level.
 \emph{Threats to validity.} Each GPU was measured in one protocol run of 10 repetitions on shared nodes; toolchains
 differ (Windows and CUDA 13.1 on the desktop, Linux and CUDA 12.1--12.8 on the cluster); all tuning (tile size,
 threads per column, band size) was done on the RTX~5060, which favours it; and the kernel window includes the input copy,
-which penalizes the node with a slow PCIe path. The images differ from the original paper's, so the 27--34\x\ penalty
+which penalizes the node with a slow PCIe path (two of the nodes used have such a path). The RTX~5060 and the
+A4500 have not yet run the 41-image generality set. The images differ from the original paper's, so the 27--34\x\ penalty
 in~\cite{blin2022} is context, not a like-for-like comparison; our check of the authors' 8-bit kernels against their
 published numbers (Section~\ref{sec:method}) supports the soundness of the baseline build.
 
@@ -651,14 +730,16 @@ exact changes to the authors' algorithm, two of them new (jump pointers in the r
 skeleton), make it 2.49--3.56\x\ faster than the authors' 16-bit kernel and 2.25--3.35\x\ faster than their best
 variant on six GPUs, faster on every image, with identical output; the cost of 16 bits over the authors' 8-bit kernel
 falls from 6.7--8.8\x\ to 1.9--3.4\x. The method's throughput is about 1.1~GPix/s from a 30-SM consumer GPU to a
-108-SM server GPU, which shows that further gains must come from fewer dependent steps, not from wider hardware. The
+108-SM server GPU, which shows that further gains must come from fewer dependent steps, not from wider hardware. On
+41 more images from six families it is faster on every real image, and its gain is set by the shape of the max-tree:
+largest for many levels and deep, branchy trees, smallest for smooth images whose chains cross every tile. The
 negative results and the design study point to the next questions: limiting concurrency on very wide GPUs, choosing
 per image between the tile-and-merge and coarse-to-fine designs on server GPUs, and finding the main chain of an image
 before merging.
 
 \section*{Code and Data Availability}
 Source code (CUDA, Windows and Linux builds, SLURM scripts), the benchmark driver with its self-test, raw per-run CSV
-files for all six GPUs, the figure scripts, and download and preparation scripts for all 21 images are available at
+files for all six GPUs, the figure scripts, download and preparation scripts for all 62 images, and the max-tree descriptor script are available at
 \url{https://github.com/Omar-Al-Mutairi/gpu-maxtree-16bit}. The authors' original kernels are included under their
 GPL-3.0 license.
 
@@ -815,6 +896,22 @@ segmentation algorithms,'' arXiv:1902.09063, 2019.
 
 \bibitem{slicer}
 3D Slicer sample data (CTLiver, MRHead). [Online]. Available: \url{https://github.com/Slicer/SlicerTestingData}
+
+\bibitem{dss}
+Space Telescope Science Institute, ``The Digitized Sky Survey (DSS2),'' 2026. [Online]. Available:
+\url{https://archive.stsci.edu/cgi-bin/dss_form}
+
+\bibitem{copdem}
+European Space Agency and Airbus, ``Copernicus DEM GLO-30,'' 2026. [Online]. Available:
+\url{https://registry.opendata.aws/copernicus-dem/}
+
+\bibitem{ctc}
+M.~Ma\v{s}ka \emph{et al.}, ``The Cell Tracking Challenge: 10 years of objective benchmarking,'' \emph{Nature Methods},
+vol.~20, pp.~1010--1020, 2023.
+
+\bibitem{bbbc039}
+J.~C. Caicedo \emph{et al.}, ``Evaluation of deep learning strategies for nucleus segmentation in fluorescence images,''
+\emph{Cytometry Part A}, vol.~95, no.~9, pp.~952--965, 2019.
 
 \bibitem{sentinel}
 Copernicus Sentinel-2 Level-2A data (2026), tiles 32TLS and 39RUJ, band B8A. Contains modified Copernicus Sentinel

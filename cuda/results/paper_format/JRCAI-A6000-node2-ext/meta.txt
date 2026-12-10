@@ -1,0 +1,5 @@
+label: JRCAI-A6000-node2-ext
+date: 2026-12-10T14:12:56Z
+bench: cuda/build/job-50984/maxtree_bench, reps 10
+images: cuda/data/real_ext (41 files)
+rows: 451, rows with mismatches: 0

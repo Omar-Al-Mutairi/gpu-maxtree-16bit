@@ -1,0 +1,2 @@
+name, compute_cap, driver_version, memory.total [MiB], clocks.max.sm [MHz], clocks.max.memory [MHz], clocks.current.sm [MHz], pstate, temperature.gpu
+NVIDIA RTX A6000, 8.6, 550.144.03, 49140 MiB, 2100 MHz, 8001 MHz, 0 MHz, P8, 53

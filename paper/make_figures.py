@@ -135,3 +135,55 @@ ax.legend(loc="upper right")
 fig.savefig(os.path.join(OUT, "fig_zips.pdf"))
 plt.close(fig)
 print("figures written to", OUT)
+
+
+# ------------------------------------------------------------- generality set (instructor feedback, 2026-12-10)
+# Input: cuda/results/generality/per_image.csv (cuda/tools/generality_report.py: speed-ups of the 21 original and 41
+# new images on every GPU, joined with the tree descriptors of cuda/tools/tree_descriptors.py).
+G = pd.read_csv(os.path.join(ROOT, "cuda/results/generality/per_image.csv"))
+REF = "JRCAI-A5000"  # ran all 62 images
+g = G[G.gpu == REF]
+FAM = ["photo", "medical", "satellite", "astronomy", "elevation", "microscopy", "synthetic"]
+FCOL = {"photo": BLUE, "medical": ORANGE, "satellite": AQUA, "astronomy": "#7a5cc2", "elevation": "#8a6a3b",
+        "microscopy": "#d1559c", "synthetic": GREY}
+print("== generality set on the", REF, ":", len(g), "images; real new images faster than Base on every GPU:",
+      bool((G[(G.subset == "new") & (G.family != "synthetic")].vs_base > 1).all()))
+fig, ax = plt.subplots(1, 4, figsize=(7.16, 1.85), gridspec_kw=dict(width_ratios=[1.5, 1, 1, 1]))
+ticks = [0.5, 1, 2, 4, 8, 16]
+for a in ax:
+    a.set_yscale("log")
+    a.set_yticks(ticks)
+    a.set_yticklabels([f"{t:g}" for t in ticks])
+    a.axhline(1, color=INK2, lw=0.6, ls="--")
+    a.grid(axis="y", color=GRID, lw=0.5)
+rng = np.random.default_rng(0)
+for i, f in enumerate(FAM):
+    s = g[g.family == f]
+    ax[0].scatter(i + rng.uniform(-0.18, 0.18, len(s)), s.vs_base, s=7, color=FCOL[f], lw=0, alpha=0.85)
+    ax[0].hlines(gm(s.vs_base), i - 0.32, i + 0.32, color=INK, lw=1.1)
+ax[0].set_xticks(range(len(FAM)))
+ax[0].set_xticklabels([f"{f[:5]}.\n{(g.family == f).sum()}" if len(f) > 6 else f"{f}\n{(g.family == f).sum()}"
+                       for f in FAM], fontsize=6.3)
+ax[0].set_ylabel("Speed-up over authors' Base")
+ax[0].set_title("(a) By family (bar: geomean)", fontsize=7.5)
+for a, c, lab in [(ax[1], "nodes_per_px", "Max-tree nodes per pixel"),
+                  (ax[2], "span_share", "Pixels in tile-crossing nodes")]:
+    for f in FAM:
+        s = g[g.family == f]
+        a.scatter(s[c], s.vs_base, s=7, color=FCOL[f], lw=0, alpha=0.85, label=f)
+    rho = g[c].rank().corr(g.vs_base.rank())
+    a.set_xlabel(lab)
+    a.set_title(f"({'b' if a is ax[1] else 'c'}) Spearman $\\rho$ = {rho:+.2f}", fontsize=7.5)
+sw = g.set_index(g.image.str.replace(".pgm", "", regex=False)).vs_base
+ax[3].plot([0.5, 1, 1.5, 2], [sw[f"syn_spectral_b{v:02d}"] for v in (5, 10, 15, 20)], "o-", color=BLUE, ms=3, lw=1,
+           label="smoothness (slope 0.5-2)")
+ax[3].plot([0.5, 1, 1.5, 2], [sw["syn_spectral_b10_q8"], sw["syn_spectral_b10_q10"], sw["syn_spectral_b10_q12"],
+                              sw["syn_spectral_b10"]], "s-", color=ORANGE, ms=3, lw=1, label="levels (8/10/12/16 bit)")
+ax[3].set_xticks([0.5, 1, 1.5, 2])
+ax[3].set_xticklabels(["0.5\n8b", "1\n10b", "1.5\n12b", "2\n16b"], fontsize=6.3)
+ax[3].set_title("(d) Synthetic sweeps", fontsize=7.5)
+ax[3].legend(loc="upper right", fontsize=5.8, handlelength=1.5)
+ax[1].legend(loc="upper left", fontsize=5.5, ncol=2, handletextpad=0.1, columnspacing=0.4, markerscale=1.3)
+fig.tight_layout(w_pad=0.6)
+fig.savefig(os.path.join(OUT, "fig_generality.pdf"))
+plt.close(fig)

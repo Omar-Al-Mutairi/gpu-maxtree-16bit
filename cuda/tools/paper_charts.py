@@ -72,6 +72,8 @@ def load_runs():
     frames = []
     for path in sorted(glob.glob(os.path.join(IN, "*", "raw.csv"))):
         hw = os.path.basename(os.path.dirname(path))
+        if "-ext" in hw:  # generality set (other images): cuda/tools/generality_report.py
+            continue
         d = pd.read_csv(path)
         d["hardware"] = hw
         frames.append(d)

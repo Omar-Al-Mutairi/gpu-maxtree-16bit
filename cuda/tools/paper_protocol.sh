@@ -2,6 +2,7 @@
 # The paper's benchmark protocol (Blin et al. 2022, Sec. 6) on one machine, in a format the chart script reads.
 #
 #   bash cuda/tools/paper_protocol.sh LABEL [BENCH_EXE] [REPS]
+#   IMGDIR=cuda/data/real_ext bash cuda/tools/paper_protocol.sh LABEL-ext ...   (other image folder; default cuda/data/real)
 #     LABEL      short hardware name, e.g. "Desktop-RTX5060" or "JRCAI-A100" (used as folder name and chart label)
 #     BENCH_EXE  path to maxtree_bench (default: cuda/build/maxtree_bench.exe; on Linux build it with nvcc as in
 #                cuda/README.md and pass the path)
@@ -19,6 +20,7 @@ cd "$(dirname "$0")/../.."
 LABEL="${1:?usage: paper_protocol.sh LABEL [BENCH_EXE] [REPS]}"
 EXE="${2:-cuda/build/maxtree_bench.exe}"
 REPS="${3:-10}"
+IMGDIR="${IMGDIR:-cuda/data/real}"
 OUT="cuda/results/paper_format/$LABEL"
 mkdir -p "$OUT"
 rm -f "$OUT/raw.csv" "$OUT/run.log"
@@ -28,11 +30,12 @@ rm -f "$OUT/raw.csv" "$OUT/run.log"
   echo "date: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
   echo "git: $(git rev-parse --short HEAD 2>/dev/null) $(git status --porcelain 2>/dev/null | grep -q . && echo '(uncommitted changes)')"
   echo "bench: $EXE, reps $REPS"
+  echo "images: $IMGDIR ($(ls "$IMGDIR"/*.pgm | wc -l) files)"
   echo "host: $(uname -a 2>/dev/null)"
 } > "$OUT/meta.txt"
 V8="CUDA_BASE,CUDA_OPTIM_1D,CUDA_OPTIM_1D+grid"
 V16="CUDA_BASE_HDR,CUDA_HALO_HDR,CUDA_BASE_HDR+grid,TILE32 pk 1df,TILE32 pk 1df j,TILE32 pk 1df j sk,TILE32 pk 1df j sk ov,C2F sq pk"
-for f in cuda/data/real/*.pgm; do
+for f in "$IMGDIR"/*.pgm; do
   echo "== $f" | tee -a "$OUT/run.log"
   "$EXE" "$f" --reps "$REPS" --variant "$V8,$V16" --csv "$OUT/raw.csv" >> "$OUT/run.log" 2>&1
 done

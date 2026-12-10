@@ -1,0 +1,820 @@
+== cuda/data/real_ext/astro_carina_nebula.pgm
+astro_carina_nebula.pgm: 3564x3571 (12.73 MPix), 91 distinct 8-bit levels, 20143 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 4583 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     2.125 ms     2.120 ms     6.746 ms     5988.3 exact
+CUDA_OPTIM_1D            8     1.642 ms     1.618 ms     6.311 ms     7751.0 exact
+CUDA_OPTIM_1D+grid       8     1.403 ms     1.394 ms     6.011 ms     9072.1 exact
+CUDA_BASE_HDR           16    15.748 ms    15.363 ms    20.902 ms      808.2 exact
+CUDA_HALO_HDR           16    27.525 ms    25.281 ms    33.000 ms      462.4 exact
+CUDA_BASE_HDR+grid      16    13.272 ms    12.657 ms    17.668 ms      958.9 exact
+TILE32 pk 1df           16    13.299 ms    12.930 ms    18.867 ms      957.0 exact
+  copy in 2.01 tile rounds 1.54 border rounds 9.56 flatten 0.21 (ms, median)
+TILE32 pk 1df j         16    14.457 ms    13.972 ms    20.036 ms      880.4 exact
+  copy in 2.00 tile rounds 1.63 border rounds 10.68 flatten 0.21 (ms, median)
+TILE32 pk 1df j sk      16    11.019 ms     8.795 ms    16.540 ms     1155.0 exact
+  copy in 2.01 tile rounds 1.64 border rounds 7.18 flatten 0.20 (ms, median)
+TILE32 pk 1df j sk ov    16    10.484 ms     7.695 ms    17.015 ms     1214.0 exact
+  copy in 0.13 tile rounds 2.10 border rounds 8.03 flatten 0.20 (ms, median)
+C2F sq pk               16     7.824 ms     7.818 ms    26.270 ms     1626.7 exact
+  coarse = f >> 7, sort key 28 bits, smooth tiles 0% | copy in 2.00 coarse tree 1.47 fine tiles 0.36 fine borders 0.07 cross sort 1.92 cross zip 1.65 flatten+stitch 0.35 (ms)
+== cuda/data/real_ext/astro_coma_cluster.pgm
+astro_coma_cluster.pgm: 3564x3571 (12.73 MPix), 103 distinct 8-bit levels, 19195 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 4588 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     2.285 ms     2.273 ms     6.841 ms     5569.7 exact
+CUDA_OPTIM_1D            8     1.797 ms     1.739 ms     6.380 ms     7081.9 exact
+CUDA_OPTIM_1D+grid       8     1.327 ms     1.305 ms     5.920 ms     9590.1 exact
+CUDA_BASE_HDR           16     6.116 ms     6.078 ms    11.207 ms     2081.0 exact
+CUDA_HALO_HDR           16    15.314 ms    15.224 ms    20.289 ms      831.0 exact
+CUDA_BASE_HDR+grid      16     5.437 ms     5.315 ms     9.845 ms     2340.9 exact
+TILE32 pk 1df           16     4.376 ms     4.352 ms     9.877 ms     2908.2 exact
+  copy in 2.01 tile rounds 1.22 border rounds 0.97 flatten 0.18 (ms, median)
+TILE32 pk 1df j         16     4.317 ms     4.295 ms     9.873 ms     2948.4 exact
+  copy in 2.00 tile rounds 1.31 border rounds 0.81 flatten 0.19 (ms, median)
+TILE32 pk 1df j sk      16     4.078 ms     4.065 ms     9.574 ms     3120.9 exact
+  copy in 2.01 tile rounds 1.31 border rounds 0.59 flatten 0.17 (ms, median)
+TILE32 pk 1df j sk ov    16     2.813 ms     2.779 ms     9.377 ms     4523.6 exact
+  copy in 0.13 tile rounds 1.92 border rounds 0.59 flatten 0.18 (ms, median)
+C2F sq pk               16     7.185 ms     7.156 ms    25.316 ms     1771.4 exact
+  coarse = f >> 7, sort key 27 bits, smooth tiles 0% | copy in 2.01 coarse tree 1.34 fine tiles 0.51 fine borders 0.10 cross sort 1.67 cross zip 1.25 flatten+stitch 0.31 (ms)
+== cuda/data/real_ext/astro_galactic_center.pgm
+astro_galactic_center.pgm: 3564x3571 (12.73 MPix), 101 distinct 8-bit levels, 22363 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 4742 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     2.269 ms     2.247 ms     6.862 ms     5609.9 exact
+CUDA_OPTIM_1D            8     1.715 ms     1.682 ms     6.297 ms     7420.2 exact
+CUDA_OPTIM_1D+grid       8     1.444 ms     1.415 ms     6.069 ms     8811.6 exact
+CUDA_BASE_HDR           16     7.011 ms     6.948 ms    12.099 ms     1815.2 exact
+CUDA_HALO_HDR           16    15.732 ms    15.592 ms    20.708 ms      809.0 exact
+CUDA_BASE_HDR+grid      16     5.811 ms     5.755 ms    10.217 ms     2190.1 exact
+TILE32 pk 1df           16     5.133 ms     5.019 ms    10.662 ms     2479.3 exact
+  copy in 2.01 tile rounds 1.51 border rounds 1.42 flatten 0.19 (ms, median)
+TILE32 pk 1df j         16     5.019 ms     4.965 ms    10.575 ms     2536.0 exact
+  copy in 2.01 tile rounds 1.61 border rounds 1.21 flatten 0.20 (ms, median)
+TILE32 pk 1df j sk      16     4.535 ms     4.495 ms    10.056 ms     2806.4 exact
+  copy in 2.00 tile rounds 1.61 border rounds 0.74 flatten 0.18 (ms, median)
+TILE32 pk 1df j sk ov    16     3.144 ms     3.109 ms     9.726 ms     4047.6 exact
+  copy in 0.13 tile rounds 2.11 border rounds 0.72 flatten 0.18 (ms, median)
+C2F sq pk               16     7.841 ms     7.821 ms    26.350 ms     1623.2 exact
+  coarse = f >> 7, sort key 28 bits, smooth tiles 0% | copy in 2.00 coarse tree 1.45 fine tiles 0.46 fine borders 0.09 cross sort 1.82 cross zip 1.66 flatten+stitch 0.34 (ms)
+== cuda/data/real_ext/astro_m31_andromeda.pgm
+astro_m31_andromeda.pgm: 3564x3571 (12.73 MPix), 105 distinct 8-bit levels, 22339 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 4301 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     2.128 ms     2.110 ms     6.721 ms     5981.1 exact
+CUDA_OPTIM_1D            8     1.609 ms     1.596 ms     6.209 ms     7911.4 exact
+CUDA_OPTIM_1D+grid       8     1.346 ms     1.317 ms     5.949 ms     9458.7 exact
+CUDA_BASE_HDR           16    10.603 ms    10.285 ms    15.527 ms     1200.3 exact
+CUDA_HALO_HDR           16    19.292 ms    19.141 ms    24.336 ms      659.7 exact
+CUDA_BASE_HDR+grid      16     9.016 ms     8.878 ms    13.400 ms     1411.6 exact
+TILE32 pk 1df           16     8.849 ms     8.665 ms    14.288 ms     1438.2 exact
+  copy in 2.00 tile rounds 1.62 border rounds 5.02 flatten 0.20 (ms, median)
+TILE32 pk 1df j         16     9.734 ms     9.179 ms    15.231 ms     1307.5 exact
+  copy in 2.01 tile rounds 1.72 border rounds 5.80 flatten 0.21 (ms, median)
+TILE32 pk 1df j sk      16     5.212 ms     5.128 ms    10.735 ms     2441.8 exact
+  copy in 2.00 tile rounds 1.72 border rounds 1.29 flatten 0.19 (ms, median)
+TILE32 pk 1df j sk ov    16     3.718 ms     3.615 ms    10.333 ms     3423.4 exact
+  copy in 0.13 tile rounds 2.06 border rounds 1.31 flatten 0.19 (ms, median)
+C2F sq pk               16     8.277 ms     8.268 ms    26.332 ms     1537.6 exact
+  coarse = f >> 7, sort key 28 bits, smooth tiles 0% | copy in 2.00 coarse tree 1.41 fine tiles 0.38 fine borders 0.08 cross sort 1.90 cross zip 2.15 flatten+stitch 0.36 (ms)
+== cuda/data/real_ext/astro_m42_orion.pgm
+astro_m42_orion.pgm: 3564x3571 (12.73 MPix), 81 distinct 8-bit levels, 17700 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 4547 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     2.169 ms     2.152 ms     6.758 ms     5866.8 exact
+CUDA_OPTIM_1D            8     1.679 ms     1.656 ms     6.266 ms     7580.8 exact
+CUDA_OPTIM_1D+grid       8     1.385 ms     1.375 ms     5.997 ms     9189.5 exact
+CUDA_BASE_HDR           16    11.304 ms    11.186 ms    16.358 ms     1125.8 exact
+CUDA_HALO_HDR           16    18.718 ms    18.493 ms    23.664 ms      679.9 exact
+CUDA_BASE_HDR+grid      16     9.299 ms     9.034 ms    13.705 ms     1368.6 exact
+TILE32 pk 1df           16     8.276 ms     8.137 ms    13.774 ms     1537.9 exact
+  copy in 2.01 tile rounds 1.64 border rounds 4.41 flatten 0.20 (ms, median)
+TILE32 pk 1df j         16     8.746 ms     7.971 ms    14.294 ms     1455.2 exact
+  copy in 2.01 tile rounds 1.74 border rounds 4.79 flatten 0.21 (ms, median)
+TILE32 pk 1df j sk      16     5.273 ms     5.071 ms    10.777 ms     2413.4 exact
+  copy in 2.01 tile rounds 1.73 border rounds 1.35 flatten 0.19 (ms, median)
+TILE32 pk 1df j sk ov    16     3.938 ms     3.505 ms    10.476 ms     3231.4 exact
+  copy in 0.13 tile rounds 2.04 border rounds 1.56 flatten 0.19 (ms, median)
+C2F sq pk               16     7.936 ms     7.900 ms    26.537 ms     1603.7 exact
+  coarse = f >> 7, sort key 28 bits, smooth tiles 0% | copy in 2.00 coarse tree 1.51 fine tiles 0.31 fine borders 0.07 cross sort 1.96 cross zip 1.71 flatten+stitch 0.36 (ms)
+== cuda/data/real_ext/cta_cardio_mosaic8x8.pgm
+cta_cardio_mosaic8x8.pgm: 4096x4096 (16.78 MPix), 18 distinct 8-bit levels, 4325 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 4181 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     3.829 ms     3.805 ms     9.650 ms     4381.9 exact
+CUDA_OPTIM_1D            8     2.396 ms     2.360 ms     7.375 ms     7003.2 exact
+CUDA_OPTIM_1D+grid       8     1.190 ms     1.170 ms     6.161 ms    14093.8 exact
+CUDA_BASE_HDR           16     5.960 ms     5.911 ms    11.559 ms     2815.1 exact
+CUDA_HALO_HDR           16    19.749 ms    19.468 ms    25.895 ms      849.5 exact
+CUDA_BASE_HDR+grid      16     6.170 ms     6.101 ms    11.773 ms     2719.1 exact
+TILE32 pk 1df           16     6.433 ms     6.395 ms    12.642 ms     2607.9 exact
+  copy in 3.36 tile rounds 1.69 border rounds 1.14 flatten 0.25 (ms, median)
+TILE32 pk 1df j         16     6.521 ms     6.460 ms    12.718 ms     2572.9 exact
+  copy in 3.36 tile rounds 1.79 border rounds 1.12 flatten 0.25 (ms, median)
+TILE32 pk 1df j sk      16     6.467 ms     6.358 ms    12.668 ms     2594.3 exact
+  copy in 3.36 tile rounds 1.79 border rounds 1.08 flatten 0.23 (ms, median)
+TILE32 pk 1df j sk ov    16     4.145 ms     3.989 ms    11.381 ms     4048.0 exact
+  copy in 0.17 tile rounds 2.66 border rounds 1.08 flatten 0.23 (ms, median)
+C2F sq pk               16    10.016 ms     9.986 ms    28.824 ms     1675.0 exact
+  coarse = f >> 5, sort key 24 bits, smooth tiles 0% | copy in 3.36 coarse tree 1.84 fine tiles 2.12 fine borders 0.31 cross sort 1.34 cross zip 0.73 flatten+stitch 0.31 (ms)
+== cuda/data/real_ext/cta_cardio_slice.pgm
+cta_cardio_slice.pgm: 512x512 (0.26 MPix), 17 distinct 8-bit levels, 2315 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 47 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     0.224 ms     0.222 ms     0.611 ms     1168.9 exact
+CUDA_OPTIM_1D            8     0.637 ms     0.636 ms     1.019 ms      411.2 exact
+CUDA_OPTIM_1D+grid       8     0.305 ms     0.303 ms     0.686 ms      859.1 exact
+CUDA_BASE_HDR           16     1.193 ms     1.160 ms     1.579 ms      219.7 exact
+CUDA_HALO_HDR           16     1.399 ms     1.374 ms     2.129 ms      187.4 exact
+CUDA_BASE_HDR+grid      16     1.354 ms     1.311 ms     1.736 ms      193.6 exact
+TILE32 pk 1df           16     0.578 ms     0.564 ms     1.275 ms      453.2 exact
+  copy in 0.03 tile rounds 0.14 border rounds 0.39 flatten 0.01 (ms, median)
+TILE32 pk 1df j         16     0.528 ms     0.515 ms     1.233 ms      496.6 exact
+  copy in 0.03 tile rounds 0.15 border rounds 0.34 flatten 0.01 (ms, median)
+TILE32 pk 1df j sk      16     0.636 ms     0.586 ms     1.042 ms      412.5 exact
+  copy in 0.03 tile rounds 0.15 border rounds 0.45 flatten 0.01 (ms, median)
+TILE32 pk 1df j sk ov    16     0.602 ms     0.468 ms     1.006 ms      435.2 exact
+  copy in 0.03 tile rounds 0.15 border rounds 0.41 flatten 0.01 (ms, median)
+C2F sq pk               16     0.662 ms     0.655 ms     3.558 ms      396.3 exact
+  coarse = f >> 5, sort key 18 bits, smooth tiles 0% | copy in 0.03 coarse tree 0.26 fine tiles 0.07 fine borders 0.06 cross sort 0.15 cross zip 0.06 flatten+stitch 0.03 (ms)
+== cuda/data/real_ext/ct_chest_mosaic8x8.pgm
+ct_chest_mosaic8x8.pgm: 4096x4096 (16.78 MPix), 18 distinct 8-bit levels, 2945 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 4729 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     3.224 ms     3.205 ms     9.066 ms     5203.7 exact
+CUDA_OPTIM_1D            8     2.366 ms     2.348 ms     8.224 ms     7089.6 exact
+CUDA_OPTIM_1D+grid       8     1.234 ms     1.214 ms     7.096 ms    13591.0 exact
+CUDA_BASE_HDR           16     7.579 ms     7.530 ms    14.071 ms     2213.6 exact
+CUDA_HALO_HDR           16    22.726 ms    21.096 ms    29.223 ms      738.3 exact
+CUDA_BASE_HDR+grid      16     6.601 ms     6.530 ms    12.179 ms     2541.7 exact
+TILE32 pk 1df           16     6.973 ms     6.929 ms    13.207 ms     2405.9 exact
+  copy in 3.36 tile rounds 2.08 border rounds 1.26 flatten 0.27 (ms, median)
+TILE32 pk 1df j         16     7.001 ms     6.953 ms    13.207 ms     2396.6 exact
+  copy in 3.36 tile rounds 2.18 border rounds 1.19 flatten 0.27 (ms, median)
+TILE32 pk 1df j sk      16     7.050 ms     6.994 ms    13.343 ms     2379.8 exact
+  copy in 3.35 tile rounds 2.19 border rounds 1.25 flatten 0.25 (ms, median)
+TILE32 pk 1df j sk ov    16     4.395 ms     4.344 ms    11.640 ms     3817.2 exact
+  copy in 0.17 tile rounds 2.73 border rounds 1.25 flatten 0.25 (ms, median)
+C2F sq pk               16    11.038 ms    11.001 ms    30.481 ms     1519.9 exact
+  coarse = f >> 5, sort key 25 bits, smooth tiles 0% | copy in 3.35 coarse tree 1.59 fine tiles 1.79 fine borders 0.28 cross sort 1.88 cross zip 1.77 flatten+stitch 0.36 (ms)
+== cuda/data/real_ext/ct_chest_slice.pgm
+ct_chest_slice.pgm: 512x512 (0.26 MPix), 11 distinct 8-bit levels, 1817 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 53 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     0.233 ms     0.231 ms     0.622 ms     1125.3 exact
+CUDA_OPTIM_1D            8     0.658 ms     0.657 ms     1.040 ms      398.1 exact
+CUDA_OPTIM_1D+grid       8     0.337 ms     0.336 ms     0.719 ms      776.9 exact
+CUDA_BASE_HDR           16     1.052 ms     1.026 ms     1.439 ms      249.1 exact
+CUDA_HALO_HDR           16     1.265 ms     1.245 ms     2.000 ms      207.2 exact
+CUDA_BASE_HDR+grid      16     1.259 ms     1.225 ms     1.650 ms      208.2 exact
+TILE32 pk 1df           16     0.439 ms     0.420 ms     1.146 ms      597.4 exact
+  copy in 0.03 tile rounds 0.13 border rounds 0.27 flatten 0.01 (ms, median)
+TILE32 pk 1df j         16     0.465 ms     0.428 ms     1.170 ms      564.1 exact
+  copy in 0.03 tile rounds 0.13 border rounds 0.29 flatten 0.01 (ms, median)
+TILE32 pk 1df j sk      16     0.437 ms     0.415 ms     0.845 ms      599.4 exact
+  copy in 0.03 tile rounds 0.13 border rounds 0.27 flatten 0.01 (ms, median)
+TILE32 pk 1df j sk ov    16     0.434 ms     0.423 ms     0.850 ms      604.1 exact
+  copy in 0.03 tile rounds 0.13 border rounds 0.27 flatten 0.01 (ms, median)
+C2F sq pk               16     0.672 ms     0.659 ms     3.587 ms      390.2 exact
+  coarse = f >> 5, sort key 18 bits, smooth tiles 0% | copy in 0.03 coarse tree 0.26 fine tiles 0.06 fine borders 0.05 cross sort 0.16 cross zip 0.08 flatten+stitch 0.03 (ms)
+== cuda/data/real_ext/ct_panoramix_mosaic8x8.pgm
+ct_panoramix_mosaic8x8.pgm: 3528x2568 (9.06 MPix), 12 distinct 8-bit levels, 2594 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 2522 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     1.995 ms     1.971 ms     5.334 ms     4541.9 exact
+CUDA_OPTIM_1D            8     1.708 ms     1.653 ms     5.052 ms     5304.3 exact
+CUDA_OPTIM_1D+grid       8     0.869 ms     0.856 ms     4.225 ms    10421.2 exact
+CUDA_BASE_HDR           16     4.836 ms     4.791 ms     8.500 ms     1873.5 exact
+CUDA_HALO_HDR           16    12.887 ms    12.033 ms    17.074 ms      703.1 exact
+CUDA_BASE_HDR+grid      16     4.286 ms     4.241 ms     7.445 ms     2113.6 exact
+TILE32 pk 1df           16     3.597 ms     3.574 ms     8.479 ms     2518.6 exact
+  copy in 0.90 tile rounds 1.50 border rounds 1.05 flatten 0.15 (ms, median)
+TILE32 pk 1df j         16     3.651 ms     3.578 ms     8.518 ms     2481.6 exact
+  copy in 0.90 tile rounds 1.55 border rounds 1.04 flatten 0.15 (ms, median)
+TILE32 pk 1df j sk      16     3.491 ms     3.456 ms     8.395 ms     2595.4 exact
+  copy in 0.90 tile rounds 1.55 border rounds 0.90 flatten 0.15 (ms, median)
+TILE32 pk 1df j sk ov    16     3.215 ms     3.168 ms     8.316 ms     2818.0 exact
+  copy in 0.12 tile rounds 2.03 border rounds 0.91 flatten 0.15 (ms, median)
+C2F sq pk               16     6.173 ms     6.135 ms    23.891 ms     1467.6 exact
+  coarse = f >> 4, sort key 23 bits, smooth tiles 0% | copy in 1.72 coarse tree 1.08 fine tiles 0.65 fine borders 0.13 cross sort 1.22 cross zip 1.15 flatten+stitch 0.20 (ms)
+== cuda/data/real_ext/ct_panoramix_slice.pgm
+ct_panoramix_slice.pgm: 441x321 (0.14 MPix), 11 distinct 8-bit levels, 1860 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 28 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     0.201 ms     0.198 ms     0.585 ms      705.3 exact
+CUDA_OPTIM_1D            8     0.603 ms     0.601 ms     0.985 ms      234.7 exact
+CUDA_OPTIM_1D+grid       8     0.287 ms     0.286 ms     0.662 ms      493.7 exact
+CUDA_BASE_HDR           16     0.944 ms     0.898 ms     1.327 ms      149.9 exact
+CUDA_HALO_HDR           16     1.155 ms     1.136 ms     1.547 ms      122.6 exact
+CUDA_BASE_HDR+grid      16     1.056 ms     1.035 ms     1.444 ms      134.0 exact
+TILE32 pk 1df           16     0.712 ms     0.616 ms     1.411 ms      198.8 exact
+  copy in 0.03 tile rounds 0.16 border rounds 0.52 flatten 0.01 (ms, median)
+TILE32 pk 1df j         16     0.779 ms     0.747 ms     1.475 ms      181.7 exact
+  copy in 0.03 tile rounds 0.16 border rounds 0.58 flatten 0.01 (ms, median)
+TILE32 pk 1df j sk      16     0.614 ms     0.477 ms     1.003 ms      230.5 exact
+  copy in 0.03 tile rounds 0.16 border rounds 0.41 flatten 0.01 (ms, median)
+TILE32 pk 1df j sk ov    16     0.601 ms     0.541 ms     0.998 ms      235.7 exact
+  copy in 0.03 tile rounds 0.15 border rounds 0.42 flatten 0.01 (ms, median)
+C2F sq pk               16     0.572 ms     0.566 ms     3.166 ms      247.3 exact
+  coarse = f >> 4, sort key 17 bits, smooth tiles 0% | copy in 0.03 coarse tree 0.25 fine tiles 0.03 fine borders 0.03 cross sort 0.15 cross zip 0.06 flatten+stitch 0.02 (ms)
+== cuda/data/real_ext/dem_alps.pgm
+dem_alps.pgm: 3600x3600 (12.96 MPix), 160 distinct 8-bit levels, 39252 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 4390 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     2.131 ms     2.121 ms     7.142 ms     6080.4 exact
+CUDA_OPTIM_1D            8     1.706 ms     1.667 ms     6.718 ms     7594.5 exact
+CUDA_OPTIM_1D+grid       8     1.229 ms     1.210 ms     6.236 ms    10546.9 exact
+CUDA_BASE_HDR           16    22.843 ms    21.810 ms    27.339 ms      567.3 exact
+CUDA_HALO_HDR           16    33.507 ms    33.356 ms    38.697 ms      386.8 exact
+CUDA_BASE_HDR+grid      16    22.843 ms    22.462 ms    27.311 ms      567.4 exact
+TILE32 pk 1df           16    18.066 ms    17.806 ms    23.700 ms      717.4 exact
+  copy in 2.02 tile rounds 2.56 border rounds 13.17 flatten 0.28 (ms, median)
+TILE32 pk 1df j         16    18.948 ms    18.577 ms    24.522 ms      684.0 exact
+  copy in 2.02 tile rounds 2.65 border rounds 14.02 flatten 0.28 (ms, median)
+TILE32 pk 1df j sk      16    15.761 ms    15.477 ms    21.332 ms      822.3 exact
+  copy in 2.02 tile rounds 2.63 border rounds 10.77 flatten 0.27 (ms, median)
+TILE32 pk 1df j sk ov    16    15.429 ms    15.113 ms    22.044 ms      840.0 exact
+  copy in 0.13 tile rounds 4.17 border rounds 10.83 flatten 0.27 (ms, median)
+C2F sq pk               16     9.905 ms     9.847 ms    28.374 ms     1308.4 exact
+  coarse = f >> 8, sort key 23 bits, smooth tiles 0% | copy in 2.02 coarse tree 1.13 fine tiles 1.42 fine borders 0.81 cross sort 1.27 cross zip 2.87 flatten+stitch 0.38 (ms)
+== cuda/data/real_ext/dem_dhahran.pgm
+dem_dhahran.pgm: 3600x3600 (12.96 MPix), 6 distinct 8-bit levels, 1391 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 1577 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     3.128 ms     3.080 ms     8.080 ms     4142.8 exact
+CUDA_OPTIM_1D            8     2.006 ms     1.998 ms     6.562 ms     6462.2 exact
+CUDA_OPTIM_1D+grid       8     1.043 ms     1.016 ms     5.602 ms    12420.3 exact
+CUDA_BASE_HDR           16     4.582 ms     4.545 ms     9.466 ms     2828.5 exact
+CUDA_HALO_HDR           16    17.132 ms    15.009 ms    22.881 ms      756.5 exact
+CUDA_BASE_HDR+grid      16     4.037 ms     3.953 ms     8.593 ms     3210.6 exact
+TILE32 pk 1df           16     2.922 ms     2.881 ms     8.511 ms     4435.4 exact
+  copy in 2.02 tile rounds 0.35 border rounds 0.25 flatten 0.29 (ms, median)
+TILE32 pk 1df j         16     2.942 ms     2.922 ms     8.522 ms     4404.5 exact
+  copy in 2.02 tile rounds 0.37 border rounds 0.26 flatten 0.29 (ms, median)
+TILE32 pk 1df j sk      16     2.760 ms     2.735 ms     8.336 ms     4695.8 exact
+  copy in 2.01 tile rounds 0.38 border rounds 0.24 flatten 0.12 (ms, median)
+TILE32 pk 1df j sk ov    16     1.585 ms     1.562 ms     8.225 ms     8177.8 exact
+  copy in 0.13 tile rounds 1.08 border rounds 0.25 flatten 0.12 (ms, median)
+C2F sq pk               16     7.161 ms     7.102 ms    25.503 ms     1809.7 exact
+  coarse = f >> 3, sort key 21 bits, smooth tiles 0% | copy in 2.02 coarse tree 1.51 fine tiles 2.36 fine borders 0.15 cross sort 0.69 cross zip 0.22 flatten+stitch 0.19 (ms)
+== cuda/data/real_ext/dem_grand_canyon.pgm
+dem_grand_canyon.pgm: 3600x3600 (12.96 MPix), 90 distinct 8-bit levels, 22815 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 3941 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     2.464 ms     2.416 ms     7.490 ms     5260.3 exact
+CUDA_OPTIM_1D            8     1.918 ms     1.859 ms     6.934 ms     6755.4 exact
+CUDA_OPTIM_1D+grid       8     1.150 ms     1.130 ms     6.152 ms    11270.0 exact
+CUDA_BASE_HDR           16    13.646 ms    13.482 ms    18.890 ms      949.7 exact
+CUDA_HALO_HDR           16    23.602 ms    21.473 ms    29.257 ms      549.1 exact
+CUDA_BASE_HDR+grid      16    15.826 ms    15.462 ms    20.326 ms      818.9 exact
+TILE32 pk 1df           16    10.019 ms     9.832 ms    15.579 ms     1293.5 exact
+  copy in 2.02 tile rounds 2.39 border rounds 5.36 flatten 0.25 (ms, median)
+TILE32 pk 1df j         16    10.294 ms    10.210 ms    15.860 ms     1259.0 exact
+  copy in 2.02 tile rounds 2.47 border rounds 5.54 flatten 0.25 (ms, median)
+TILE32 pk 1df j sk      16     9.159 ms     8.953 ms    14.728 ms     1414.9 exact
+  copy in 2.02 tile rounds 2.47 border rounds 4.45 flatten 0.23 (ms, median)
+TILE32 pk 1df j sk ov    16     8.613 ms     8.489 ms    15.229 ms     1504.7 exact
+  copy in 0.13 tile rounds 3.76 border rounds 4.49 flatten 0.24 (ms, median)
+C2F sq pk               16     8.626 ms     8.611 ms    27.342 ms     1502.5 exact
+  coarse = f >> 7, sort key 22 bits, smooth tiles 0% | copy in 2.02 coarse tree 1.28 fine tiles 1.53 fine borders 0.65 cross sort 1.27 cross zip 1.56 flatten+stitch 0.32 (ms)
+== cuda/data/real_ext/dem_himalaya.pgm
+dem_himalaya.pgm: 3600x3600 (12.96 MPix), 223 distinct 8-bit levels, 54533 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 4462 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     1.993 ms     1.975 ms     7.027 ms     6503.7 exact
+CUDA_OPTIM_1D            8     1.542 ms     1.507 ms     6.557 ms     8403.9 exact
+CUDA_OPTIM_1D+grid       8     1.176 ms     1.164 ms     6.190 ms    11024.6 exact
+CUDA_BASE_HDR           16    15.754 ms    15.622 ms    20.933 ms      822.7 exact
+CUDA_HALO_HDR           16    26.000 ms    25.922 ms    31.619 ms      498.5 exact
+CUDA_BASE_HDR+grid      16    22.105 ms    21.730 ms    26.535 ms      586.3 exact
+TILE32 pk 1df           16    16.152 ms    15.711 ms    21.733 ms      802.4 exact
+  copy in 2.01 tile rounds 2.80 border rounds 10.98 flatten 0.35 (ms, median)
+TILE32 pk 1df j         16    16.495 ms    16.366 ms    22.067 ms      785.7 exact
+  copy in 2.01 tile rounds 2.87 border rounds 11.26 flatten 0.36 (ms, median)
+TILE32 pk 1df j sk      16    12.922 ms    12.576 ms    18.538 ms     1002.9 exact
+  copy in 2.01 tile rounds 2.89 border rounds 7.69 flatten 0.31 (ms, median)
+TILE32 pk 1df j sk ov    16    12.462 ms    12.121 ms    19.137 ms     1039.9 exact
+  copy in 0.13 tile rounds 4.42 border rounds 7.59 flatten 0.31 (ms, median)
+C2F sq pk               16    10.309 ms    10.268 ms    28.531 ms     1257.2 exact
+  coarse = f >> 8, sort key 22 bits, smooth tiles 0% | copy in 2.01 coarse tree 1.06 fine tiles 1.39 fine borders 0.94 cross sort 1.31 cross zip 3.12 flatten+stitch 0.48 (ms)
+== cuda/data/real_ext/dem_netherlands.pgm
+dem_netherlands.pgm: 2400x3600 (8.64 MPix), 6 distinct 8-bit levels, 1409 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 1834 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     2.109 ms     2.074 ms     5.370 ms     4095.9 exact
+CUDA_OPTIM_1D            8     1.706 ms     1.679 ms     4.957 ms     5063.0 exact
+CUDA_OPTIM_1D+grid       8     0.815 ms     0.799 ms     4.082 ms    10606.5 exact
+CUDA_BASE_HDR           16     3.828 ms     3.814 ms     7.436 ms     2256.9 exact
+CUDA_HALO_HDR           16    10.580 ms    10.531 ms    14.502 ms      816.6 exact
+CUDA_BASE_HDR+grid      16     3.102 ms     3.071 ms     6.193 ms     2785.1 exact
+TILE32 pk 1df           16     2.486 ms     2.460 ms     7.307 ms     3475.1 exact
+  copy in 0.87 tile rounds 0.79 border rounds 0.67 flatten 0.16 (ms, median)
+TILE32 pk 1df j         16     2.570 ms     2.550 ms     7.395 ms     3362.1 exact
+  copy in 0.87 tile rounds 0.84 border rounds 0.71 flatten 0.16 (ms, median)
+TILE32 pk 1df j sk      16     2.249 ms     2.180 ms     7.096 ms     3841.9 exact
+  copy in 0.86 tile rounds 0.84 border rounds 0.43 flatten 0.12 (ms, median)
+TILE32 pk 1df j sk ov    16     1.799 ms     1.737 ms     6.860 ms     4803.0 exact
+  copy in 0.14 tile rounds 1.17 border rounds 0.36 flatten 0.12 (ms, median)
+C2F sq pk               16     6.046 ms     5.547 ms    23.659 ms     1429.0 exact
+  coarse = f >> 3, sort key 23 bits, smooth tiles 0% | copy in 1.70 coarse tree 1.21 fine tiles 1.10 fine borders 0.11 cross sort 1.03 cross zip 0.70 flatten+stitch 0.20 (ms)
+== cuda/data/real_ext/micro_bbbc039_mosaic4x4.pgm
+micro_bbbc039_mosaic4x4.pgm: 2784x2080 (5.79 MPix), 16 distinct 8-bit levels, 2451 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 1459 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     1.401 ms     1.370 ms     3.871 ms     4133.8 exact
+CUDA_OPTIM_1D            8     1.297 ms     1.268 ms     3.769 ms     4465.1 exact
+CUDA_OPTIM_1D+grid       8     0.600 ms     0.590 ms     3.066 ms     9650.2 exact
+CUDA_BASE_HDR           16     2.478 ms     2.445 ms     4.956 ms     2336.8 exact
+CUDA_HALO_HDR           16     6.902 ms     6.860 ms     9.643 ms      839.0 exact
+CUDA_BASE_HDR+grid      16     2.751 ms     2.697 ms     5.232 ms     2104.6 exact
+TILE32 pk 1df           16     1.851 ms     1.826 ms     5.879 ms     3128.6 exact
+  copy in 0.46 tile rounds 0.97 border rounds 0.31 flatten 0.10 (ms, median)
+TILE32 pk 1df j         16     1.920 ms     1.895 ms     5.921 ms     3016.3 exact
+  copy in 0.46 tile rounds 1.03 border rounds 0.33 flatten 0.10 (ms, median)
+TILE32 pk 1df j sk      16     1.901 ms     1.878 ms     5.902 ms     3045.6 exact
+  copy in 0.46 tile rounds 1.03 border rounds 0.31 flatten 0.10 (ms, median)
+TILE32 pk 1df j sk ov    16     1.869 ms     1.842 ms     5.888 ms     3098.0 exact
+  copy in 0.16 tile rounds 1.30 border rounds 0.31 flatten 0.10 (ms, median)
+C2F sq pk               16     5.080 ms     5.018 ms    22.308 ms     1140.0 exact
+  coarse = f >> 4, sort key 23 bits, smooth tiles 0% | copy in 1.49 coarse tree 0.86 fine tiles 0.71 fine borders 0.12 cross sort 0.98 cross zip 0.73 flatten+stitch 0.17 (ms)
+== cuda/data/real_ext/micro_bbbc039_nuclei.pgm
+micro_bbbc039_nuclei.pgm: 696x520 (0.36 MPix), 16 distinct 8-bit levels, 1489 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 76 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     0.234 ms     0.230 ms     0.921 ms     1546.8 exact
+CUDA_OPTIM_1D            8     0.639 ms     0.638 ms     1.324 ms      566.4 exact
+CUDA_OPTIM_1D+grid       8     0.288 ms     0.286 ms     0.988 ms     1255.6 exact
+CUDA_BASE_HDR           16     0.692 ms     0.670 ms     1.372 ms      522.8 exact
+CUDA_HALO_HDR           16     0.918 ms     0.906 ms     1.694 ms      394.5 exact
+CUDA_BASE_HDR+grid      16     0.932 ms     0.912 ms     1.665 ms      388.2 exact
+TILE32 pk 1df           16     0.346 ms     0.316 ms     1.423 ms     1047.0 exact
+  copy in 0.04 tile rounds 0.17 border rounds 0.12 flatten 0.01 (ms, median)
+TILE32 pk 1df j         16     0.353 ms     0.344 ms     1.363 ms     1024.1 exact
+  copy in 0.04 tile rounds 0.17 border rounds 0.13 flatten 0.01 (ms, median)
+TILE32 pk 1df j sk      16     0.350 ms     0.342 ms     1.073 ms     1035.3 exact
+  copy in 0.04 tile rounds 0.17 border rounds 0.13 flatten 0.01 (ms, median)
+TILE32 pk 1df j sk ov    16     0.349 ms     0.333 ms     1.081 ms     1036.3 exact
+  copy in 0.04 tile rounds 0.17 border rounds 0.13 flatten 0.01 (ms, median)
+C2F sq pk               16     0.673 ms     0.658 ms     4.251 ms      538.0 exact
+  coarse = f >> 4, sort key 19 bits, smooth tiles 0% | copy in 0.04 coarse tree 0.27 fine tiles 0.06 fine borders 0.04 cross sort 0.18 cross zip 0.06 flatten+stitch 0.02 (ms)
+== cuda/data/real_ext/micro_gowt1_frame.pgm
+micro_gowt1_frame.pgm: 1024x1024 (1.05 MPix), 1 distinct 8-bit levels, 108 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 140 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     0.346 ms     0.340 ms     1.172 ms     3029.6 exact
+CUDA_OPTIM_1D            8     0.559 ms     0.558 ms     1.389 ms     1875.5 exact
+CUDA_OPTIM_1D+grid       8     0.174 ms     0.171 ms     0.983 ms     6023.5 exact
+CUDA_BASE_HDR           16     0.440 ms     0.431 ms     1.233 ms     2384.2 exact
+CUDA_HALO_HDR           16     1.258 ms     1.252 ms     2.146 ms      833.5 exact
+CUDA_BASE_HDR+grid      16     0.390 ms     0.384 ms     1.226 ms     2687.7 exact
+TILE32 pk 1df           16     0.210 ms     0.206 ms     1.373 ms     4990.2 exact
+  copy in 0.09 tile rounds 0.08 border rounds 0.03 flatten 0.01 (ms, median)
+TILE32 pk 1df j         16     0.234 ms     0.219 ms     1.440 ms     4481.7 exact
+  copy in 0.09 tile rounds 0.09 border rounds 0.04 flatten 0.01 (ms, median)
+TILE32 pk 1df j sk      16     0.232 ms     0.226 ms     1.429 ms     4510.4 exact
+  copy in 0.09 tile rounds 0.09 border rounds 0.04 flatten 0.01 (ms, median)
+TILE32 pk 1df j sk ov    16     0.233 ms     0.227 ms     1.451 ms     4493.7 exact
+  copy in 0.09 tile rounds 0.09 border rounds 0.04 flatten 0.01 (ms, median)
+C2F sq pk               16     0.759 ms     0.737 ms     6.079 ms     1381.0 exact
+  coarse = f >> 0, sort key 18 bits, smooth tiles 0% | copy in 0.09 coarse tree 0.22 fine tiles 0.09 fine borders 0.03 cross sort 0.24 cross zip 0.07 flatten+stitch 0.03 (ms)
+== cuda/data/real_ext/micro_hela_frame.pgm
+micro_hela_frame.pgm: 1100x700 (0.77 MPix), 11 distinct 8-bit levels, 1987 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 169 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     0.345 ms     0.339 ms     1.138 ms     2234.6 exact
+CUDA_OPTIM_1D            8     0.816 ms     0.813 ms     1.598 ms      944.1 exact
+CUDA_OPTIM_1D+grid       8     0.385 ms     0.384 ms     1.157 ms     1999.9 exact
+CUDA_BASE_HDR           16     0.781 ms     0.760 ms     1.555 ms      986.2 exact
+CUDA_HALO_HDR           16     1.382 ms     1.356 ms     2.219 ms      557.2 exact
+CUDA_BASE_HDR+grid      16     1.023 ms     0.953 ms     1.802 ms      752.7 exact
+TILE32 pk 1df           16     0.460 ms     0.445 ms     1.670 ms     1673.4 exact
+  copy in 0.07 tile rounds 0.25 border rounds 0.12 flatten 0.02 (ms, median)
+TILE32 pk 1df j         16     0.461 ms     0.448 ms     1.654 ms     1671.4 exact
+  copy in 0.07 tile rounds 0.25 border rounds 0.12 flatten 0.02 (ms, median)
+TILE32 pk 1df j sk      16     0.474 ms     0.454 ms     1.371 ms     1623.4 exact
+  copy in 0.07 tile rounds 0.27 border rounds 0.12 flatten 0.02 (ms, median)
+TILE32 pk 1df j sk ov    16     0.487 ms     0.460 ms     1.389 ms     1581.4 exact
+  copy in 0.07 tile rounds 0.28 border rounds 0.12 flatten 0.02 (ms, median)
+C2F sq pk               16     1.063 ms     1.010 ms     6.582 ms      724.4 exact
+  coarse = f >> 8, sort key 17 bits, smooth tiles 0% | copy in 0.07 coarse tree 0.26 fine tiles 0.18 fine borders 0.21 cross sort 0.18 cross zip 0.11 flatten+stitch 0.04 (ms)
+== cuda/data/real_ext/micro_hela_mosaic4x4.pgm
+micro_hela_mosaic4x4.pgm: 4400x2800 (12.32 MPix), 16 distinct 8-bit levels, 3237 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 3596 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     3.037 ms     3.016 ms     7.495 ms     4057.1 exact
+CUDA_OPTIM_1D            8     2.217 ms     2.188 ms     6.527 ms     5555.9 exact
+CUDA_OPTIM_1D+grid       8     1.153 ms     1.072 ms     5.517 ms    10689.7 exact
+CUDA_BASE_HDR           16     4.105 ms     4.092 ms     8.933 ms     3001.4 exact
+CUDA_HALO_HDR           16    14.281 ms    13.715 ms    19.356 ms      862.7 exact
+CUDA_BASE_HDR+grid      16     3.657 ms     3.597 ms     8.054 ms     3368.7 exact
+TILE32 pk 1df           16     4.872 ms     4.056 ms    10.304 ms     2528.8 exact
+  copy in 2.78 tile rounds 1.49 border rounds 0.42 flatten 0.17 (ms, median)
+TILE32 pk 1df j         16     4.975 ms     4.276 ms    10.404 ms     2476.3 exact
+  copy in 2.80 tile rounds 1.56 border rounds 0.43 flatten 0.18 (ms, median)
+TILE32 pk 1df j sk      16     4.082 ms     4.072 ms     9.523 ms     3018.2 exact
+  copy in 1.96 tile rounds 1.56 border rounds 0.38 flatten 0.17 (ms, median)
+TILE32 pk 1df j sk ov    16     3.010 ms     2.972 ms     9.474 ms     4092.8 exact
+  copy in 0.16 tile rounds 2.30 border rounds 0.38 flatten 0.17 (ms, median)
+C2F sq pk               16     8.191 ms     8.108 ms    26.515 ms     1504.1 exact
+  coarse = f >> 8, sort key 21 bits, smooth tiles 0% | copy in 3.30 coarse tree 1.39 fine tiles 2.00 fine borders 0.55 cross sort 0.60 cross zip 0.14 flatten+stitch 0.21 (ms)
+== cuda/data/real_ext/micro_msc_frame.pgm
+micro_msc_frame.pgm: 992x832 (0.83 MPix), 121 distinct 8-bit levels, 121 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 223 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     0.373 ms     0.356 ms     1.144 ms     2211.2 exact
+CUDA_OPTIM_1D            8     0.607 ms     0.584 ms     1.365 ms     1360.3 exact
+CUDA_OPTIM_1D+grid       8     0.513 ms     0.503 ms     1.237 ms     1608.8 exact
+CUDA_BASE_HDR           16     0.437 ms     0.411 ms     1.160 ms     1889.8 exact
+CUDA_HALO_HDR           16     1.112 ms     1.089 ms     1.935 ms      742.2 exact
+CUDA_BASE_HDR+grid      16     0.427 ms     0.400 ms     1.158 ms     1932.9 exact
+TILE32 pk 1df           16     0.257 ms     0.231 ms     1.343 ms     3213.8 exact
+  copy in 0.09 tile rounds 0.11 border rounds 0.04 flatten 0.02 (ms, median)
+TILE32 pk 1df j         16     0.249 ms     0.244 ms     1.338 ms     3309.2 exact
+  copy in 0.07 tile rounds 0.12 border rounds 0.05 flatten 0.01 (ms, median)
+TILE32 pk 1df j sk      16     0.255 ms     0.247 ms     1.082 ms     3234.1 exact
+  copy in 0.07 tile rounds 0.12 border rounds 0.05 flatten 0.01 (ms, median)
+TILE32 pk 1df j sk ov    16     0.255 ms     0.249 ms     1.084 ms     3237.4 exact
+  copy in 0.07 tile rounds 0.12 border rounds 0.05 flatten 0.01 (ms, median)
+C2F sq pk               16     0.769 ms     0.752 ms     5.645 ms     1073.2 exact
+  coarse = f >> 8, sort key 27 bits, smooth tiles 0% | copy in 0.07 coarse tree 0.31 fine tiles 0.02 fine borders 0.01 cross sort 0.25 cross zip 0.07 flatten+stitch 0.03 (ms)
+== cuda/data/real_ext/mr_brain_tumor_mosaic8x8.pgm
+mr_brain_tumor_mosaic8x8.pgm: 2048x2048 (4.19 MPix), 3 distinct 8-bit levels, 634 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 831 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     1.174 ms     1.159 ms     2.874 ms     3574.2 exact
+CUDA_OPTIM_1D            8     1.155 ms     1.133 ms     2.886 ms     3631.2 exact
+CUDA_OPTIM_1D+grid       8     0.562 ms     0.554 ms     2.294 ms     7460.8 exact
+CUDA_BASE_HDR           16     1.711 ms     1.689 ms     3.624 ms     2452.0 exact
+CUDA_HALO_HDR           16     5.047 ms     5.012 ms     7.385 ms      831.1 exact
+CUDA_BASE_HDR+grid      16     1.776 ms     1.752 ms     3.721 ms     2361.5 exact
+TILE32 pk 1df           16     1.087 ms     1.022 ms     3.648 ms     3857.8 exact
+  copy in 0.41 tile rounds 0.43 border rounds 0.19 flatten 0.06 (ms, median)
+TILE32 pk 1df j         16     1.108 ms     1.065 ms     3.679 ms     3786.6 exact
+  copy in 0.40 tile rounds 0.46 border rounds 0.19 flatten 0.06 (ms, median)
+TILE32 pk 1df j sk      16     1.117 ms     1.105 ms     3.686 ms     3756.6 exact
+  copy in 0.40 tile rounds 0.46 border rounds 0.20 flatten 0.06 (ms, median)
+TILE32 pk 1df j sk ov    16     0.960 ms     0.914 ms     3.541 ms     4370.1 exact
+  copy in 0.19 tile rounds 0.51 border rounds 0.20 flatten 0.06 (ms, median)
+C2F sq pk               16     2.316 ms     2.306 ms    15.961 ms     1811.2 exact
+  coarse = f >> 2, sort key 21 bits, smooth tiles 0% | copy in 0.33 coarse tree 0.58 fine tiles 0.43 fine borders 0.05 cross sort 0.57 cross zip 0.26 flatten+stitch 0.09 (ms)
+== cuda/data/real_ext/mr_brain_tumor_slice.pgm
+mr_brain_tumor_slice.pgm: 256x256 (0.07 MPix), 3 distinct 8-bit levels, 500 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 16 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     0.203 ms     0.201 ms     0.560 ms      322.4 exact
+CUDA_OPTIM_1D            8     0.555 ms     0.554 ms     0.907 ms      118.1 exact
+CUDA_OPTIM_1D+grid       8     0.227 ms     0.225 ms     0.579 ms      288.3 exact
+CUDA_BASE_HDR           16     0.440 ms     0.430 ms     0.794 ms      149.0 exact
+CUDA_HALO_HDR           16     0.461 ms     0.459 ms     0.821 ms      142.1 exact
+CUDA_BASE_HDR+grid      16     0.514 ms     0.503 ms     0.867 ms      127.6 exact
+TILE32 pk 1df           16     0.224 ms     0.221 ms     0.575 ms      293.1 exact
+  copy in 0.01 tile rounds 0.08 border rounds 0.12 flatten 0.01 (ms, median)
+TILE32 pk 1df j         16     0.230 ms     0.224 ms     0.580 ms      284.5 exact
+  copy in 0.01 tile rounds 0.08 border rounds 0.13 flatten 0.01 (ms, median)
+TILE32 pk 1df j sk      16     0.240 ms     0.232 ms     0.291 ms      273.0 exact
+  copy in 0.02 tile rounds 0.08 border rounds 0.13 flatten 0.01 (ms, median)
+TILE32 pk 1df j sk ov    16     0.238 ms     0.230 ms     0.291 ms      275.9 exact
+  copy in 0.02 tile rounds 0.08 border rounds 0.13 flatten 0.01 (ms, median)
+C2F sq pk               16     0.477 ms     0.468 ms     1.466 ms      137.5 exact
+  coarse = f >> 2, sort key 15 bits, smooth tiles 0% | copy in 0.01 coarse tree 0.23 fine tiles 0.04 fine borders 0.02 cross sort 0.13 cross zip 0.03 flatten+stitch 0.02 (ms)
+== cuda/data/real_ext/s2_amazon_b8a.pgm
+s2_amazon_b8a.pgm: 5490x5490 (30.14 MPix), 44 distinct 8-bit levels, 9352 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 19086 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     5.528 ms     5.493 ms    14.299 ms     5452.2 exact
+CUDA_OPTIM_1D            8     3.674 ms     3.637 ms    11.854 ms     8204.5 exact
+CUDA_OPTIM_1D+grid       8     3.069 ms     3.057 ms    11.294 ms     9819.4 exact
+CUDA_BASE_HDR           16    24.805 ms    24.621 ms    33.312 ms     1215.1 exact
+CUDA_HALO_HDR           16    46.155 ms    45.902 ms    55.174 ms      653.0 exact
+CUDA_BASE_HDR+grid      16    24.688 ms    24.624 ms    33.147 ms     1220.8 exact
+TILE32 pk 1df           16    24.896 ms    24.812 ms    33.405 ms     1210.7 exact
+  copy in 5.43 tile rounds 9.73 border rounds 9.16 flatten 0.55 (ms, median)
+TILE32 pk 1df j         16    21.751 ms    21.691 ms    30.266 ms     1385.7 exact
+  copy in 5.43 tile rounds 10.03 border rounds 5.74 flatten 0.56 (ms, median)
+TILE32 pk 1df j sk      16    20.271 ms    20.110 ms    28.772 ms     1486.9 exact
+  copy in 5.43 tile rounds 10.04 border rounds 4.32 flatten 0.47 (ms, median)
+TILE32 pk 1df j sk ov    16    14.774 ms    14.561 ms    24.295 ms     2040.1 exact
+  copy in 0.29 tile rounds 9.68 border rounds 4.32 flatten 0.47 (ms, median)
+C2F sq pk               16    21.193 ms    21.107 ms    43.348 ms     1422.2 exact
+  coarse = f >> 6, sort key 29 bits, smooth tiles 0% | copy in 5.44 coarse tree 3.45 fine tiles 0.92 fine borders 0.27 cross sort 4.75 cross zip 5.51 flatten+stitch 0.84 (ms)
+== cuda/data/real_ext/s2_greenland_b8a.pgm
+s2_greenland_b8a.pgm: 5490x5490 (30.14 MPix), 57 distinct 8-bit levels, 8273 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 16582 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     5.386 ms     5.376 ms    14.208 ms     5596.3 exact
+CUDA_OPTIM_1D            8     3.675 ms     3.649 ms    11.922 ms     8202.2 exact
+CUDA_OPTIM_1D+grid       8     3.109 ms     3.103 ms    11.377 ms     9693.3 exact
+CUDA_BASE_HDR           16    26.730 ms    26.235 ms    35.335 ms     1127.6 exact
+CUDA_HALO_HDR           16    47.387 ms    47.110 ms    56.216 ms      636.0 exact
+CUDA_BASE_HDR+grid      16    26.451 ms    25.875 ms    34.920 ms     1139.4 exact
+TILE32 pk 1df           16    25.229 ms    25.134 ms    33.898 ms     1194.7 exact
+  copy in 5.44 tile rounds 8.69 border rounds 10.56 flatten 0.54 (ms, median)
+TILE32 pk 1df j         16    22.654 ms    21.652 ms    31.122 ms     1330.4 exact
+  copy in 5.44 tile rounds 8.97 border rounds 7.68 flatten 0.56 (ms, median)
+TILE32 pk 1df j sk      16    19.510 ms    19.423 ms    28.014 ms     1544.9 exact
+  copy in 5.43 tile rounds 8.98 border rounds 4.60 flatten 0.49 (ms, median)
+TILE32 pk 1df j sk ov    16    14.166 ms    14.015 ms    23.689 ms     2127.7 exact
+  copy in 0.29 tile rounds 8.72 border rounds 4.65 flatten 0.49 (ms, median)
+C2F sq pk               16    23.762 ms    23.714 ms    46.453 ms     1268.4 exact
+  coarse = f >> 7, sort key 29 bits, smooth tiles 0% | copy in 5.44 coarse tree 2.77 fine tiles 1.53 fine borders 0.46 cross sort 4.22 cross zip 8.51 flatten+stitch 0.82 (ms)
+== cuda/data/real_ext/s2_nile_delta_b8a.pgm
+s2_nile_delta_b8a.pgm: 5490x5490 (30.14 MPix), 40 distinct 8-bit levels, 7449 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 7904 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     6.328 ms     6.280 ms    15.051 ms     4763.1 exact
+CUDA_OPTIM_1D            8     3.988 ms     3.963 ms    12.165 ms     7556.8 exact
+CUDA_OPTIM_1D+grid       8     2.914 ms     2.893 ms    11.066 ms    10342.1 exact
+CUDA_BASE_HDR           16    15.419 ms    15.225 ms    23.896 ms     1954.8 exact
+CUDA_HALO_HDR           16    39.117 ms    38.344 ms    48.205 ms      770.5 exact
+CUDA_BASE_HDR+grid      16    15.200 ms    14.929 ms    23.634 ms     1982.9 exact
+TILE32 pk 1df           16    14.120 ms    14.050 ms    22.674 ms     2134.5 exact
+  copy in 5.44 tile rounds 3.50 border rounds 4.77 flatten 0.41 (ms, median)
+TILE32 pk 1df j         16    12.854 ms    12.639 ms    21.345 ms     2344.9 exact
+  copy in 5.43 tile rounds 3.60 border rounds 3.33 flatten 0.45 (ms, median)
+TILE32 pk 1df j sk      16    11.831 ms    11.680 ms    20.302 ms     2547.5 exact
+  copy in 5.43 tile rounds 3.60 border rounds 2.38 flatten 0.36 (ms, median)
+TILE32 pk 1df j sk ov    16     7.608 ms     7.515 ms    17.125 ms     3961.5 exact
+  copy in 0.29 tile rounds 4.59 border rounds 2.37 flatten 0.36 (ms, median)
+C2F sq pk               16    18.233 ms    18.171 ms    40.364 ms     1653.0 exact
+  coarse = f >> 6, sort key 27 bits, smooth tiles 0% | copy in 5.43 coarse tree 3.40 fine tiles 3.97 fine borders 0.32 cross sort 2.53 cross zip 2.00 flatten+stitch 0.57 (ms)
+== cuda/data/real_ext/s2_riyadh_b8a.pgm
+s2_riyadh_b8a.pgm: 5490x5490 (30.14 MPix), 64 distinct 8-bit levels, 10075 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 17726 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     5.387 ms     5.377 ms    14.211 ms     5594.7 exact
+CUDA_OPTIM_1D            8     3.481 ms     3.446 ms    11.714 ms     8658.2 exact
+CUDA_OPTIM_1D+grid       8     3.036 ms     3.030 ms    11.273 ms     9927.0 exact
+CUDA_BASE_HDR           16    27.309 ms    26.850 ms    35.728 ms     1103.7 exact
+CUDA_HALO_HDR           16    48.113 ms    47.490 ms    57.314 ms      626.4 exact
+CUDA_BASE_HDR+grid      16    26.783 ms    26.554 ms    35.211 ms     1125.4 exact
+TILE32 pk 1df           16    25.447 ms    25.338 ms    34.011 ms     1184.4 exact
+  copy in 5.44 tile rounds 8.75 border rounds 10.70 flatten 0.54 (ms, median)
+TILE32 pk 1df j         16    22.362 ms    22.113 ms    30.893 ms     1347.8 exact
+  copy in 5.44 tile rounds 9.04 border rounds 7.29 flatten 0.56 (ms, median)
+TILE32 pk 1df j sk      16    19.958 ms    19.825 ms    28.456 ms     1510.1 exact
+  copy in 5.43 tile rounds 9.06 border rounds 4.95 flatten 0.49 (ms, median)
+TILE32 pk 1df j sk ov    16    14.533 ms    14.466 ms    24.050 ms     2074.0 exact
+  copy in 0.29 tile rounds 8.78 border rounds 4.95 flatten 0.49 (ms, median)
+C2F sq pk               16    23.058 ms    22.940 ms    45.450 ms     1307.1 exact
+  coarse = f >> 7, sort key 29 bits, smooth tiles 0% | copy in 5.43 coarse tree 2.78 fine tiles 1.62 fine borders 0.44 cross sort 4.26 cross zip 7.69 flatten+stitch 0.82 (ms)
+== cuda/data/real_ext/s2_rub_al_khali_b8a.pgm
+s2_rub_al_khali_b8a.pgm: 5490x5490 (30.14 MPix), 17 distinct 8-bit levels, 3131 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 19547 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     5.757 ms     4.675 ms    14.498 ms     5235.4 exact
+CUDA_OPTIM_1D            8     3.736 ms     3.668 ms    11.936 ms     8068.4 exact
+CUDA_OPTIM_1D+grid       8     2.950 ms     2.934 ms    11.175 ms    10216.5 exact
+CUDA_BASE_HDR           16    21.232 ms    21.102 ms    29.798 ms     1419.6 exact
+CUDA_HALO_HDR           16    42.641 ms    42.525 ms    51.458 ms      706.8 exact
+CUDA_BASE_HDR+grid      16    21.305 ms    21.110 ms    29.791 ms     1414.7 exact
+TILE32 pk 1df           16    20.910 ms    20.836 ms    29.413 ms     1441.4 exact
+  copy in 5.44 tile rounds 8.01 border rounds 6.96 flatten 0.50 (ms, median)
+TILE32 pk 1df j         16    18.886 ms    18.836 ms    27.374 ms     1595.9 exact
+  copy in 5.43 tile rounds 8.26 border rounds 4.68 flatten 0.51 (ms, median)
+TILE32 pk 1df j sk      16    17.603 ms    17.433 ms    26.123 ms     1712.2 exact
+  copy in 5.43 tile rounds 8.27 border rounds 3.45 flatten 0.45 (ms, median)
+TILE32 pk 1df j sk ov    16    12.147 ms    11.924 ms    21.750 ms     2481.2 exact
+  copy in 0.29 tile rounds 7.93 border rounds 3.47 flatten 0.45 (ms, median)
+C2F sq pk               16    21.247 ms    21.144 ms    43.515 ms     1418.5 exact
+  coarse = f >> 6, sort key 28 bits, smooth tiles 0% | copy in 5.44 coarse tree 2.90 fine tiles 1.17 fine borders 0.20 cross sort 4.35 cross zip 6.45 flatten+stitch 0.71 (ms)
+== cuda/data/real_ext/s2_tokyo_b8a.pgm
+s2_tokyo_b8a.pgm: 5490x5490 (30.14 MPix), 65 distinct 8-bit levels, 8749 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 18644 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     5.803 ms     5.751 ms    14.610 ms     5193.9 exact
+CUDA_OPTIM_1D            8     3.869 ms     3.833 ms    12.054 ms     7789.8 exact
+CUDA_OPTIM_1D+grid       8     3.125 ms     3.100 ms    11.324 ms     9645.6 exact
+CUDA_BASE_HDR           16    26.394 ms    26.156 ms    34.911 ms     1141.9 exact
+CUDA_HALO_HDR           16    51.696 ms    46.577 ms    61.768 ms      583.0 exact
+CUDA_BASE_HDR+grid      16    26.262 ms    25.890 ms    34.829 ms     1147.7 exact
+TILE32 pk 1df           16    25.201 ms    25.081 ms    33.676 ms     1196.0 exact
+  copy in 5.44 tile rounds 8.65 border rounds 10.57 flatten 0.53 (ms, median)
+TILE32 pk 1df j         16    20.830 ms    20.773 ms    29.308 ms     1447.0 exact
+  copy in 5.44 tile rounds 8.94 border rounds 5.89 flatten 0.54 (ms, median)
+TILE32 pk 1df j sk      16    18.901 ms    18.869 ms    27.464 ms     1594.6 exact
+  copy in 5.43 tile rounds 8.96 border rounds 4.04 flatten 0.47 (ms, median)
+TILE32 pk 1df j sk ov    16    13.519 ms    13.440 ms    23.091 ms     2229.4 exact
+  copy in 0.29 tile rounds 8.69 border rounds 4.08 flatten 0.47 (ms, median)
+C2F sq pk               16    22.061 ms    21.953 ms    44.525 ms     1366.2 exact
+  coarse = f >> 7, sort key 30 bits, smooth tiles 0% | copy in 5.43 coarse tree 3.07 fine tiles 1.43 fine borders 0.33 cross sort 4.30 cross zip 6.65 flatten+stitch 0.85 (ms)
+== cuda/data/real_ext/syn_plateaus.pgm
+syn_plateaus.pgm: 4096x4096 (16.78 MPix), 256 distinct 8-bit levels, 2914 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 2621 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     3.387 ms     3.364 ms     9.263 ms     4952.8 exact
+CUDA_OPTIM_1D            8     2.033 ms     2.005 ms     7.089 ms     8251.8 exact
+CUDA_OPTIM_1D+grid       8     1.075 ms     1.064 ms     6.148 ms    15611.2 exact
+CUDA_BASE_HDR           16     4.177 ms     4.078 ms     9.826 ms     4016.7 exact
+CUDA_HALO_HDR           16    20.447 ms    17.623 ms    26.974 ms      820.5 exact
+CUDA_BASE_HDR+grid      16     3.713 ms     3.656 ms     9.361 ms     4519.1 exact
+TILE32 pk 1df           16     4.051 ms     4.029 ms    10.254 ms     4141.5 exact
+  copy in 3.36 tile rounds 0.31 border rounds 0.21 flatten 0.18 (ms, median)
+TILE32 pk 1df j         16     4.227 ms     4.206 ms    10.423 ms     3968.9 exact
+  copy in 3.36 tile rounds 0.49 border rounds 0.20 flatten 0.18 (ms, median)
+TILE32 pk 1df j sk      16     4.208 ms     4.196 ms    10.407 ms     3986.5 exact
+  copy in 3.36 tile rounds 0.49 border rounds 0.21 flatten 0.15 (ms, median)
+TILE32 pk 1df j sk ov    16     2.846 ms     2.527 ms    10.089 ms     5895.5 exact
+  copy in 0.17 tile rounds 2.30 border rounds 0.23 flatten 0.15 (ms, median)
+C2F sq pk               16     8.864 ms     8.844 ms    27.883 ms     1892.7 exact
+  coarse = f >> 8, sort key 19 bits, smooth tiles 0% | copy in 3.36 coarse tree 1.58 fine tiles 2.66 fine borders 0.12 cross sort 0.92 cross zip 0.03 flatten+stitch 0.20 (ms)
+== cuda/data/real_ext/syn_ramp.pgm
+syn_ramp.pgm: 4096x4096 (16.78 MPix), 256 distinct 8-bit levels, 8191 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 3039 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     3.094 ms     3.065 ms     8.981 ms     5423.4 exact
+CUDA_OPTIM_1D            8     1.931 ms     1.904 ms     6.999 ms     8687.2 exact
+CUDA_OPTIM_1D+grid       8     1.108 ms     1.096 ms     6.180 ms    15142.3 exact
+CUDA_BASE_HDR           16     2.000 ms     1.965 ms     7.548 ms     8387.0 exact
+CUDA_HALO_HDR           16    16.922 ms    15.372 ms    23.152 ms      991.5 exact
+CUDA_BASE_HDR+grid      16     1.982 ms     1.948 ms     7.510 ms     8465.0 exact
+TILE32 pk 1df           16     4.700 ms     4.693 ms    10.890 ms     3569.3 exact
+  copy in 3.36 tile rounds 0.43 border rounds 0.27 flatten 0.65 (ms, median)
+TILE32 pk 1df j         16     4.891 ms     4.846 ms    11.078 ms     3430.0 exact
+  copy in 3.36 tile rounds 0.60 border rounds 0.28 flatten 0.65 (ms, median)
+TILE32 pk 1df j sk      16     5.059 ms     5.034 ms    11.255 ms     3316.1 exact
+  copy in 3.36 tile rounds 0.60 border rounds 0.33 flatten 0.77 (ms, median)
+TILE32 pk 1df j sk ov    16     3.578 ms     3.539 ms    10.830 ms     4689.6 exact
+  copy in 0.17 tile rounds 2.31 border rounds 0.34 flatten 0.76 (ms, median)
+C2F sq pk               16     8.223 ms     8.126 ms    27.617 ms     2040.3 exact
+  coarse = f >> 8, sort key 16 bits, smooth tiles 0% | copy in 3.35 coarse tree 1.69 fine tiles 0.81 fine borders 0.24 cross sort 1.09 cross zip 0.15 flatten+stitch 0.89 (ms)
+== cuda/data/real_ext/syn_spectral_b05.pgm
+syn_spectral_b05.pgm: 4096x4096 (16.78 MPix), 243 distinct 8-bit levels, 47725 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 15600 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     6.461 ms     6.407 ms    12.227 ms     2596.5 exact
+CUDA_OPTIM_1D            8     4.589 ms     4.476 ms     9.557 ms     3656.3 exact
+CUDA_OPTIM_1D+grid       8     3.352 ms     3.324 ms     8.344 ms     5005.8 exact
+CUDA_BASE_HDR           16   105.328 ms   104.067 ms   110.831 ms      159.3 exact
+CUDA_HALO_HDR           16    85.026 ms    81.666 ms    91.501 ms      197.3 exact
+CUDA_BASE_HDR+grid      16    93.265 ms    91.695 ms    98.798 ms      179.9 exact
+TILE32 pk 1df           16    55.199 ms    54.917 ms    61.419 ms      303.9 exact
+  copy in 3.35 tile rounds 7.04 border rounds 44.53 flatten 0.29 (ms, median)
+TILE32 pk 1df j         16    19.632 ms    19.538 ms    25.903 ms      854.6 exact
+  copy in 3.35 tile rounds 7.21 border rounds 8.76 flatten 0.29 (ms, median)
+TILE32 pk 1df j sk      16    19.989 ms    19.838 ms    26.263 ms      839.3 exact
+  copy in 3.85 tile rounds 7.22 border rounds 8.73 flatten 0.25 (ms, median)
+TILE32 pk 1df j sk ov    16    15.819 ms    15.656 ms    23.043 ms     1060.6 exact
+  copy in 0.21 tile rounds 6.54 border rounds 8.81 flatten 0.25 (ms, median)
+C2F sq pk               16    14.940 ms    14.569 ms    34.301 ms     1123.0 exact
+  coarse = f >> 8, sort key 31 bits, smooth tiles 0% | copy in 3.72 coarse tree 4.00 fine tiles 0.23 fine borders 0.06 cross sort 3.39 cross zip 2.93 flatten+stitch 0.62 (ms)
+== cuda/data/real_ext/syn_spectral_b10.pgm
+syn_spectral_b10.pgm: 4096x4096 (16.78 MPix), 252 distinct 8-bit levels, 50383 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 12858 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     4.944 ms     4.932 ms    10.734 ms     3393.2 exact
+CUDA_OPTIM_1D            8     3.372 ms     3.339 ms     8.351 ms     4975.4 exact
+CUDA_OPTIM_1D+grid       8     2.691 ms     2.675 ms     7.696 ms     6234.4 exact
+CUDA_BASE_HDR           16    58.502 ms    57.319 ms    64.013 ms      286.8 exact
+CUDA_HALO_HDR           16    57.935 ms    55.574 ms    63.760 ms      289.6 exact
+CUDA_BASE_HDR+grid      16    51.945 ms    51.324 ms    57.480 ms      323.0 exact
+TILE32 pk 1df           16    34.278 ms    33.998 ms    40.552 ms      489.4 exact
+  copy in 3.36 tile rounds 5.99 border rounds 24.65 flatten 0.27 (ms, median)
+TILE32 pk 1df j         16    20.641 ms    19.816 ms    26.869 ms      812.8 exact
+  copy in 3.36 tile rounds 6.19 border rounds 10.73 flatten 0.29 (ms, median)
+TILE32 pk 1df j sk      16    18.717 ms    17.907 ms    24.921 ms      896.3 exact
+  copy in 3.36 tile rounds 6.17 border rounds 8.93 flatten 0.27 (ms, median)
+TILE32 pk 1df j sk ov    16    14.929 ms    14.391 ms    22.256 ms     1123.8 exact
+  copy in 0.17 tile rounds 5.70 border rounds 8.85 flatten 0.27 (ms, median)
+C2F sq pk               16    14.028 ms    14.002 ms    32.960 ms     1196.0 exact
+  coarse = f >> 8, sort key 31 bits, smooth tiles 0% | copy in 3.35 coarse tree 3.03 fine tiles 0.26 fine borders 0.06 cross sort 3.09 cross zip 3.61 flatten+stitch 0.63 (ms)
+== cuda/data/real_ext/syn_spectral_b10_q10.pgm
+syn_spectral_b10_q10.pgm: 4096x4096 (16.78 MPix), 4 distinct 8-bit levels, 965 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 7844 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     3.213 ms     3.160 ms     9.020 ms     5221.2 exact
+CUDA_OPTIM_1D            8     2.288 ms     2.235 ms     7.498 ms     7332.3 exact
+CUDA_OPTIM_1D+grid       8     1.268 ms     1.255 ms     6.482 ms    13234.2 exact
+CUDA_BASE_HDR           16     8.129 ms     8.095 ms    13.924 ms     2064.0 exact
+CUDA_HALO_HDR           16    20.796 ms    20.725 ms    26.671 ms      806.7 exact
+CUDA_BASE_HDR+grid      16     7.577 ms     7.538 ms    13.129 ms     2214.2 exact
+TILE32 pk 1df           16     8.904 ms     8.892 ms    15.114 ms     1884.3 exact
+  copy in 3.36 tile rounds 3.48 border rounds 1.79 flatten 0.29 (ms, median)
+TILE32 pk 1df j         16     8.683 ms     8.648 ms    14.870 ms     1932.2 exact
+  copy in 3.36 tile rounds 3.60 border rounds 1.44 flatten 0.29 (ms, median)
+TILE32 pk 1df j sk      16     8.187 ms     8.174 ms    14.382 ms     2049.4 exact
+  copy in 3.36 tile rounds 3.61 border rounds 0.96 flatten 0.26 (ms, median)
+TILE32 pk 1df j sk ov    16     4.998 ms     4.948 ms    12.228 ms     3356.6 exact
+  copy in 0.17 tile rounds 3.61 border rounds 0.97 flatten 0.26 (ms, median)
+C2F sq pk               16    12.010 ms    11.983 ms    31.346 ms     1396.9 exact
+  coarse = f >> 2, sort key 25 bits, smooth tiles 0% | copy in 3.36 coarse tree 3.03 fine tiles 0.26 fine borders 0.06 cross sort 3.05 cross zip 1.80 flatten+stitch 0.45 (ms)
+== cuda/data/real_ext/syn_spectral_b10_q12.pgm
+syn_spectral_b10_q12.pgm: 4096x4096 (16.78 MPix), 16 distinct 8-bit levels, 3646 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 9295 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     2.555 ms     2.528 ms     8.379 ms     6566.7 exact
+CUDA_OPTIM_1D            8     1.850 ms     1.828 ms     7.670 ms     9069.5 exact
+CUDA_OPTIM_1D+grid       8     1.436 ms     1.415 ms     7.267 ms    11682.0 exact
+CUDA_BASE_HDR           16    16.745 ms    14.197 ms    23.143 ms     1001.9 exact
+CUDA_HALO_HDR           16    26.061 ms    25.884 ms    31.885 ms      643.8 exact
+CUDA_BASE_HDR+grid      16    14.077 ms    13.786 ms    19.674 ms     1191.8 exact
+TILE32 pk 1df           16    13.840 ms    13.785 ms    20.057 ms     1212.2 exact
+  copy in 3.35 tile rounds 5.09 border rounds 5.11 flatten 0.30 (ms, median)
+TILE32 pk 1df j         16    12.266 ms    12.213 ms    18.475 ms     1367.8 exact
+  copy in 3.35 tile rounds 5.24 border rounds 3.35 flatten 0.31 (ms, median)
+TILE32 pk 1df j sk      16    11.055 ms    11.011 ms    17.276 ms     1517.6 exact
+  copy in 3.35 tile rounds 5.24 border rounds 2.18 flatten 0.28 (ms, median)
+TILE32 pk 1df j sk ov    16     7.540 ms     7.502 ms    14.800 ms     2225.1 exact
+  copy in 0.17 tile rounds 4.92 border rounds 2.18 flatten 0.28 (ms, median)
+C2F sq pk               16    12.200 ms    12.165 ms    31.864 ms     1375.1 exact
+  coarse = f >> 4, sort key 27 bits, smooth tiles 0% | copy in 3.35 coarse tree 3.02 fine tiles 0.26 fine borders 0.07 cross sort 3.06 cross zip 1.93 flatten+stitch 0.49 (ms)
+== cuda/data/real_ext/syn_spectral_b10_q8.pgm
+syn_spectral_b10_q8.pgm: 4096x4096 (16.78 MPix), 1 distinct 8-bit levels, 252 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 5976 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     4.072 ms     4.039 ms     9.819 ms     4119.7 exact
+CUDA_OPTIM_1D            8     2.799 ms     2.745 ms     8.562 ms     5994.9 exact
+CUDA_OPTIM_1D+grid       8     1.138 ms     1.121 ms     6.585 ms    14747.1 exact
+CUDA_BASE_HDR           16     5.107 ms     5.088 ms    11.354 ms     3285.0 exact
+CUDA_HALO_HDR           16    18.545 ms    18.464 ms    24.509 ms      904.7 exact
+CUDA_BASE_HDR+grid      16     4.329 ms     4.317 ms     9.989 ms     3875.6 exact
+TILE32 pk 1df           16     6.260 ms     6.253 ms    12.450 ms     2680.1 exact
+  copy in 3.36 tile rounds 2.10 border rounds 0.55 flatten 0.25 (ms, median)
+TILE32 pk 1df j         16     6.359 ms     6.352 ms    12.546 ms     2638.4 exact
+  copy in 3.36 tile rounds 2.20 border rounds 0.55 flatten 0.25 (ms, median)
+TILE32 pk 1df j sk      16     6.535 ms     6.244 ms    12.739 ms     2567.3 exact
+  copy in 3.62 tile rounds 2.20 border rounds 0.45 flatten 0.24 (ms, median)
+TILE32 pk 1df j sk ov    16     4.123 ms     4.082 ms    11.361 ms     4068.9 exact
+  copy in 0.22 tile rounds 3.21 border rounds 0.46 flatten 0.24 (ms, median)
+C2F sq pk               16    11.889 ms    11.589 ms    31.097 ms     1411.2 exact
+  coarse = f >> 0, sort key 23 bits, smooth tiles 0% | copy in 3.72 coarse tree 3.04 fine tiles 0.25 fine borders 0.06 cross sort 2.82 cross zip 1.56 flatten+stitch 0.43 (ms)
+== cuda/data/real_ext/syn_spectral_b15.pgm
+syn_spectral_b15.pgm: 4096x4096 (16.78 MPix), 256 distinct 8-bit levels, 61895 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 7716 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     2.720 ms     2.707 ms     8.557 ms     6167.5 exact
+CUDA_OPTIM_1D            8     1.797 ms     1.773 ms     6.965 ms     9335.6 exact
+CUDA_OPTIM_1D+grid       8     1.567 ms     1.536 ms     6.729 ms    10708.5 exact
+CUDA_BASE_HDR           16    27.910 ms    27.026 ms    33.697 ms      601.1 exact
+CUDA_HALO_HDR           16    44.388 ms    42.497 ms    50.898 ms      378.0 exact
+CUDA_BASE_HDR+grid      16    27.673 ms    27.308 ms    33.159 ms      606.3 exact
+TILE32 pk 1df           16    27.702 ms    27.011 ms    33.919 ms      605.6 exact
+  copy in 3.36 tile rounds 4.52 border rounds 19.41 flatten 0.36 (ms, median)
+TILE32 pk 1df j         16    27.951 ms    27.578 ms    34.226 ms      600.2 exact
+  copy in 3.36 tile rounds 4.69 border rounds 19.52 flatten 0.39 (ms, median)
+TILE32 pk 1df j sk      16    26.510 ms    17.747 ms    32.778 ms      632.9 exact
+  copy in 3.35 tile rounds 4.69 border rounds 18.17 flatten 0.30 (ms, median)
+TILE32 pk 1df j sk ov    16    21.004 ms    18.066 ms    28.312 ms      798.7 exact
+  copy in 0.17 tile rounds 4.86 border rounds 15.71 flatten 0.30 (ms, median)
+C2F sq pk               16    15.186 ms    15.155 ms    34.131 ms     1104.8 exact
+  coarse = f >> 8, sort key 29 bits, smooth tiles 0% | copy in 3.35 coarse tree 1.56 fine tiles 0.55 fine borders 0.12 cross sort 2.60 cross zip 6.45 flatten+stitch 0.56 (ms)
+== cuda/data/real_ext/syn_spectral_b20.pgm
+syn_spectral_b20.pgm: 4096x4096 (16.78 MPix), 256 distinct 8-bit levels, 65421 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 5304 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     2.580 ms     2.565 ms     8.455 ms     6502.9 exact
+CUDA_OPTIM_1D            8     1.643 ms     1.601 ms     6.888 ms    10211.3 exact
+CUDA_OPTIM_1D+grid       8     1.271 ms     1.253 ms     6.506 ms    13196.9 exact
+CUDA_BASE_HDR           16    21.267 ms    19.646 ms    26.954 ms      788.9 exact
+CUDA_HALO_HDR           16    34.599 ms    33.745 ms    40.431 ms      484.9 exact
+CUDA_BASE_HDR+grid      16    30.693 ms    29.780 ms    36.398 ms      546.6 exact
+TILE32 pk 1df           16    20.500 ms    20.168 ms    26.822 ms      818.4 exact
+  copy in 3.36 tile rounds 3.12 border rounds 13.71 flatten 0.32 (ms, median)
+TILE32 pk 1df j         16    21.298 ms    21.104 ms    27.480 ms      787.7 exact
+  copy in 3.36 tile rounds 3.22 border rounds 14.38 flatten 0.33 (ms, median)
+TILE32 pk 1df j sk      16    20.446 ms    20.038 ms    26.663 ms      820.6 exact
+  copy in 3.36 tile rounds 3.23 border rounds 13.56 flatten 0.29 (ms, median)
+TILE32 pk 1df j sk ov    16    18.560 ms    18.437 ms    25.913 ms      903.9 exact
+  copy in 0.17 tile rounds 4.53 border rounds 13.58 flatten 0.29 (ms, median)
+C2F sq pk               16    12.252 ms    12.167 ms    31.809 ms     1369.4 exact
+  coarse = f >> 8, sort key 22 bits, smooth tiles 0% | copy in 3.35 coarse tree 1.31 fine tiles 2.31 fine borders 1.85 cross sort 1.39 cross zip 1.45 flatten+stitch 0.58 (ms)
+== cuda/data/real_ext/syn_star_field.pgm
+syn_star_field.pgm: 4096x4096 (16.78 MPix), 251 distinct 8-bit levels, 23683 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 5752 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     3.909 ms     3.683 ms     9.654 ms     4292.4 exact
+CUDA_OPTIM_1D            8     2.789 ms     2.737 ms     8.186 ms     6014.7 exact
+CUDA_OPTIM_1D+grid       8     1.281 ms     1.269 ms     6.714 ms    13096.7 exact
+CUDA_BASE_HDR           16     5.200 ms     5.091 ms    11.283 ms     3226.1 exact
+CUDA_HALO_HDR           16    20.796 ms    18.006 ms    27.310 ms      806.7 exact
+CUDA_BASE_HDR+grid      16     4.302 ms     4.260 ms     9.885 ms     3899.6 exact
+TILE32 pk 1df           16     6.214 ms     6.204 ms    12.409 ms     2699.9 exact
+  copy in 3.36 tile rounds 2.00 border rounds 0.60 flatten 0.25 (ms, median)
+TILE32 pk 1df j         16     6.373 ms     6.358 ms    12.558 ms     2632.7 exact
+  copy in 3.36 tile rounds 2.11 border rounds 0.65 flatten 0.24 (ms, median)
+TILE32 pk 1df j sk      16     6.157 ms     6.141 ms    12.353 ms     2724.7 exact
+  copy in 3.35 tile rounds 2.11 border rounds 0.47 flatten 0.22 (ms, median)
+TILE32 pk 1df j sk ov    16     3.589 ms     3.560 ms    10.817 ms     4675.2 exact
+  copy in 0.17 tile rounds 2.72 border rounds 0.47 flatten 0.22 (ms, median)
+C2F sq pk               16    10.024 ms    10.010 ms    28.908 ms     1673.6 exact
+  coarse = f >> 8, sort key 26 bits, smooth tiles 0% | copy in 3.35 coarse tree 1.74 fine tiles 2.62 fine borders 0.55 cross sort 1.05 cross zip 0.40 flatten+stitch 0.30 (ms)
+== cuda/data/real_ext/syn_white_noise.pgm
+syn_white_noise.pgm: 4096x4096 (16.78 MPix), 256 distinct 8-bit levels, 65536 distinct 16-bit levels, 10 reps
+CPU reference (2 trees): 17013 ms
+variant               bits   kernel med   kernel min     wall med     MPix/s check
+CUDA_BASE                8     9.194 ms     7.768 ms    14.799 ms     1824.7 exact
+CUDA_OPTIM_1D            8     7.103 ms     7.035 ms    12.064 ms     2362.0 exact
+CUDA_OPTIM_1D+grid       8     4.809 ms     4.725 ms     9.778 ms     3488.9 exact
+CUDA_BASE_HDR           16   181.211 ms   178.555 ms   187.061 ms       92.6 exact
+CUDA_HALO_HDR           16   158.576 ms   154.576 ms   164.452 ms      105.8 exact
+CUDA_BASE_HDR+grid      16   188.682 ms   184.731 ms   194.221 ms       88.9 exact
+TILE32 pk 1df           16    89.776 ms    89.151 ms    95.977 ms      186.9 exact
+  copy in 3.71 tile rounds 7.37 border rounds 78.50 flatten 0.27 (ms, median)
+TILE32 pk 1df j         16    22.078 ms    21.798 ms    28.264 ms      759.9 exact
+  copy in 3.65 tile rounds 7.55 border rounds 10.67 flatten 0.27 (ms, median)
+TILE32 pk 1df j sk      16    21.987 ms    21.556 ms    28.244 ms      763.1 exact
+  copy in 3.66 tile rounds 7.58 border rounds 10.47 flatten 0.24 (ms, median)
+TILE32 pk 1df j sk ov    16    17.706 ms    17.606 ms    24.952 ms      947.6 exact
+  copy in 0.21 tile rounds 6.90 border rounds 10.33 flatten 0.24 (ms, median)
+C2F sq pk               16    17.150 ms    17.038 ms    36.407 ms      978.3 exact
+  coarse = f >> 8, sort key 32 bits, smooth tiles 0% | copy in 3.67 coarse tree 6.10 fine tiles 0.20 fine borders 0.06 cross sort 4.41 cross zip 2.09 flatten+stitch 0.60 (ms)

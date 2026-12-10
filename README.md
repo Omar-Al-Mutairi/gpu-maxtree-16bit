@@ -28,6 +28,15 @@ protocol). Raw data: [`cuda/results/paper_format/`](cuda/results/paper_format/);
 [`docs/figures/paper_comparison/`](docs/figures/paper_comparison/) and
 [`docs/figures/hardware_report/`](docs/figures/hardware_report/).
 
+**Generality (41 more images, six families: astronomy, elevation, microscopy, medical, satellite, synthetic).** The
+final method is faster than the authors' Base on every one of the 30 real new images on four cluster GPUs (geometric
+mean 2.23x A5000, 2.04x A6000, 2.13x RTX 3090, 1.83x A100), exact in all 2,255 rows (incl. a second A6000
+node whose slow host copy gives 1.46x: the node matters as well as the GPU).
+The gain follows the shape of the max-tree, not the type of image: it grows with levels, depth and nodes per pixel and
+falls with the share of pixels in nodes that cross tile edges. The only losses are synthetic extremes (a one-chain
+ramp, 0.56-0.89x, bound by the input transfer). Tables: [`cuda/results/generality/summary.md`](cuda/results/generality/summary.md);
+figures: [`docs/figures/generality/`](docs/figures/generality/).
+
 ## Repository map
 
 | Path | Contents |
@@ -80,6 +89,15 @@ python3 cuda/tools/make_images.py cuda/data  # optional synthetic images
 Sources and licences of the 21 images (CT, MRI, Sentinel-2, 15 native 16-bit photographs) are in
 [`cuda/REAL_IMAGES.md`](cuda/REAL_IMAGES.md). The script checks the medical volumes by SHA-256; image sizes and
 distinct-level counts can be compared with [`cuda/results/real_features.csv`](cuda/results/real_features.csv).
+
+Generality set (41 more images, ~1.1 GB of downloads; sources and licences in [`cuda/EXT_IMAGES.md`](cuda/EXT_IMAGES.md)):
+```bash
+bash cuda/tools/download_ext_images.sh                                           # -> cuda/data/real_ext/*.pgm
+IMGDIR=cuda/data/real_ext bash cuda/tools/paper_protocol.sh MY-GPU-ext cuda/build/maxtree_bench
+sbatch -p <partition> --export=ALL,IMGDIR=cuda/data/real_ext,SUFFIX=-ext cuda/slurm/protocol.sbatch   # SLURM
+python3 cuda/tools/tree_descriptors.py cuda/results/generality/tree_descriptors.csv cuda/data/real/*.pgm cuda/data/real_ext/*.pgm
+python3 cuda/tools/generality_report.py > cuda/results/generality/summary.md    # tables + docs/figures/generality/
+```
 
 ## 4. Reproduce the results
 

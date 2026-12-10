@@ -16,7 +16,7 @@ NVCC="$CUDA_HOME/bin/nvcc"
 [ -x "$NVCC" ] || { echo "nvcc not found under $CUDA_HOME" >&2; exit 1; }
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-OUT="$HERE/build"
+OUT="${BUILD_DIR:-$HERE/build}"   # BUILD_DIR: per-job folder on the cluster (nodes differ in glibc)
 mkdir -p "$OUT"
 
 NAME=maxtree_bench

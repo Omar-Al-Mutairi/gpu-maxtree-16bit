@@ -1,0 +1,5 @@
+label: JRCAI-A5000-ext2
+date: 2026-12-10T14:07:01Z
+bench: cuda/build/job-50982/maxtree_bench, reps 10
+images: cuda/data/real_ext2 (2 files)
+rows: 22, rows with mismatches: 0

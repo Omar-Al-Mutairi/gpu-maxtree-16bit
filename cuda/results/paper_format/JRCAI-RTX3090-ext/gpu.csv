@@ -1,0 +1,2 @@
+name, compute_cap, driver_version, memory.total [MiB], clocks.max.sm [MHz], clocks.max.memory [MHz], clocks.current.sm [MHz], pstate, temperature.gpu
+NVIDIA GeForce RTX 3090, 8.6, 570.207, 24576 MiB, 2100 MHz, 9751 MHz, 210 MHz, P8, 53
