@@ -29,12 +29,12 @@ protocol). Raw data: [`cuda/results/paper_format/`](cuda/results/paper_format/);
 [`docs/figures/hardware_report/`](docs/figures/hardware_report/).
 
 **Generality (41 more images, six families: astronomy, elevation, microscopy, medical, satellite, synthetic).** The
-final method is faster than the authors' Base on every one of the 30 real new images on four cluster GPUs (geometric
-mean 2.23x A5000, 2.04x A6000, 2.13x RTX 3090, 1.83x A100), exact in all 2,255 rows (incl. a second A6000
-node whose slow host copy gives 1.46x: the node matters as well as the GPU).
+final method is faster than the authors' Base on every one of the 30 real new images on five GPUs (geometric
+mean 2.43x RTX 5060, 2.23x A5000, 2.04x A6000, 2.13x RTX 3090, 1.83x A100), exact in all 2,706 rows (incl. a second
+A6000 node whose slow host copy gives 1.46x: the node matters as well as the GPU).
 The gain follows the shape of the max-tree, not the type of image: it grows with levels, depth and nodes per pixel and
-falls with the share of pixels in nodes that cross tile edges. The only losses are synthetic extremes (a one-chain
-ramp, 0.56-0.89x, bound by the input transfer). Tables: [`cuda/results/generality/summary.md`](cuda/results/generality/summary.md);
+falls with the share of pixels in nodes that cross tile edges. The only losses are synthetic extremes on the cluster
+GPUs (a one-chain ramp, 0.56-0.89x, bound by the input transfer; 1.78x on the RTX 5060, whose copy is faster). Tables: [`cuda/results/generality/summary.md`](cuda/results/generality/summary.md);
 figures: [`docs/figures/generality/`](docs/figures/generality/).
 
 ## Repository map

@@ -21,6 +21,7 @@
 \usepackage[table]{xcolor}
 \usepackage{array,booktabs,tabularx}
 \usepackage{cite}
+\usepackage[noend]{algorithmic}
 \usepackage{url}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,positioning,calc}
@@ -47,7 +48,7 @@
 
 \begin{document}
 
-\title{Closing the 16-Bit Gap in GPU Max-Tree Construction:\\ Packed Records, Jump Pointers and a Min-Pooling Skeleton}
+\title{Closing the 16-Bit Gap in GPU Max-Tree Construction: Packed Records, Jump Pointers and a Min-Pooling Skeleton}
 
 \author{Omar~Salman~Almutairi%
 \thanks{O.~S.~Almutairi is with King Fahd University of Petroleum and Minerals (KFUPM), Dhahran, Saudi Arabia.
@@ -61,24 +62,19 @@ instructor Dr.~Ayaz~H.~Khan). Code, scripts, raw results and replication instruc
 \maketitle
 
 \begin{abstract}
-The max-tree is the data structure behind connected filters such as area openings, and its construction dominates
-their cost. The only GPU max-tree algorithm, by Blin et al., is fast on 8-bit images but its 16-bit kernel runs
-27--34\x\ slower, which excludes the medical, satellite and high-dynamic-range images that need 16 bits. We profile
-the 16-bit kernel and find that its time is border merging: a latency-bound chase of parent chains that grow two
-orders of magnitude longer at 16 bits, executed with 2--5 of 32 threads per warp active. We then remove the gap in
-six exact steps that keep the authors' tile-and-merge algorithm: square tiles with one border launch; a packed
-64-bit parent record whose integer order is the order of candidate parents, so that one \texttt{atomicMin} decides and
-writes a link; the paper's 8-bit tile optimizations ported to 16 bits; jump pointers stored in the record's 16 free
-bits; a min-pooling skeleton, with a short correctness proof, that removes the few serial zips that bound the border
-kernel; and copy--compute overlap. On 21 real 16-bit images and six NVIDIA GPUs (RTX~5060, RTX~3090, RTX~A4500,
-A5000, A6000 and A100), with every output compared bit for bit against a CPU reference, the method is
-2.49--3.56\x\ faster than the authors' 16-bit kernel and 2.25--3.35\x\ faster than their best 16-bit variant on each
-image, and faster on every image of every GPU. It reduces the cost of 16 bits over the authors' 8-bit kernel from
-6.7--8.8\x\ to 1.9--3.4\x. Its throughput is about 1.1~GPix/s on five of the six GPUs, from 30 to 108 streaming
-multiprocessors, which confirms that the remaining cost is latency, not bandwidth. On 41 further images from six
-families (astronomy, elevation, microscopy, medical, satellite and synthetic), it is faster than the authors' kernel on
-every real image on four cluster GPUs, and its gain follows the shape of the max-tree, not the type of image. We also
-report twelve exact ideas that did not pay off and the reason for each.
+Max-tree construction dominates the cost of connected filters such as area openings. The only GPU max-tree algorithm, by Blin et al., is fast on 8-bit images, but its 16-bit kernel runs
+27--34\x\ slower, which excludes the medical, satellite, astronomical and high-dynamic-range images that need 16 bits.
+Profiling shows that this time is border merging, a latency-bound chase of parent chains that grow two orders of
+magnitude longer at 16 bits. We remove most of this gap with six exact
+changes that keep the authors' tile-and-merge algorithm: square tiles with one border launch; a packed 64-bit parent
+record whose integer order is the order of candidate parents, so that one atomic minimum decides and writes a link; the
+authors' 8-bit tile optimizations ported to 16 bits; jump pointers in the record's free bits; a min-pooling skeleton,
+proven correct, that removes the serial merges bounding the border kernel; and copy--compute overlap. On 21 real 16-bit
+images and six NVIDIA GPUs, with every output identical to a CPU reference, the method is 2.49--3.56\x\ faster than
+the authors' 16-bit kernel and faster on every image of every GPU; it cuts the cost of 16 bits over their 8-bit
+kernel from 6.7--8.8\x\ to 1.9--3.4\x. On 41 further
+images from six families and five GPUs it is faster on every real image, and its gain follows the shape of the
+max-tree rather than the type of image. Twelve exact ideas that did not pay off are reported with their causes.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -104,7 +100,10 @@ images~\cite{blin2022}: more gray levels give longer parent chains, and the bord
 proposed remedy, duplicated tile borders (``halo''), gains 1.6--1.7\x\ on their images. The gap is therefore the
 main obstacle to using GPU max-trees on high-dynamic-range data, and it has not been studied.
 
-This paper asks two questions. \textbf{RQ1}: where does the 16-bit time go in the tile-and-merge algorithm, and why?
+\emph{Problem statement.} Given an image with up to 16 bits per pixel, build its max-tree on a GPU, exactly equal to
+the sequential reference, at a cost close to that of an 8-bit image of the same size. We keep the tile-and-merge
+algorithm of Blin et al., because it is the only published GPU design and its 8-bit speed is the target, and change how
+it executes. This paper asks two questions. \textbf{RQ1}: where does the 16-bit time go in the tile-and-merge algorithm, and why?
 \textbf{RQ2}: how much of it can be removed while keeping the output exactly equal to the reference max-tree? We
 answer RQ1 with hardware counters, a bit-depth sweep and diagnostic counters, and RQ2 with a sequence of exact
 changes, each measured on 21 real images. The contributions are:
@@ -305,8 +304,8 @@ break on the smaller index, which is exactly the order in which a pixel's parent
 it is larger than ours, we linked and the former (darker) parent continues into our chain; if it is smaller, another
 thread gave the pixel a brighter parent and the walk continues from it. As with the authors' 8-bit word, several
 threads can update the same pixel and every one learns the previous parent from the returned value, so no thread
-retries. Since the parent's level travels with the pointer, a walk step is one load instead of two, and the flatten
-reads only records.
+retries (procedure \textsc{Zip} in Fig.~\ref{fig:alg}). Since the parent's level travels with the pointer, a walk step is one load
+instead of two, and the flatten reads only records.
 
 \subsection{The Paper's Tile Optimizations at 16 Bits}
 Blin et al.\ speed up their 8-bit tile phase with a 1D column pre-pass and a grid simplification; neither exists in
@@ -326,6 +325,53 @@ $\ell - \text{bound} \ge L$, which proves the target is still at or above $L$.
 A stored target therefore remains an ancestor, and every node it skips lies between the two on a chain sorted by
 level, so none of them can be the answer of a search that the bound allows to skip them. A stale pointer can only skip
 fewer nodes than a fresh one, never a wrong one.
+Fig.~\ref{fig:alg} gives the resulting search and link procedure as it runs in the border kernel.
+
+\begin{figure}[!t]
+\footnotesize
+\renewcommand{\algorithmiccomment}[1]{\hfill{\scriptsize\textit{#1}}}
+\begin{algorithmic}[1]
+\STATE \textbf{function} \textsc{Find}$(p, \lambda, L)$ \COMMENT{top of $p$'s chain at level $\ge L$}
+\STATE $s \gets 0$;\ $\mathit{exact} \gets$ true
+\LOOP
+  \STATE $w \gets P[p]$ \COMMENT{one load: level, parent, jump}
+  \IF{$s \ge 4$ \AND $\lambda - \mathrm{drop}(w) \ge L$}
+    \STATE $p \gets \mathrm{target}(w)$;\ $\lambda \gets \lambda - \mathrm{drop}(w)$;\ $\mathit{exact} \gets$ false
+  \ELSIF{$w \ne \bot$ \AND $\mathrm{lev}(w) \ge L$}
+    \STATE $p \gets \mathrm{par}(w)$;\ $\lambda \gets \mathrm{lev}(w)$;\ $\mathit{exact} \gets$ true;\ $s \gets s+1$
+  \ELSE
+    \STATE \textbf{break}
+  \ENDIF
+\ENDLOOP
+\STATE \textbf{if not} $\mathit{exact}$ \textbf{then} $\lambda \gets f(p)$
+\STATE \textbf{return} $(p, \lambda)$
+\item[]
+\STATE \textbf{function} \textsc{Zip}$(a, b)$ \COMMENT{edge $(a,b)$, $f(a) \le f(b)$}
+\STATE $L \gets f(a)$;\ $(a, \lambda_a) \gets \textsc{Find}(a, f(a), L)$;\ $(b, \lambda_b) \gets \textsc{Find}(b, f(b), L)$
+\WHILE{$a \ne b$}
+  \STATE \textbf{if} $\lambda_a = \lambda_b$ \AND $b < a$ \textbf{then} swap $(a,\lambda_a)$ and $(b,\lambda_b)$
+  \STATE $w \gets \mathrm{word}(\lambda_a, a)$;\ $o \gets \texttt{atomicMin}(P[b], w)$
+  \IF{$o = \bot$ \OR $o = w$}
+    \STATE \textbf{return} \COMMENT{$b$ was a root, or the link exists}
+  \ELSIF{$o > w$}
+    \STATE $L \gets \mathrm{lev}(o)$ \COMMENT{linked; $b$'s old parent joins}
+    \STATE $(a, \lambda_a), (b, \lambda_b) \gets \textsc{Find}(\mathrm{par}(o), L, L),\ \textsc{Find}(a, \lambda_a, L)$
+  \ELSE
+    \STATE $(b, \lambda_b) \gets \textsc{Find}(\mathrm{par}(o), \mathrm{lev}(o), L)$ \COMMENT{lost to a brighter parent}
+  \ENDIF
+\ENDWHILE
+\item[]
+\STATE \textbf{kernel} \textsc{Border}: one warp per border segment $\sigma$ of tiles $A,B$; lane $k$
+\STATE \textbf{if} $k = 0$ \textbf{then} \textsc{Zip}$(r_A, r_B)$ \COMMENT{skeleton pair}
+\STATE \textbf{if} $k < |\sigma|$ \textbf{then} \textsc{Zip}$(a_k, b_k)$ \COMMENT{edge $k$ of $\sigma$}
+\end{algorithmic}
+\caption{The border merge of the final method. $P$ holds the packed records; $\bot$ is the root word; $\mathrm{lev}$ and
+$\mathrm{par}$ read a word's parent level and index; $\mathrm{drop}$ and $\mathrm{target}$ decode its jump bits (an upper
+bound of the level drop and a position in the tile); $\mathrm{word}(\lambda, a)$ builds a record that keeps $b$'s own jump
+bits. Words compare as unsigned integers, so a smaller word is a brighter parent. A find tries jumps after four plain
+steps.}
+\label{fig:alg}
+\end{figure}
 
 \subsection{The Min-Pooling Skeleton}
 A counter of link attempts per zip showed that the border kernel waited on a handful of zips with 4,000 to 32,000
@@ -378,8 +424,7 @@ build and a build with device assertions. Every benchmark run compares the GPU p
 canonical form; a run with a mismatch is never timed.
 
 \emph{Builds.} \texttt{cuda/build.cmd} builds on Windows (CUDA 13.1, MSVC), \texttt{cuda/build.sh} on Linux (CUDA
-12.1--12.8, GCC 11.4) for sm\_80, sm\_86 and, with CUDA $\ge$12.8, sm\_120. SLURM scripts build inside the job, run both
-self-tests and then the protocol (\texttt{cuda/slurm/protocol.sbatch}).
+12.1--12.8, GCC 11.4) for sm\_80, sm\_86 and, with CUDA $\ge$12.8, sm\_120.
 
 % =====================================================================================================================
 \section{Experimental Methodology}\label{sec:method}
@@ -410,6 +455,13 @@ A100 SXM4 & sm\_80 & 108 & 1410 & 80 GB HBM2e, 5120-bit & 40 MB\\
 \parbox{\columnwidth}{\scriptsize The RTX 5060 is a desktop GPU running Windows 11 with CUDA 13.1 (MSVC); the others Linux with CUDA 12.1
 and GCC 11.4 (A100: CUDA 12.8). Clocks as reported by the driver.}
 \end{table}
+
+\emph{Cluster execution.} All cluster runs are SLURM batch jobs (\texttt{cuda/slurm/protocol.sbatch}), one per GPU type
+and image set. A job requests one GPU, four CPU cores and 24~GB of host memory, records the GPU's clocks and driver,
+compiles the release and the device-assertion builds inside the job in a job-private folder (the nodes of one partition
+run different C libraries), runs both self-tests, and starts the benchmark protocol only if both pass. The same script,
+with another image folder, ran the generality set. Every job's logs, self-test outputs and raw timings are in the
+repository, so each number below can be traced to one job.
 
 \emph{Images.} We use 21 native 16-bit images, 244~MPix in total (Table~\ref{tab:data}): CT and MRI volumes, used as a
 middle slice and as an $8\times8$ mosaic of 64 slices; two Sentinel-2 L2A near-infrared bands with large flat areas; and
@@ -595,37 +647,41 @@ build). The A100 keeps zips of 16,383--32,766 attempts that the skeleton removes
 
 \subsection{Generality Across Image Families and Tree Shapes}\label{sec:generality}
 The 21 images above come from three families. To test that the method is not tied to them, we ran the protocol on the
-41 images of the second set on four cluster GPUs (RTX~A5000, A6000, RTX~3090, A100; 2,255 rows including a
-control run on a second A6000 node, 0 mismatches, self-test 0 failures on every node) and computed exact max-tree descriptors for all 62 images on the CPU: nodes per
+41 images of the second set on the RTX~5060 and on four cluster GPUs (RTX~A5000, A6000, RTX~3090, A100; 2,706 rows
+including a control run on a second A6000 node, 0 mismatches, self-test 0 failures on every machine) and computed exact max-tree descriptors for all 62 images on the CPU: nodes per
 pixel, depth, leaf share, the share of pixels in nodes that cross a $32\times32$ tile edge, and flat area. The new
 images widen every descriptor's range (nodes per pixel from 0.07--0.55 to 0.0002--0.60; tile-crossing share from
 0.47--0.93 to 0.40--1.00).
 
-\begin{table}[!t]
-\caption{Generality Set: Speed-Up Over the Authors' 16-Bit Base, Geometric Mean (Worst Image)}
+\begin{table*}[!t]
+\caption{Generality Set (41 New Images): Speed-Up of the Final Method Over the Authors' 16-Bit Base, Geometric Mean
+(Worst Image)}
 \label{tab:general}
 \centering
 \tabstyle{2}
-\setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{\,}lrrrr@{\,}}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{\,}lrrrrrrrr@{\,}}
 \toprule
-\head \textbf{Family (new images)} & \textbf{A5000} & \textbf{A6000} & \textbf{RTX 3090} & \textbf{A100}\\
+\head & \multicolumn{5}{c}{\textbf{Real images by family}} & \multicolumn{2}{c}{\textbf{All real images (30)}} & \\
+\head \textbf{GPU} & \textbf{Medical (8)} & \textbf{Satellite (6)} & \textbf{Astronomy (5)} & \textbf{Elevation (5)} &
+\textbf{Microscopy (6)} & \textbf{vs.\ Base} & \textbf{vs.\ best} & \textbf{Synthetic (11)}\\
 \midrule
-Medical (8) & 2.02 (1.53) & 1.94 (1.69) & 2.03 (1.56) & 1.76 (1.44)\\
-Satellite (6) & 2.44 (2.30) & 2.20 (1.98) & 2.24 (2.17) & 1.86 (1.68)\\
-Astronomy (5) & 2.92 (2.39) & 2.67 (2.19) & 2.86 (2.39) & 2.26 (1.50)\\
-Elevation (5) & 2.19 (1.53) & 1.86 (1.27) & 1.92 (1.14) & 1.79 (1.26)\\
-Microscopy (6) & 1.88 (1.67) & 1.76 (1.64) & 1.86 (1.71) & 1.63 (1.33)\\
-\textbf{All real (30)} & \textbf{2.23 (1.53)} & \textbf{2.04 (1.27)} & \textbf{2.13 (1.14)} & \textbf{1.83 (1.26)}\\
-Synthetic (11) & 2.78 (0.85) & 2.51 (0.65) & 2.70 (0.89) & 2.01 (0.56)\\
+RTX 5060 & 2.20 (1.53) & 3.17 (2.83) & 2.84 (2.52) & 2.54 (2.22) & 1.80 (1.51) & \textbf{2.43} (1.51) & 2.37 (1.51) & 3.69 (1.68)\\
+RTX A5000 & 2.02 (1.53) & 2.44 (2.30) & 2.92 (2.39) & 2.19 (1.53) & 1.88 (1.67) & \textbf{2.23} (1.53) & 2.14 (1.53) & 2.78 (0.85)\\
+RTX 3090 & 2.03 (1.56) & 2.24 (2.17) & 2.86 (2.39) & 1.92 (1.14) & 1.86 (1.71) & \textbf{2.13} (1.14) & 2.01 (1.14) & 2.70 (0.89)\\
+RTX A6000 & 1.94 (1.69) & 2.20 (1.98) & 2.67 (2.19) & 1.86 (1.27) & 1.76 (1.64) & \textbf{2.04} (1.27) & 2.00 (1.27) & 2.51 (0.65)\\
+A100 & 1.76 (1.44) & 1.86 (1.68) & 2.26 (1.50) & 1.79 (1.26) & 1.63 (1.33) & \textbf{1.83} (1.26) & 1.73 (1.22) & 2.01 (0.56)\\
+\midrule
+\textit{A6000, slow-copy node} & 1.49 (1.07) & 1.52 (1.09) & 1.87 (1.63) & 1.28 (1.16) & 1.24 (1.12) & \textbf{1.46} (1.07) & 1.43 (1.07) & 1.95 (0.65)\\
 \bottomrule
 \end{tabular}
 
 \vspace{2pt}
-\parbox{\columnwidth}{\scriptsize Against the authors' best 16-bit variant the 30 real images give 2.14, 2.00, 2.01 and
-1.73\x\ (worst 1.53, 1.27, 1.14, 1.22). A first A6000 run, on a node whose host-to-device copy reaches only 5.6~GB/s
-(12.1~GB/s on the node above), gave 1.46\x\ (worst 1.07) on the real images.}
-\end{table}
+\parbox{\textwidth}{\scriptsize \textit{vs.\ best}: over the fastest of the authors' three 16-bit variants on each image.
+\textit{Slow-copy node}: a first A6000 run, on a node whose host-to-device copy reaches only 5.6~GB/s (12.1~GB/s on the
+A6000 node above and 3.3~ms for a $4096\times4096$ image on the cluster nodes, against 1.2~ms on the RTX~5060). All
+2,706 rows are exact.}
+\end{table*}
 
 \begin{figure*}[!t]
 \centering
@@ -638,24 +694,27 @@ smoother images gain less, and more levels gain more.}
 \end{figure*}
 
 \emph{The method is faster on every real image of every family.} Table~\ref{tab:general} gives the results by family:
-all 30 real new images are faster than the authors' Base on all four GPUs (1.14--3.6\x), with astronomy, the original
+all 30 real new images are faster than the authors' Base on all five GPUs (1.14--3.8\x), with astronomy, the original
 application of the max-tree~\cite{berger2007}, among the largest gains. The node matters as well as the GPU: on a second
 A6000 node with a 5.6~GB/s host-to-device copy, which is inside the timed window, the same images gain only 1.46\x\
 (still faster on every real image), the effect already seen on the A4500 node.
 
-\emph{The gain follows the tree, not the context.} Across the 62 images the speed-up grows with the number of distinct
+\emph{The gain follows the tree, not the context.} Across the 62 images on the RTX~A5000 the speed-up grows with the number of distinct
 levels (Spearman $\rho=+0.55$), the mean node depth ($+0.49$) and the nodes per pixel ($+0.44$), and falls with the share
-of pixels in tile-crossing nodes ($-0.44$); the signs are the same on every GPU, and images of different families with
+of pixels in tile-crossing nodes ($-0.44$); the signs are the same on every GPU (RTX~5060: $+0.60$, $+0.57$, $+0.40$ and
+$-0.34$), and images of different families with
 similar trees have similar speed-ups (Fig.~\ref{fig:generality}b,c). The synthetic sweeps isolate the two causes
 (Fig.~\ref{fig:generality}d): from rough to smooth noise (spectral slope 0.5 to 2) the gain falls from 8.95\x\ to
-1.21\x, and the same image at 8, 10, 12 and 16 bits gains 1.91, 2.30, 2.39 and 4.89\x. The method gains most where the
+1.21\x, and the same image at 8, 10, 12 and 16 bits gains 1.91, 2.30, 2.39 and 4.89\x\ (RTX~5060: 13.0\x\ to 1.68\x, and
+1.85, 2.19, 3.03 and 7.34\x). The method gains most where the
 16-bit penalty is largest: many levels and branchy, deep trees.
 
-\emph{Where it loses.} The only losses are synthetic. A diagonal ramp, whose whole tree is one chain, runs at
-0.56--0.89\x: its tree work takes 1.4~ms, so both codes are bound by the 33.5~MB input transfer, and our border merge and
-flatten start only after the last copied band. On the slow-copy A6000 node three more synthetic images lose by 4--7\%
+\emph{Where it loses.} The only losses are synthetic, and only on the cluster GPUs. A diagonal ramp, whose whole tree
+is one chain, runs at 0.56--0.89\x\ there: its tree work takes 1.4~ms, so both codes are bound by the 33.5~MB input
+transfer, and our border merge and flatten start only after the last copied band. On the RTX~5060, whose copy of this image
+takes 1.2~ms instead of 3.3~ms, the ramp gains 1.78\x, and none of the 62 images is slower than the authors' Base. On the slow-copy A6000 node three more synthetic images lose by 4--7\%
 for the same reason; on the control node they do not. Very smooth images whose few long chains cross every tile (the smoothest noise, the Himalaya DEM)
-gain only 1.1--1.5\x\ and are border-bound, the limit of the tiles-then-merge design discussed below. Per step, the
+gain only 1.1--1.5\x\ on the cluster GPUs (1.7--2.2\x\ on the RTX~5060) and are border-bound, the limit of the tiles-then-merge design discussed below. Per step, the
 skeleton and the overlap help on every family, while the jump pointers help only where in-tile chains are long
 (photographs, satellite, rough synthetic images) and cost 1--5\% on the medical, microscopy, astronomy and elevation
 images.
@@ -713,8 +772,8 @@ Design~B's coarse level.
 \emph{Threats to validity.} Each GPU was measured in one protocol run of 10 repetitions on shared nodes; toolchains
 differ (Windows and CUDA 13.1 on the desktop, Linux and CUDA 12.1--12.8 on the cluster); all tuning (tile size,
 threads per column, band size) was done on the RTX~5060, which favours it; and the kernel window includes the input copy,
-which penalizes the node with a slow PCIe path (two of the nodes used have such a path). The RTX~5060 and the
-A4500 have not yet run the 41-image generality set. The images differ from the original paper's, so the 27--34\x\ penalty
+which penalizes the node with a slow PCIe path (two of the nodes used have such a path). The A4500 has not run the
+41-image generality set. The images differ from the original paper's, so the 27--34\x\ penalty
 in~\cite{blin2022} is context, not a like-for-like comparison; our check of the authors' 8-bit kernels against their
 published numbers (Section~\ref{sec:method}) supports the soundness of the baseline build.
 
@@ -731,7 +790,8 @@ skeleton), make it 2.49--3.56\x\ faster than the authors' 16-bit kernel and 2.25
 variant on six GPUs, faster on every image, with identical output; the cost of 16 bits over the authors' 8-bit kernel
 falls from 6.7--8.8\x\ to 1.9--3.4\x. The method's throughput is about 1.1~GPix/s from a 30-SM consumer GPU to a
 108-SM server GPU, which shows that further gains must come from fewer dependent steps, not from wider hardware. On
-41 more images from six families it is faster on every real image, and its gain is set by the shape of the max-tree:
+41 more images from six families and five GPUs it is faster on every real image, and its gain is set by the shape of
+the max-tree:
 largest for many levels and deep, branchy trees, smallest for smooth images whose chains cross every tile. The
 negative results and the design study point to the next questions: limiting concurrency on very wide GPUs, choosing
 per image between the tile-and-merge and coarse-to-fine designs on server GPUs, and finding the main chain of an image
@@ -748,12 +808,15 @@ The cluster experiments used the GPU cluster of the SDAIA-KFUPM Joint Research C
 (JRC-AI).
 
 
+% balance the last page's columns (IEEEtran)
+\IEEEtriggeratref{21}
 \begin{thebibliography}{99}
 
 \bibitem{salembier1998}
 P.~Salembier, A.~Oliveras, and L.~Garrido, ``Antiextensive connected operators
 for image and sequence processing,'' \emph{IEEE Trans. Image Process.}, vol.~7,
-no.~4, pp.~555--570, Apr. 1998.
+no.~4, pp.~555--570, Apr. 1998,
+doi: \href{https://doi.org/10.1109/83.663500}{10.1109/83.663500}.
 
 \bibitem{breen1996}
 E.~J. Breen and R.~Jones, ``Attribute openings, thinnings, and
@@ -770,23 +833,27 @@ doi: \href{https://doi.org/10.1109/34.993556}{10.1109/34.993556}.
 \bibitem{souza2016}
 R.~Souza, L.~Tavares, L.~Rittner, and R.~Lotufo, ``An overview of max-tree
 principles, algorithms and applications,'' in \emph{Proc. 29th SIBGRAPI Conf.
-Graph. Patterns Images Tuts.}, 2016, pp.~15--23.
+Graph. Patterns Images Tuts.}, 2016, pp.~15--23,
+doi: \href{https://doi.org/10.1109/SIBGRAPI-T.2016.011}{10.1109/SIBGRAPI-T.2016.011}.
 
 \bibitem{berger2007}
 C.~Berger, T.~G\'eraud, R.~Levillain, N.~Widynski, A.~Baillard, and E.~Bertin,
 ``Effective component tree computation with application to pattern recognition
 in astronomical imaging,'' in \emph{Proc. IEEE Int. Conf. Image Process.
-(ICIP)}, 2007, pp.~41--44.
+(ICIP)}, 2007, pp.~IV-41--IV-44,
+doi: \href{https://doi.org/10.1109/ICIP.2007.4379949}{10.1109/ICIP.2007.4379949}.
 
 \bibitem{carlinet2014}
 E.~Carlinet and T.~G\'eraud, ``A comparative review of component tree
 computation algorithms,'' \emph{IEEE Trans. Image Process.}, vol.~23, no.~9,
-pp.~3885--3895, Sep. 2014.
+pp.~3885--3895, Sep. 2014,
+doi: \href{https://doi.org/10.1109/TIP.2014.2336551}{10.1109/TIP.2014.2336551}.
 
 \bibitem{moschini2018}
 U.~Moschini, A.~Meijster, and M.~H.~F. Wilkinson, ``A hybrid shared-memory
 parallel max-tree algorithm for extreme dynamic-range images,'' \emph{IEEE
-Trans. Pattern Anal. Mach. Intell.}, vol.~40, no.~3, pp.~513--526, Mar. 2018.
+Trans. Pattern Anal. Mach. Intell.}, vol.~40, no.~3, pp.~513--526, Mar. 2018,
+doi: \href{https://doi.org/10.1109/TPAMI.2017.2689765}{10.1109/TPAMI.2017.2689765}.
 
 \bibitem{wilkinson2008}
 M.~H.~F. Wilkinson, H.~Gao, W.~H. Hesselink, J.~Jonker, and A.~Meijster,
@@ -817,7 +884,7 @@ Code: \url{https://gitlab.lre.epita.fr/nblin/max-tree}
 \bibitem{najman2006}
 L.~Najman and M.~Couprie, ``Building the component tree in quasi-linear
 time,'' \emph{IEEE Trans. Image Process.}, vol.~15, no.~11, pp.~3531--3539,
-Nov. 2006.
+Nov. 2006, doi: \href{https://doi.org/10.1109/TIP.2006.877518}{10.1109/TIP.2006.877518}.
 
 \bibitem{kazemier2017}
 J.~J. Kazemier, G.~K. Ouzounis, and M.~H.~F. Wilkinson, ``Connected
@@ -852,21 +919,25 @@ doi: \href{https://doi.org/10.1109/ICIP55913.2025.11084475}{10.1109/ICIP55913.20
 \bibitem{komura2015}
 Y.~Komura, ``GPU-based cluster-labeling algorithm without the use of
 conventional iteration: Application to the Swendsen--Wang multi-cluster spin
-flip algorithm,'' \emph{Comput. Phys. Commun.}, vol.~194, pp.~54--58, 2015.
+flip algorithm,'' \emph{Comput. Phys. Commun.}, vol.~194, pp.~54--58, 2015,
+doi: \href{https://doi.org/10.1016/j.cpc.2015.04.015}{10.1016/j.cpc.2015.04.015}.
 
 \bibitem{playne2018}
 D.~P. Playne and K.~Hawick, ``A new algorithm for parallel connected-component
 labelling on GPUs,'' \emph{IEEE Trans. Parallel Distrib. Syst.}, vol.~29,
-no.~6, pp.~1217--1230, Jun. 2018.
+no.~6, pp.~1217--1230, Jun. 2018,
+doi: \href{https://doi.org/10.1109/TPDS.2018.2799216}{10.1109/TPDS.2018.2799216}.
 
 \bibitem{allegretti2020}
 S.~Allegretti, F.~Bolelli, and C.~Grana, ``Optimized block-based algorithms to
 label connected components on GPUs,'' \emph{IEEE Trans. Parallel Distrib.
-Syst.}, vol.~31, no.~2, pp.~423--438, Feb. 2020.
+Syst.}, vol.~31, no.~2, pp.~423--438, Feb. 2020,
+doi: \href{https://doi.org/10.1109/TPDS.2019.2934683}{10.1109/TPDS.2019.2934683}.
 
 \bibitem{jaiganesh2018}
 J.~Jaiganesh and M.~Burtscher, ``A high-performance connected components implementation for GPUs,'' in
-\emph{Proc. 27th Int. Symp. High-Performance Parallel Distrib. Comput. (HPDC)}, 2018, pp.~92--104.
+\emph{Proc. 27th Int. Symp. High-Performance Parallel Distrib. Comput. (HPDC)}, 2018, pp.~92--104,
+doi: \href{https://doi.org/10.1145/3208040.3208041}{10.1145/3208040.3208041}.
 
 \bibitem{windisch2023}
 D.~Windisch, C.~Kaever, G.~Juckeland, and A.~Bieberle, ``Parallel algorithm
@@ -876,26 +947,30 @@ doi: \href{https://doi.org/10.3390/a16020080}{10.3390/a16020080}.
 
 \bibitem{carr2019}
 H.~A. Carr, G.~H. Weber, C.~M. Sewell, O.~R\"ubel, P.~Fasel, and J.~P. Ahrens, ``Scalable contour tree computation by data parallel
-peak pruning,'' \emph{IEEE Trans. Vis. Comput. Graphics}, 2019.
+peak pruning,'' \emph{IEEE Trans. Vis. Comput. Graphics}, vol.~27, no.~4, pp.~2437--2454, Apr. 2021,
+doi: \href{https://doi.org/10.1109/TVCG.2019.2948616}{10.1109/TVCG.2019.2948616}.
 
 \bibitem{lukasczyk2023}
 J.~Lukasczyk \emph{et al.}, ``ExTreeM: Scalable augmented merge tree computation via extremum graphs,'' \emph{IEEE
-Trans. Vis. Comput. Graphics}, 2023.
+Trans. Vis. Comput. Graphics}, 2023,
+doi: \href{https://doi.org/10.1109/TVCG.2023.3326526}{10.1109/TVCG.2023.3326526}.
 
 \bibitem{huang2026}
 Z.-B. Huang \emph{et al.}, ``Massively parallel augmented merge tree computation based on the bipartite graph,''
-\emph{IEEE Trans. Vis. Comput. Graphics}, 2026.
+\emph{IEEE Trans. Vis. Comput. Graphics}, early access, 2026,
+doi: \href{https://doi.org/10.1109/TVCG.2026.3678875}{10.1109/TVCG.2026.3678875}.
 
 \bibitem{pugh1990}
 W.~Pugh, ``Skip lists: A probabilistic alternative to balanced trees,'' \emph{Commun. ACM}, vol.~33, no.~6,
-pp.~668--676, Jun. 1990.
+pp.~668--676, Jun. 1990, doi: \href{https://doi.org/10.1145/78973.78977}{10.1145/78973.78977}.
 
 \bibitem{msd}
 A.~L. Simpson \emph{et al.}, ``A large annotated medical image dataset for the development and evaluation of
 segmentation algorithms,'' arXiv:1902.09063, 2019.
 
 \bibitem{slicer}
-3D Slicer sample data (CTLiver, MRHead). [Online]. Available: \url{https://github.com/Slicer/SlicerTestingData}
+3D Slicer sample data (CT liver, MR head, CT chest, CT angiography, MR brain tumour, dental CT). [Online]. Available:
+\url{https://github.com/Slicer/SlicerTestingData}
 
 \bibitem{dss}
 Space Telescope Science Institute, ``The Digitized Sky Survey (DSS2),'' 2026. [Online]. Available:
@@ -907,15 +982,17 @@ European Space Agency and Airbus, ``Copernicus DEM GLO-30,'' 2026. [Online]. Ava
 
 \bibitem{ctc}
 M.~Ma\v{s}ka \emph{et al.}, ``The Cell Tracking Challenge: 10 years of objective benchmarking,'' \emph{Nature Methods},
-vol.~20, pp.~1010--1020, 2023.
+vol.~20, no.~7, pp.~1010--1020, 2023,
+doi: \href{https://doi.org/10.1038/s41592-023-01879-y}{10.1038/s41592-023-01879-y}.
 
 \bibitem{bbbc039}
 J.~C. Caicedo \emph{et al.}, ``Evaluation of deep learning strategies for nucleus segmentation in fluorescence images,''
-\emph{Cytometry Part A}, vol.~95, no.~9, pp.~952--965, 2019.
+\emph{Cytometry Part A}, vol.~95, no.~9, pp.~952--965, 2019,
+doi: \href{https://doi.org/10.1002/cyto.a.23863}{10.1002/cyto.a.23863}.
 
 \bibitem{sentinel}
-Copernicus Sentinel-2 Level-2A data (2026), tiles 32TLS and 39RUJ, band B8A. Contains modified Copernicus Sentinel
-data 2026. [Online]. Available: \url{https://registry.opendata.aws/sentinel-2-l2a-cogs/}
+Copernicus Sentinel-2 Level-2A data (2026), band B8A: Alps, Dhahran, Riyadh, Nile delta, Amazon, Rub' al Khali,
+Greenland and Tokyo scenes. Contains modified Copernicus Sentinel data 2026. [Online]. Available: \url{https://registry.opendata.aws/sentinel-2-l2a-cogs/}
 
 \bibitem{imgcomp}
 Image Compression Benchmark, gray 16-bit test images. [Online]. Available:
